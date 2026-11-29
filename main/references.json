@@ -16,9 +16,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-11-23 17:31:23 +0100",
-        "hash" : "e8626b632f83f708746eb99a9045e4cb24a347b0",
-        "title" : "ci: linkcheck (#705)"
+        "date" : "2026-11-27 18:16:26 +0100",
+        "hash" : "37cc04b6e77b4b2ad7eee28b40770a168d5e8f44",
+        "title" : "drop dependency on removed rst2html package (#710)"
       }
     },
     "zh_TW" : 
@@ -26,9 +26,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-11-23 17:31:23 +0100",
-        "hash" : "e8626b632f83f708746eb99a9045e4cb24a347b0",
-        "title" : "ci: linkcheck (#705)"
+        "date" : "2026-11-27 18:16:26 +0100",
+        "hash" : "37cc04b6e77b4b2ad7eee28b40770a168d5e8f44",
+        "title" : "drop dependency on removed rst2html package (#710)"
       }
     }
   },
