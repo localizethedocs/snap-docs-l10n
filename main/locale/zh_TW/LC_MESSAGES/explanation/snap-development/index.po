@@ -19,11 +19,11 @@ msgstr ""
 
 #: ../../../explanation/snap-development/index.md:11
 msgid "Install modes"
-msgstr ""
+msgstr "安裝模式"
 
 #: ../../../explanation/snap-development/index.md:11
 msgid "System username"
-msgstr ""
+msgstr "系統使用者名稱"
 
 #: ../../../explanation/snap-development/index.md:11
 msgid "Tab completion"
@@ -31,7 +31,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/index.md:11
 msgid "XDG desktop portals"
-msgstr ""
+msgstr "XDG 桌面門戶"
 
 #: ../../../explanation/snap-development/index.md:11
 msgid "Building snap on RHEL"
@@ -39,7 +39,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/index.md:2
 msgid "Snap development"
-msgstr ""
+msgstr "Snap 開發"
 
 #: ../../../explanation/snap-development/index.md:4
 msgid ""
@@ -52,6 +52,8 @@ msgid ""
 "{ref}`Install modes <interfaces-install-modes>`: Test your snap builds with "
 "separate installation modes."
 msgstr ""
+"{ref}`安裝模式 <interfaces-install-modes>`：使用不同的安裝模式測試您的 snap "
+"建置。"
 
 #: ../../../explanation/snap-development/index.md:7
 msgid ""

@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/neon.md:8
 msgid "Install snap on KDE Neon"
-msgstr ""
+msgstr "在 KDE Neon 上安裝 snap"
 
 #: ../../../tutorials/install-the-daemon/neon.md:10
 msgid ""

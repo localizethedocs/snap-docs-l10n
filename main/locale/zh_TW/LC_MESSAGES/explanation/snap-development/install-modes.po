@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/install-modes.md:8
 msgid "Install modes"
-msgstr ""
+msgstr "安裝模式"
 
 #: ../../../explanation/snap-development/install-modes.md:10
 msgid ""
@@ -68,7 +68,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/install-modes.md:22
 msgid "sudo snap install snapcraft --classic\n"
-msgstr ""
+msgstr "sudo snap install snapcraft --classic\n"
 
 #: ../../../explanation/snap-development/install-modes.md:26
 msgid ""
@@ -86,7 +86,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/install-modes.md:31
 msgid "Dangerous mode"
-msgstr ""
+msgstr "危險模式"
 
 #: ../../../explanation/snap-development/install-modes.md:33
 msgid ""
@@ -178,7 +178,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/install-modes.md:59
 msgid "Check snap install mode"
-msgstr ""
+msgstr "檢查 snap 安裝模式"
 
 #: ../../../explanation/snap-development/install-modes.md:61
 msgid ""

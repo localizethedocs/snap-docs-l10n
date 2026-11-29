@@ -130,7 +130,7 @@ msgstr ""
 
 #: ../../../explanation/security/security-policies.md:49
 msgid "`SNAP`: read-only install directory"
-msgstr ""
+msgstr "`SNAP`：唯讀安裝目錄"
 
 #: ../../../explanation/security/security-policies.md:50
 msgid ""
@@ -361,7 +361,7 @@ msgstr ""
 
 #: ../../../explanation/security/security-policies.md:130
 msgid "AppArmor"
-msgstr ""
+msgstr "AppArmor"
 
 #: ../../../explanation/security/security-policies.md:132
 msgid ""

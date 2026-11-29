@@ -26,7 +26,7 @@ msgstr ""
 
 #: ../../../reference/development/environment-variables.md:8
 msgid "Environment variables"
-msgstr ""
+msgstr "環境變數"
 
 #: ../../../reference/development/environment-variables.md:10
 msgid ""
@@ -50,7 +50,7 @@ msgstr ""
 
 #: ../../../reference/development/environment-variables.md:16
 msgid "List environment variables"
-msgstr ""
+msgstr "列出環境變數"
 
 #: ../../../reference/development/environment-variables.md:18
 msgid ""
@@ -71,6 +71,15 @@ msgid ""
 "SNAP_COMMON=/var/snap/<snap>/common\n"
 "[...]\n"
 msgstr ""
+"$ snap run --shell <snap>.<command>\n"
+"$ env\n"
+"XDG_VTNR=1\n"
+"SSH_AGENT_PID=5543\n"
+"XDG_SESSION_ID=2\n"
+"SNAP_USER_COMMON=/home/<user>/snap/<snap>/common\n"
+"SNAP_LIBRARY_PATH=/var/lib/snapd/lib/gl:\n"
+"SNAP_COMMON=/var/snap/<snap>/common\n"
+"[...]\n"
 
 #: ../../../reference/development/environment-variables.md:33
 msgid "Snap specific environment variables"
@@ -78,7 +87,7 @@ msgstr ""
 
 #: ../../../reference/development/environment-variables.md:35
 msgid "<pre>SNAP</pre>"
-msgstr ""
+msgstr "<pre>SNAP</pre>"
 
 #: ../../../reference/development/environment-variables.md:35
 #: ../../../reference/development/environment-variables.md:42
@@ -104,7 +113,7 @@ msgstr ""
 #: ../../../reference/development/environment-variables.md:231
 #: ../../../reference/development/environment-variables.md:239
 msgid "<pre>"
-msgstr ""
+msgstr "<pre>"
 
 #: ../../../reference/development/environment-variables.md:35
 #: ../../../reference/development/environment-variables.md:42
@@ -130,7 +139,7 @@ msgstr ""
 #: ../../../reference/development/environment-variables.md:231
 #: ../../../reference/development/environment-variables.md:239
 msgid "</pre>"
-msgstr ""
+msgstr "</pre>"
 
 #: ../../../reference/development/environment-variables.md:37
 msgid ""
@@ -145,7 +154,7 @@ msgstr ""
 
 #: ../../../reference/development/environment-variables.md:42
 msgid "<pre>SNAP_USER_DATA</pre>"
-msgstr ""
+msgstr "<pre>SNAP_USER_DATA</pre>"
 
 #: ../../../reference/development/environment-variables.md:44
 msgid "Directory for user data."

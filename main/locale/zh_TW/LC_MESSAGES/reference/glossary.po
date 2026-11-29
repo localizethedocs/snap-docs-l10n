@@ -750,7 +750,7 @@ msgstr ""
 
 #: ../../../reference/glossary.md:271
 msgid "snap"
-msgstr ""
+msgstr "snap"
 
 #: ../../../reference/glossary.md:273
 msgid ""

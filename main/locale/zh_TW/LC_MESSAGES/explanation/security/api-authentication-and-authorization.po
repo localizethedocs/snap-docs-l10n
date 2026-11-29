@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:2
 msgid "API Authentication and Authorization"
-msgstr ""
+msgstr "API 認證與授權"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:4
 msgid ""
@@ -46,7 +46,7 @@ msgstr ""
 #: ../../../explanation/security/api-authentication-and-authorization.md:0
 #: ../../../explanation/security/api-authentication-and-authorization.md:10
 msgid "Snapd user"
-msgstr ""
+msgstr "Snapd 使用者"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:12
 msgid ""
@@ -72,7 +72,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:21
 msgid "Store user"
-msgstr ""
+msgstr "Store 使用者"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:23
 msgid ""
@@ -86,7 +86,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:25
 msgid "Linux system user"
-msgstr ""
+msgstr "Linux 系統使用者"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:27
 msgid ""
@@ -109,7 +109,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:31
 msgid "Authentication"
-msgstr ""
+msgstr "認證"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:33
 msgid ""
@@ -141,11 +141,11 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:0
 msgid "Authenticates the snapd user"
-msgstr ""
+msgstr "認證 snapd 使用者"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:0
 msgid "System user"
-msgstr ""
+msgstr "系統使用者"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:0
 msgid "`SO_PEERCRED`, `SOL_SOCKET`"
@@ -192,7 +192,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:49
 msgid "$HOME/.snap/auth.json\n"
-msgstr ""
+msgstr "$HOME/.snap/auth.json\n"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:53
 msgid ""
@@ -232,7 +232,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:63
 msgid "Polkit authentication requests"
-msgstr ""
+msgstr "Polkit 認證請求"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:65
 msgid ""
@@ -254,7 +254,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:73
 msgid "Authorization"
-msgstr ""
+msgstr "授權"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:75
 msgid ""
@@ -305,7 +305,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:94
 msgid "Snap"
-msgstr ""
+msgstr "Snap"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:96
 msgid "Allows requests from the `snapd-snap.socket` only."
@@ -357,7 +357,7 @@ msgstr ""
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:113
 msgid "Linux namespaces"
-msgstr ""
+msgstr "Linux 名稱空間"
 
 #: ../../../explanation/security/api-authentication-and-authorization.md:115
 msgid ""

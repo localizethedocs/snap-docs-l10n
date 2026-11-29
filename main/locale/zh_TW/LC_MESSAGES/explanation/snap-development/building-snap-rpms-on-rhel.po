@@ -38,7 +38,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:8
 msgid "Building the RPM manually"
-msgstr ""
+msgstr "手動建置 PRM"
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:10
 msgid ""
@@ -58,6 +58,11 @@ msgid ""
 "$ sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-"
 "latest-8.noarch.rpm\n"
 msgstr ""
+"$ sudo subscription-manager repos --enable codeready-builder-for-rhel-8-"
+"x86_64-rpms\n"
+"$ sudo subscription-manager repos --enable rhel-8-for-x86_64-appstream-rpms\n"
+"$ sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-"
+"latest-8.noarch.rpm\n"
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:18
 msgid "Next, refresh the package list and install a few dependencies:"
@@ -126,6 +131,10 @@ msgid ""
 "   ~/rpmbuild/RPMS/x86_64/snapd-2.42-0.el8.x86_64.rpm \\\n"
 "   ~/rpmbuild/RPMS/noarch/snapd-selinux-2.42-0.el8.noarch.rpm\n"
 msgstr ""
+"$ sudo dnf localinstall \\\n"
+"   ~/rpmbuild/RPMS/x86_64/snap-confine-2.42-0.el8.x86_64.rpm \\\n"
+"   ~/rpmbuild/RPMS/x86_64/snapd-2.42-0.el8.x86_64.rpm \\\n"
+"   ~/rpmbuild/RPMS/noarch/snapd-selinux-2.42-0.el8.noarch.rpm\n"
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:61
 msgid ""
@@ -135,7 +144,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:63
 msgid "$ sudo systemctl enable --now snapd.socket\n"
-msgstr ""
+msgstr "$ sudo systemctl enable --now snapd.socket\n"
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:67
 msgid ""
@@ -144,7 +153,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:69
 msgid "$ snap install hello-world\n"
-msgstr ""
+msgstr "$ snap install hello-world\n"
 
 #: ../../../explanation/snap-development/building-snap-rpms-on-rhel.md:72
 msgid "A reboot/logout/login should put hello-world in the path."

@@ -53,7 +53,7 @@ msgstr ""
 
 #: ../../../contributing/index.md:18
 msgid "Contributions we accept"
-msgstr ""
+msgstr "我們接受的貢獻"
 
 #: ../../../contributing/index.md:20
 msgid ""
@@ -115,7 +115,7 @@ msgstr ""
 
 #: ../../../contributing/index.md:43
 msgid "Contributions we don't accept"
-msgstr ""
+msgstr "我們不接受的貢獻"
 
 #: ../../../contributing/index.md:45
 msgid ""
@@ -200,7 +200,7 @@ msgstr ""
 
 #: ../../../contributing/index.md:69
 msgid "AI policy"
-msgstr ""
+msgstr "人工智慧方針"
 
 #: ../../../contributing/index.md:71
 msgid ""
@@ -291,7 +291,7 @@ msgstr ""
 
 #: ../../../contributing/index.md:98
 msgid "Publishing and hosting"
-msgstr ""
+msgstr "發佈與託管"
 
 #: ../../../contributing/index.md:100
 msgid ""

@@ -37,7 +37,7 @@ msgstr ""
 
 #: ../../../explanation/interfaces/interface-auto-connection.md:8
 msgid "Auto-connections"
-msgstr ""
+msgstr "自動連接"
 
 #: ../../../explanation/interfaces/interface-auto-connection.md:10
 msgid ""

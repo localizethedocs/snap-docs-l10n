@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../how-to-guides/index.md:41 ../../../how-to-guides/index.md:53
 msgid "Snap development"
-msgstr ""
+msgstr "Snap 開發"
 
 #: ../../../how-to-guides/index.md:0
 msgid ""

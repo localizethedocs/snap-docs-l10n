@@ -58,6 +58,8 @@ msgid ""
 "HotplugDeviceDetected(deviceInfo *hotplug.HotplugDeviceInfo) "
 "(*hotplug.ProposedSlot, error)\n"
 msgstr ""
+"HotplugDeviceDetected(deviceInfo *hotplug.HotplugDeviceInfo) "
+"(*hotplug.ProposedSlot, error)\n"
 
 #: ../../../explanation/how-snaps-work/developing-hotplug-interfaces.md:18
 msgid ""

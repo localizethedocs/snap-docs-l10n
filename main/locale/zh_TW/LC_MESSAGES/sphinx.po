@@ -3430,7 +3430,7 @@ msgstr ""
 
 #: sphinx/ext/napoleon/docstring.py:793
 msgid "References"
-msgstr ""
+msgstr "參考資料"
 
 #: sphinx/ext/napoleon/docstring.py:825
 msgid "Warns"

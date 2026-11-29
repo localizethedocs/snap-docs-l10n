@@ -142,7 +142,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/refresh-awareness.md:51
 msgid "Desktop notifications"
-msgstr ""
+msgstr "桌面通知"
 
 #: ../../../explanation/how-snaps-work/refresh-awareness.md:53
 msgid ""

@@ -176,6 +176,9 @@ msgid ""
 "Interface      Plug                      Slot            Notes\n"
 "shared-memory  os-release:shared-memory  :shared-memory  -\n"
 msgstr ""
+"$ snap connections <example-private-shared-memory-snap>\n"
+"Interface      Plug                      Slot            Notes\n"
+"shared-memory  os-release:shared-memory  :shared-memory  -\n"
 
 #: ../../../reference/interfaces/shared-memory-interface.md:77
 msgid ""

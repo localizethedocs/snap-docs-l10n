@@ -75,7 +75,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/index.md:18
 msgid "System snap"
-msgstr ""
+msgstr "系統 snap"
 
 #: ../../../explanation/how-snaps-work/index.md:0
 msgid ""
@@ -85,7 +85,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/index.md:8
 msgid "How snaps work"
-msgstr ""
+msgstr "Snap 的運作方式"
 
 #: ../../../explanation/how-snaps-work/index.md:10
 msgid ""

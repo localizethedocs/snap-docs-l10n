@@ -27,11 +27,11 @@ msgstr ""
 
 #: ../../../explanation/interfaces/index.md:16
 msgid "Hardware interfaces"
-msgstr ""
+msgstr "硬體介面"
 
 #: ../../../explanation/interfaces/index.md:16
 msgid "Auto-connections"
-msgstr ""
+msgstr "自動連接"
 
 #: ../../../explanation/interfaces/index.md:16
 msgid "Super-privileged interfaces"
@@ -46,7 +46,7 @@ msgstr ""
 
 #: ../../../explanation/interfaces/index.md:8
 msgid "Interfaces"
-msgstr ""
+msgstr "介面"
 
 #: ../../../explanation/interfaces/index.md:10
 msgid ""

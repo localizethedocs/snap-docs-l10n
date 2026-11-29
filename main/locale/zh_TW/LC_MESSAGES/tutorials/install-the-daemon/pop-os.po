@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/pop-os.md:8
 msgid "Install snap on Pop!\\_OS"
-msgstr ""
+msgstr "在 Pop!\\_OS 上安裝 snap"
 
 #: ../../../tutorials/install-the-daemon/pop-os.md:10
 msgid ""
@@ -43,7 +43,7 @@ msgstr ""
 msgid ""
 "Either log out and back in again, or restart your system, to ensure snap’s "
 "paths are updated correctly."
-msgstr ""
+msgstr "請登出並重新登入，或重新啟動系統，以確保 snap 的路徑已正確更新。"
 
 #: ../../../tutorials/install-the-daemon/pop-os.md:19
 msgid ""
@@ -61,4 +61,4 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/pop-os.md:28
 msgid "Snap is now installed and ready to go!"
-msgstr ""
+msgstr "Snap 現已安裝完成並準備就緒！"

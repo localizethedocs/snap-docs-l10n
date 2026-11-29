@@ -77,6 +77,9 @@ msgid ""
 "hello-world 6.4 from Canonical✓ installed\n"
 "hello 2.10 from Canonical✓ installed\n"
 msgstr ""
+"$ snap install hello hello-world --transaction=all-snaps\n"
+"hello-world 6.4 from Canonical✓ installed\n"
+"hello 2.10 from Canonical✓ installed\n"
 
 #: ../../../explanation/how-snaps-work/transactional-updates.md:24
 msgid ""

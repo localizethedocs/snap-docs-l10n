@@ -63,7 +63,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/hotplug-support.md:14
 msgid "Enabling hotplug"
-msgstr ""
+msgstr "啟用熱插拔"
 
 #: ../../../explanation/how-snaps-work/hotplug-support.md:16
 msgid ""
@@ -89,7 +89,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/hotplug-support.md:26
 msgid "Hotplug slots"
-msgstr ""
+msgstr "熱插拔插槽"
 
 #: ../../../explanation/how-snaps-work/hotplug-support.md:28
 msgid ""

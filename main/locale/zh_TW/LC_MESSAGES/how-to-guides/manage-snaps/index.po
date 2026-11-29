@@ -43,7 +43,7 @@ msgstr ""
 
 #: ../../../how-to-guides/manage-snaps/index.md:32
 msgid "Manage validation sets"
-msgstr ""
+msgstr "管理驗證集"
 
 #: ../../../how-to-guides/manage-snaps/index.md:32
 msgid "Create data snapshots"

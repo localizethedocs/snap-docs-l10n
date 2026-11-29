@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../reference/system-architecture.md:8
 msgid "System architecture"
-msgstr ""
+msgstr "系統架構"
 
 #: ../../../reference/system-architecture.md:10
 msgid ""

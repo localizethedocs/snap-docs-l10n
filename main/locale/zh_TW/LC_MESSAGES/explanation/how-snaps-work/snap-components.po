@@ -160,15 +160,15 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/snap-components.md:61
 msgid "install"
-msgstr ""
+msgstr "install"
 
 #: ../../../explanation/how-snaps-work/snap-components.md:62
 msgid "pre-refresh"
-msgstr ""
+msgstr "pre-refresh"
 
 #: ../../../explanation/how-snaps-work/snap-components.md:63
 msgid "post-refresh"
-msgstr ""
+msgstr "post-refresh"
 
 #: ../../../explanation/how-snaps-work/snap-components.md:64
 msgid "remove"
@@ -239,7 +239,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/snap-components.md:91
 msgid "Environment variables"
-msgstr ""
+msgstr "環境變數"
 
 #: ../../../explanation/how-snaps-work/snap-components.md:93
 msgid ""

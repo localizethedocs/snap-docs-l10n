@@ -264,7 +264,7 @@ msgstr ""
 
 #: ../../../how-to-guides/manage-snaps/connect-interfaces.md:127
 msgid "Auto-connections"
-msgstr ""
+msgstr "自動連接"
 
 #: ../../../how-to-guides/manage-snaps/connect-interfaces.md:129
 msgid ""

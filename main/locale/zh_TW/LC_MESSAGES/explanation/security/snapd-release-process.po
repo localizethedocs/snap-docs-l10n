@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../explanation/security/snapd-release-process.md:2
 msgid "Snapd release process"
-msgstr ""
+msgstr "Snapd 發行過程"
 
 #: ../../../explanation/security/snapd-release-process.md:4
 msgid ""
@@ -96,7 +96,7 @@ msgstr ""
 
 #: ../../../explanation/security/snapd-release-process.md:27
 msgid "Full process"
-msgstr ""
+msgstr "完整過程"
 
 #: ../../../explanation/security/snapd-release-process.md:29
 msgid ""

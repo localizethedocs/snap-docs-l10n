@@ -299,7 +299,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:93
 msgid "sudo snap install vlc\n"
-msgstr ""
+msgstr "sudo snap install vlc\n"
 
 #: ../../../tutorials/get-started.md:97
 msgid ""
@@ -327,7 +327,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:107
 msgid "sudo snap switch --channel=stable vlc\n"
-msgstr ""
+msgstr "sudo snap switch --channel=stable vlc\n"
 
 #: ../../../tutorials/get-started.md:111
 msgid "Run apps and commands from the snap"
@@ -397,7 +397,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:143
 msgid "snap refresh --tracking vlc\n"
-msgstr ""
+msgstr "snap refresh --tracking vlc\n"
 
 #: ../../../tutorials/get-started.md:147
 msgid "Pause or stop automatic updates"

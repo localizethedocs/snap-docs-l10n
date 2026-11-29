@@ -107,7 +107,7 @@ msgstr ""
 
 #: ../../../reference/administration/data-locations.md:32
 msgid "User data"
-msgstr ""
+msgstr "使用者資料"
 
 #: ../../../reference/administration/data-locations.md:34
 msgid ""

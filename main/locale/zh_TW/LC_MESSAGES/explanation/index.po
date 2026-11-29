@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../explanation/index.md:12 ../../../explanation/index.md:40
 msgid "How snaps work"
-msgstr ""
+msgstr "Snap 的運作方式"
 
 #: ../../../explanation/index.md:22 ../../../explanation/index.md:40
 msgid "Interfaces"
@@ -31,7 +31,7 @@ msgstr ""
 
 #: ../../../explanation/index.md:40
 msgid "Snap development"
-msgstr ""
+msgstr "Snap 開發"
 
 #: ../../../explanation/index.md:0
 msgid ""
@@ -42,7 +42,7 @@ msgstr ""
 
 #: ../../../explanation/index.md:8
 msgid "Explanation"
-msgstr ""
+msgstr "解釋說明"
 
 #: ../../../explanation/index.md:10
 msgid ""

@@ -23,11 +23,11 @@ msgstr ""
 
 #: ../../../reference/index.md:43
 msgid "Release notes"
-msgstr ""
+msgstr "發行備註"
 
 #: ../../../reference/index.md:43
 msgid "System architecture"
-msgstr ""
+msgstr "系統架構"
 
 #: ../../../reference/index.md:43
 msgid "Interfaces"
@@ -39,7 +39,7 @@ msgstr ""
 
 #: ../../../reference/index.md:29 ../../../reference/index.md:43
 msgid "Snap development"
-msgstr ""
+msgstr "Snap 開發"
 
 #: ../../../reference/index.md:43
 msgid "Exit codes"

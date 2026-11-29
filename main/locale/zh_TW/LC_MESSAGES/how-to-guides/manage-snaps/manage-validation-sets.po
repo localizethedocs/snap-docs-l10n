@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:2
 msgid "Manage validation sets"
-msgstr ""
+msgstr "管理驗證集"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:4
 msgid ""
@@ -38,7 +38,7 @@ msgstr ""
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:8
 msgid "Create a validation set"
-msgstr ""
+msgstr "創建驗證集"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:11
 msgid ""
@@ -255,6 +255,10 @@ msgid ""
 "xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f myset1    1         0         2021-04-08\n"
 "xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f testset1  2         0         2021-03-31\n"
 msgstr ""
+"$ snapcraft validation-sets\n"
+"Account-ID                       Name      Sequence  Revision  When\n"
+"xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f myset1    1         0         2021-04-08\n"
+"xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f testset1  2         0         2021-03-31\n"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:114
 msgid ""
@@ -268,6 +272,9 @@ msgid ""
 "Account-ID                       Name      Sequence  Revision  When\n"
 "xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f myset1    1         0         2021-04-08\n"
 msgstr ""
+"$ snapcraft validation-sets --name myset1\n"
+"Account-ID                       Name      Sequence  Revision  When\n"
+"xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f myset1    1         0         2021-04-08\n"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:122
 msgid ""
@@ -281,6 +288,9 @@ msgid ""
 "Account-ID                       Name      Sequence  Revision  When\n"
 "xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f myset1    1         0         2021-04-08\n"
 msgstr ""
+"$ snapcraft validation-sets --name myset1 --sequence 1\n"
+"Account-ID                       Name      Sequence  Revision  When\n"
+"xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f myset1    1         0         2021-04-08\n"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:130
 msgid ""
@@ -303,7 +313,7 @@ msgstr ""
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:136
 msgid "snap validate --monitor xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/testset1\n"
-msgstr ""
+msgstr "snap validate --monitor xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/testset1\n"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:140
 msgid ""
@@ -319,6 +329,10 @@ msgid ""
 "xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/myset1    monitor  1    valid  \n"
 "xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/testset1  monitor  2    invalid\n"
 msgstr ""
+"$ snap validate\n"
+"Validation                                 Mode     Seq  Current    Notes\n"
+"xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/myset1    monitor  1    valid  \n"
+"xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/testset1  monitor  2    invalid\n"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:149
 msgid ""
@@ -341,6 +355,8 @@ msgid ""
 "$ snap validate xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/myset1=1\n"
 "valid\n"
 msgstr ""
+"$ snap validate xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/myset1=1\n"
+"valid\n"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:158
 msgid ""
@@ -350,7 +366,7 @@ msgstr ""
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:160
 msgid "snap validate --monitor xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/testset1=3\n"
-msgstr ""
+msgstr "snap validate --monitor xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/testset1=3\n"
 
 #: ../../../how-to-guides/manage-snaps/manage-validation-sets.md:164
 msgid ""

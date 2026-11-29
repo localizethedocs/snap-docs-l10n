@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../reference/development/index.md:26
 msgid "Environment variables"
-msgstr ""
+msgstr "環境變數"
 
 #: ../../../reference/development/index.md:26
 msgid "API Error codes"

@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/xdg-desktop-portals.md:8
 msgid "XDG Desktop Portals"
-msgstr ""
+msgstr "XDG 桌面門戶"
 
 #: ../../../explanation/snap-development/xdg-desktop-portals.md:10
 msgid ""
@@ -53,11 +53,11 @@ msgstr ""
 
 #: ../../../explanation/snap-development/xdg-desktop-portals.md:17
 msgid "Sending email"
-msgstr ""
+msgstr "發送電子郵件"
 
 #: ../../../explanation/snap-development/xdg-desktop-portals.md:18
 msgid "Showing notifications"
-msgstr ""
+msgstr "顯示通知"
 
 #: ../../../explanation/snap-development/xdg-desktop-portals.md:19
 msgid "Taking screenshots and screencasts"

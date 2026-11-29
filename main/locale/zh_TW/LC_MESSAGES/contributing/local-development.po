@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:8
 msgid "Local development"
-msgstr ""
+msgstr "本機開發"
 
 #: ../../../contributing/local-development.md:10
 msgid ""
@@ -40,7 +40,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:16
 msgid "**Code of Conduct**"
-msgstr ""
+msgstr "**行為守則**"
 
 #: ../../../contributing/local-development.md:17
 msgid ""
@@ -51,7 +51,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:19
 msgid "**GitHub account**"
-msgstr ""
+msgstr "**GitHub 帳號**"
 
 #: ../../../contributing/local-development.md:20
 msgid ""
@@ -68,7 +68,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:23
 msgid "Workflow overview"
-msgstr ""
+msgstr "工作流程概覽"
 
 #: ../../../contributing/local-development.md:25
 msgid "{ref}`Find an issue to work on <finding-issues>`"
@@ -80,7 +80,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:27
 msgid "{ref}`Test your contribution <doc-testing>`"
-msgstr ""
+msgstr "{ref}`測試您的貢獻 <doc-testing>`"
 
 #: ../../../contributing/local-development.md:28
 msgid "{ref}`Submit it for review <submit-work>`"
@@ -212,7 +212,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:84
 msgid "Submit the pull request, and you're done!"
-msgstr ""
+msgstr "提交拉取請求，您就完成了！"
 
 #: ../../../contributing/local-development.md:87
 msgid "Local setup"
@@ -251,7 +251,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:104
 msgid "Get the documentation"
-msgstr ""
+msgstr "取得文件"
 
 #: ../../../contributing/local-development.md:106
 msgid "In your terminal, clone the Snap documentation repository by running:"
@@ -273,11 +273,11 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:117
 msgid "cd snap-docs\n"
-msgstr ""
+msgstr "cd snap-docs\n"
 
 #: ../../../contributing/local-development.md:121
 msgid "Create a new branch"
-msgstr ""
+msgstr "創建新的分支"
 
 #: ../../../contributing/local-development.md:123
 msgid ""
@@ -287,7 +287,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:126
 msgid "git pull\n"
-msgstr ""
+msgstr "git pull\n"
 
 #: ../../../contributing/local-development.md:131
 msgid ""
@@ -301,7 +301,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:137
 msgid "git checkout -b my-new-branch\n"
-msgstr ""
+msgstr "git checkout -b my-new-branch\n"
 
 #: ../../../contributing/local-development.md:141
 msgid ""
@@ -312,7 +312,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:145
 msgid "Build and preview"
-msgstr ""
+msgstr "建置與預覽"
 
 #: ../../../contributing/local-development.md:147
 msgid ""
@@ -322,7 +322,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:150
 msgid "make run\n"
-msgstr ""
+msgstr "make run\n"
 
 #: ../../../contributing/local-development.md:154
 msgid ""
@@ -341,7 +341,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:163
 msgid "export SPHINX_HOST=0.0.0.0\n"
-msgstr ""
+msgstr "export SPHINX_HOST=0.0.0.0\n"
 
 #: ../../../contributing/local-development.md:167
 msgid "The `make run` command should then work as expected."
@@ -355,7 +355,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:175
 msgid "Other build commands"
-msgstr ""
+msgstr "其他建置命令"
 
 #: ../../../contributing/local-development.md:177
 msgid "You can also use these commands for different purposes:"
@@ -379,7 +379,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:186
 msgid "Test your changes"
-msgstr ""
+msgstr "測試您的變更"
 
 #: ../../../contributing/local-development.md:188
 msgid ""
@@ -391,7 +391,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:193
 msgid "Manual testing"
-msgstr ""
+msgstr "手冊測試"
 
 #: ../../../contributing/local-development.md:195
 msgid ""
@@ -408,7 +408,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:202
 msgid "Creating redirects"
-msgstr ""
+msgstr "創建重新導向"
 
 #: ../../../contributing/local-development.md:204
 msgid ""
@@ -419,7 +419,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:208
 msgid "Internal redirects"
-msgstr ""
+msgstr "內部重新導向"
 
 #: ../../../contributing/local-development.md:210
 msgid ""
@@ -429,7 +429,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:213
 msgid "redirect/path/from/ redirect/path/to/\n"
-msgstr ""
+msgstr "redirect/path/from/ redirect/path/to/\n"
 
 #: ../../../contributing/local-development.md:217
 msgid ""
@@ -443,7 +443,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:224
 msgid "External redirects"
-msgstr ""
+msgstr "外部重新導向"
 
 #: ../../../contributing/local-development.md:226
 msgid ""
@@ -466,6 +466,11 @@ msgid ""
 "documentation/\",\n"
 "}\n"
 msgstr ""
+"redirects = {\n"
+"    \"example/source\": \"https://exampletarget.org\",\n"
+"    \"how-to/containers/lxc-containers\": \"https://linuxcontainers.org/lxc/"
+"documentation/\",\n"
+"}\n"
 
 #: ../../../contributing/local-development.md:239
 msgid ""
@@ -476,7 +481,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:244
 msgid "Submitting your pull request"
-msgstr ""
+msgstr "提交您的拉取請求"
 
 #: ../../../contributing/local-development.md:246
 msgid ""
@@ -486,7 +491,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:249
 msgid "Commit your changes"
-msgstr ""
+msgstr "送交您的變更"
 
 #: ../../../contributing/local-development.md:251
 msgid "Make sure all your proposed changes are committed:"
@@ -516,15 +521,15 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:265
 msgid "Push and create a pull request"
-msgstr ""
+msgstr "推送並創建拉取請求"
 
 #: ../../../contributing/local-development.md:267
 msgid "Push the changes to your fork:"
-msgstr ""
+msgstr "推送變更至您的分叉倉："
 
 #: ../../../contributing/local-development.md:269
 msgid "git push <your username> <branch name>\n"
-msgstr ""
+msgstr "git push <your username> <branch name>\n"
 
 #: ../../../contributing/local-development.md:273
 msgid ""
@@ -540,7 +545,7 @@ msgstr ""
 
 #: ../../../contributing/local-development.md:279
 msgid "Read the Docs preview"
-msgstr ""
+msgstr "Read the Docs 預覽"
 
 #: ../../../contributing/local-development.md:281
 msgid ""

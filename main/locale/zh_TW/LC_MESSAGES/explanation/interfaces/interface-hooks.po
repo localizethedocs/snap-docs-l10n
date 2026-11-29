@@ -80,19 +80,19 @@ msgstr ""
 
 #: ../../../explanation/interfaces/interface-hooks.md:22
 msgid "`disconnect-plug-<plugname>`"
-msgstr ""
+msgstr "`disconnect-plug-<plugname>`"
 
 #: ../../../explanation/interfaces/interface-hooks.md:23
 msgid "`disconnect-slot-<slotname>`"
-msgstr ""
+msgstr "`disconnect-slot-<slotname>`"
 
 #: ../../../explanation/interfaces/interface-hooks.md:24
 msgid "`unprepare-slot-<slotname>`"
-msgstr ""
+msgstr "`unprepare-slot-<slotname>`"
 
 #: ../../../explanation/interfaces/interface-hooks.md:25
 msgid "`unprepare-plug-<plugname>`"
-msgstr ""
+msgstr "`unprepare-plug-<plugname>`"
 
 #: ../../../explanation/interfaces/interface-hooks.md:27
 msgid ""

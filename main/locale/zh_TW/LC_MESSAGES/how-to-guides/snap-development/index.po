@@ -58,7 +58,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/index.md:8
 msgid "Snap development"
-msgstr ""
+msgstr "Snap 開發"
 
 #: ../../../how-to-guides/snap-development/index.md:10
 msgid ""

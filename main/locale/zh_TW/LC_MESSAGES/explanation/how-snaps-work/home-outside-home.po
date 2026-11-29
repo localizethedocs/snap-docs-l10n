@@ -146,6 +146,10 @@ msgid ""
 "  {sub(old,new,$6);print}' /etc/passwd > passwd.new\n"
 "$ sudo cp passwd.new /etc/passwd\n"
 msgstr ""
+"$ awk -vold=$\"OLD_HOME\" -vnew=$\"/home/$USER\" -F: ' BEGIN {OFS = \":\"} "
+"\\\n"
+"  {sub(old,new,$6);print}' /etc/passwd > passwd.new\n"
+"$ sudo cp passwd.new /etc/passwd\n"
 
 #: ../../../explanation/how-snaps-work/home-outside-home.md:63
 msgid ""

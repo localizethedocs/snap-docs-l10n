@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/system-usernames.md:2
 msgid "System usernames"
-msgstr ""
+msgstr "系統使用者名稱"
 
 #: ../../../explanation/snap-development/system-usernames.md:4
 msgid ""
@@ -141,6 +141,8 @@ msgid ""
 "$SNAP/usr/bin/setpriv --clear-groups --reuid snap_daemon \\\n"
 "  --regid snap_daemon -- <your command>\n"
 msgstr ""
+"$SNAP/usr/bin/setpriv --clear-groups --reuid snap_daemon \\\n"
+"  --regid snap_daemon -- <your command>\n"
 
 #: ../../../explanation/snap-development/system-usernames.md:60
 msgid ""
@@ -153,6 +155,8 @@ msgid ""
 "LD_PRELOAD=$SNAP_COMMON/wraplib.so $SNAP/usr/bin/setpriv \\\n"
 "  --clear-groups --reuid snap_daemon --regid snap_daemon -- <your command>\n"
 msgstr ""
+"LD_PRELOAD=$SNAP_COMMON/wraplib.so $SNAP/usr/bin/setpriv \\\n"
+"  --clear-groups --reuid snap_daemon --regid snap_daemon -- <your command>\n"
 
 #: ../../../explanation/snap-development/system-usernames.md:67
 msgid ""
@@ -241,6 +245,12 @@ msgid ""
 "    chgrp root \"$SNAP_DATA/dir\"  # not needed but shown for clarity\n"
 "fi\n"
 msgstr ""
+"if [ ! -d \"$SNAP_DATA/dir\" ]; then\n"
+"    mkdir \"$SNAP_DATA/dir\"\n"
+"    chmod 770 \"$SNAP_DATA/dir\" # must be before chown\n"
+"    chown snap_daemon \"$SNAP_DATA/dir\"\n"
+"    chgrp root \"$SNAP_DATA/dir\"  # not needed but shown for clarity\n"
+"fi\n"
 
 #: ../../../explanation/snap-development/system-usernames.md:99
 msgid ""
@@ -274,7 +284,7 @@ msgstr ""
 
 #: ../../../explanation/snap-development/system-usernames.md:107
 msgid "References"
-msgstr ""
+msgstr "參考資料"
 
 #: ../../../explanation/snap-development/system-usernames.md:109
 msgid "https://forum.snapcraft.io/t/multiple-users-and-groups-in-snaps/1461"

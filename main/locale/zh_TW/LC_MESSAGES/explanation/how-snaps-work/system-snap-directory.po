@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/system-snap-directory.md:8
 msgid "System snap directory"
-msgstr ""
+msgstr "系統 snap 目錄"
 
 #: ../../../explanation/how-snaps-work/system-snap-directory.md:10
 msgid ""
@@ -59,6 +59,8 @@ msgid ""
 "$ du -hs /snap/vlc\n"
 "766M    /snap/vlc\n"
 msgstr ""
+"$ du -hs /snap/vlc\n"
+"766M    /snap/vlc\n"
 
 #: ../../../explanation/how-snaps-work/system-snap-directory.md:29
 msgid ""
@@ -78,6 +80,13 @@ msgid ""
 "/dev/loop12     196M  196M     0 100% /snap/vlc/555\n"
 "[...]\n"
 msgstr ""
+"$ mount | grep vlc\n"
+"/var/lib/snapd/snaps/vlc_555.snap on /snap/vlc/555 type squashfs "
+"(ro,nodev,relatime,x-gdu.hide)\n"
+"$ df -h \n"
+"Filesystem      Size  Used Avail Use% Mounted on\n"
+"/dev/loop12     196M  196M     0 100% /snap/vlc/555\n"
+"[...]\n"
 
 #: ../../../explanation/how-snaps-work/system-snap-directory.md:40
 msgid ""

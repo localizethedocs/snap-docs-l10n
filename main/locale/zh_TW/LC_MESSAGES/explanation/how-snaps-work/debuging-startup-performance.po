@@ -40,6 +40,13 @@ msgid ""
 "  0.086s /usr/lib/snapd/snap-exec\n"
 "Total time: 0.270s\n"
 msgstr ""
+"$ snap run --trace-exec  test-snapd-tools.echo hello\n"
+"hello\n"
+"Slowest 3 exec calls during snap run:\n"
+"  0.010s snap-update-ns\n"
+"  0.177s /snap/core/6135/usr/lib/snapd/snap-confine\n"
+"  0.086s /usr/lib/snapd/snap-exec\n"
+"Total time: 0.270s\n"
 
 #: ../../../explanation/how-snaps-work/debuging-startup-performance.md:16
 msgid ""

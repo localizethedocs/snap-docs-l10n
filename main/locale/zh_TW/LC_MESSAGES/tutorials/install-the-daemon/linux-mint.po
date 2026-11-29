@@ -26,7 +26,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:8
 msgid "Install snap on Linux Mint"
-msgstr ""
+msgstr "在 Linux Mint 上安裝 snap"
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:10
 msgid ""
@@ -104,4 +104,4 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:47
 msgid "Snap is now installed and ready to go!"
-msgstr ""
+msgstr "Snap 現已安裝完成並準備就緒！"

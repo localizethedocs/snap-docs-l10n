@@ -190,6 +190,8 @@ msgid ""
 "$ snap get system/snaps/state snaps.firefox.status\n"
 "enabled\n"
 msgstr ""
+"$ snap get system/snaps/state snaps.firefox.status\n"
+"enabled\n"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:77
 msgid ""
@@ -230,6 +232,11 @@ msgid ""
 "$ snap get system/snaps/state snaps.spotify.status\n"
 "disabled\n"
 msgstr ""
+"$ snap get system/snaps/state snaps.firefox.status\n"
+"enabled\n"
+"\n"
+"$ snap get system/snaps/state snaps.spotify.status\n"
+"disabled\n"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:103
 msgid "Nested paths"
@@ -546,23 +553,23 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:267
 msgid "`load-view-<plug>`"
-msgstr ""
+msgstr "`load-view-<plug>`"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:268
 msgid "`query-view-<plug>`"
-msgstr ""
+msgstr "`query-view-<plug>`"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:269
 msgid "`change-view-<plug>`"
-msgstr ""
+msgstr "`change-view-<plug>`"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:270
 msgid "`save-view-<plug>`"
-msgstr ""
+msgstr "`save-view-<plug>`"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:271
 msgid "`observe-view-<plug>`"
-msgstr ""
+msgstr "`observe-view-<plug>`"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:273
 msgid ""
@@ -647,6 +654,11 @@ msgid ""
 "$ snapctl get --view --previous :plug-name path.modified\n"
 "<old_data>\n"
 msgstr ""
+"$ snapctl get --view :plug-name path.modified\n"
+"<new_data>\n"
+"\n"
+"$ snapctl get --view --previous :plug-name path.modified\n"
+"<old_data>\n"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:298
 msgid ""
@@ -656,7 +668,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:300
 msgid "$ snapctl fail <reason>\n"
-msgstr ""
+msgstr "$ snapctl fail <reason>\n"
 
 #: ../../../explanation/how-snaps-work/confdb-configuration-mechanism.md:304
 msgid ""

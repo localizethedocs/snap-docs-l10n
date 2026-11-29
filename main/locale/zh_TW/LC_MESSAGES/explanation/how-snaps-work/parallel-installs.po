@@ -142,15 +142,15 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:57
 msgid "`hello-world`"
-msgstr ""
+msgstr "`hello-world`"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:58
 msgid "`hello-world_foo`"
-msgstr ""
+msgstr "`hello-world_foo`"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:59
 msgid "`hello-world_0123456789`"
-msgstr ""
+msgstr "`hello-world_0123456789`"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:61
 msgid ""
@@ -181,6 +181,8 @@ msgid ""
 "$ snap remove hello-world_foo\n"
 "hello-world_foo removed\n"
 msgstr ""
+"$ snap remove hello-world_foo\n"
+"hello-world_foo removed\n"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:74
 msgid "Interfaces"
@@ -215,6 +217,24 @@ msgid ""
 "network       xkcd-webserver_foo:network       :network       manual\n"
 "network-bind  xkcd-webserver_foo:network-bind  :network-bind  -\n"
 msgstr ""
+"$ snap connections xkcd-webserver_foo\n"
+"Interface     Plug                             Slot           Notes\n"
+"network       xkcd-webserver_foo:network       :network       -\n"
+"network-bind  xkcd-webserver_foo:network-bind  :network-bind  -\n"
+"\n"
+"$ sudo snap disconnect xkcd-webserver_foo:network\n"
+"\n"
+"$ snap connections xkcd-webserver_foo\n"
+"Interface     Plug                             Slot           Notes\n"
+"network       xkcd-webserver_foo:network       -              -\n"
+"network-bind  xkcd-webserver_foo:network-bind  :network-bind  -\n"
+"\n"
+"$ sudo snap connect xkcd-webserver_foo:network\n"
+"\n"
+"$ snap connections xkcd-webserver_foo\n"
+"Interface     Plug                             Slot           Notes\n"
+"network       xkcd-webserver_foo:network       :network       manual\n"
+"network-bind  xkcd-webserver_foo:network-bind  :network-bind  -\n"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:99
 msgid ""
@@ -441,31 +461,31 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "snap"
-msgstr ""
+msgstr "snap"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "hello-world"
-msgstr ""
+msgstr "hello-world"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "hello-world_foo"
-msgstr ""
+msgstr "hello-world_foo"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP_NAME"
-msgstr ""
+msgstr "SNAP_NAME"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP_INSTANCE_NAME"
-msgstr ""
+msgstr "SNAP_INSTANCE_NAME"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP_INSTANCE_KEY"
-msgstr ""
+msgstr "SNAP_INSTANCE_KEY"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "foo"
-msgstr ""
+msgstr "foo"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:219
 msgid ""
@@ -480,35 +500,35 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/snap/hello-world/27"
-msgstr ""
+msgstr "/snap/hello-world/27"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/snap/hello-world_foo/27"
-msgstr ""
+msgstr "/snap/hello-world_foo/27"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "system data"
-msgstr ""
+msgstr "系統資料"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/var/snap/hello-world/"
-msgstr ""
+msgstr "/var/snap/hello-world/"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/var/snap/hello-world_foo/"
-msgstr ""
+msgstr "/var/snap/hello-world_foo/"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "user data"
-msgstr ""
+msgstr "使用者資料"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "$HOME/snap/hello-world/"
-msgstr ""
+msgstr "$HOME/snap/hello-world/"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "$HOME/snap/hello-world_foo/"
-msgstr ""
+msgstr "$HOME/snap/hello-world_foo/"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:228
 msgid ""
@@ -519,23 +539,23 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP"
-msgstr ""
+msgstr "SNAP"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP_DATA"
-msgstr ""
+msgstr "SNAP_DATA"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/var/snap/hello-world/27"
-msgstr ""
+msgstr "/var/snap/hello-world/27"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP_COMMON"
-msgstr ""
+msgstr "SNAP_COMMON"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/var/snap/hello-world/common"
-msgstr ""
+msgstr "/var/snap/hello-world/common"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:236
 msgid ""
@@ -545,53 +565,53 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP_USER_DATA"
-msgstr ""
+msgstr "SNAP_USER_DATA"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/home/<usr>/snap/hello-world/27"
-msgstr ""
+msgstr "/home/<usr>/snap/hello-world/27"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:240
 #: ../../../explanation/how-snaps-work/parallel-installs.md:241
 #: ../../../explanation/how-snaps-work/parallel-installs.md:242
 msgid "<usr>"
-msgstr ""
+msgstr "<usr>"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/home/<usr>/snap/hello-world_foo/27"
-msgstr ""
+msgstr "/home/<usr>/snap/hello-world_foo/27"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "SNAP_USER_COMMON"
-msgstr ""
+msgstr "SNAP_USER_COMMON"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/home/<usr>/snap/hello-world/common"
-msgstr ""
+msgstr "/home/<usr>/snap/hello-world/common"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/home/<usr>/snap/hello-world_foo/common"
-msgstr ""
+msgstr "/home/<usr>/snap/hello-world_foo/common"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "HOME"
-msgstr ""
+msgstr "HOME"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "XDG_RUNTIME_DIR"
-msgstr ""
+msgstr "XDG_RUNTIME_DIR"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/run/user/<uid>/snap.hello-world"
-msgstr ""
+msgstr "/run/user/<uid>/snap.hello-world"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:243
 msgid "<uid>"
-msgstr ""
+msgstr "<uid>"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:0
 msgid "/run/user/<uid>/snap.hello-world_foo"
-msgstr ""
+msgstr "/run/user/<uid>/snap.hello-world_foo"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:246
 msgid "Snaps that are unsupported as parallel instances"
@@ -1188,7 +1208,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:460
 msgid "snap services <snap-instance-name>\n"
-msgstr ""
+msgstr "snap services <snap-instance-name>\n"
 
 #: ../../../explanation/how-snaps-work/parallel-installs.md:464
 msgid "Clear the failed state before applying the new port configuration:"

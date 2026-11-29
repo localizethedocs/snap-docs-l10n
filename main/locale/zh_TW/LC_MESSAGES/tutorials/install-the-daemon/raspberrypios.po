@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/raspberrypios.md:8
 msgid "Install snap on Raspberry Pi OS"
-msgstr ""
+msgstr "在 Raspberry Pi OS 上安裝 snap"
 
 #: ../../../tutorials/install-the-daemon/raspberrypios.md:10
 msgid ""

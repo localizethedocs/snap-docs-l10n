@@ -58,7 +58,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:22
 msgid "snap refresh --tracking vlc\n"
-msgstr ""
+msgstr "snap refresh --tracking vlc\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:26
 msgid "Tracks"
@@ -74,7 +74,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:30
 msgid "snap install vlc --channel=latest/edge\n"
-msgstr ""
+msgstr "snap install vlc --channel=latest/edge\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:34
 msgid ""
@@ -119,6 +119,18 @@ msgid ""
 "  esr/edge:         ↑                                     \n"
 "[...]\n"
 msgstr ""
+"$ snap info firefox\n"
+"[...]\n"
+"channels:\n"
+"  latest/stable:    149.0.2-1     2026-04-08 (8107) 287MB -\n"
+"  latest/candidate: 150.0-1       2026-04-16 (8172) 288MB -\n"
+"  latest/beta:      150.0b10-1    2026-04-15 (8166) 288MB -\n"
+"  latest/edge:      151.0a1       2026-04-17 (8175) 310MB -\n"
+"  esr/stable:       140.9.1esr-1  2026-04-07 (8106) 259MB -\n"
+"  esr/candidate:    140.10.0esr-1 2026-04-15 (8162) 259MB -\n"
+"  esr/beta:         ↑                                     \n"
+"  esr/edge:         ↑                                     \n"
+"[...]\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:57
 msgid ""
@@ -135,7 +147,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:61
 msgid "snap install firefox --channel=esr/stable\n"
-msgstr ""
+msgstr "snap install firefox --channel=esr/stable\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:65
 msgid ""
@@ -145,7 +157,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:67
 msgid "snap refresh firefox --channel=esr/stable\n"
-msgstr ""
+msgstr "snap refresh firefox --channel=esr/stable\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:71
 msgid ""
@@ -243,7 +255,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:99
 msgid "sudo snap install vlc\n"
-msgstr ""
+msgstr "sudo snap install vlc\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:103
 msgid ""
@@ -253,7 +265,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:105
 msgid "sudo snap install --channel=beta vlc\n"
-msgstr ""
+msgstr "sudo snap install --channel=beta vlc\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:109
 msgid ""
@@ -275,7 +287,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:116
 msgid "sudo snap switch --channel=stable vlc\n"
-msgstr ""
+msgstr "sudo snap switch --channel=stable vlc\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:120
 msgid ""
@@ -286,7 +298,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:123
 msgid "sudo snap refresh --channel=stable vlc\n"
-msgstr ""
+msgstr "sudo snap refresh --channel=stable vlc\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:127
 msgid ""
@@ -314,7 +326,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:141
 msgid "Branches"
-msgstr ""
+msgstr "分支"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:143
 msgid ""
@@ -390,6 +402,10 @@ msgid ""
 "Channel latest/stable for hello-world is closed; temporarily forwarding to "
 "edge.\n"
 msgstr ""
+"$ snap install hello-world --revision=28\n"
+"hello-world (edge) 6.3 from Canonical✓ installed\n"
+"Channel latest/stable for hello-world is closed; temporarily forwarding to "
+"edge.\n"
 
 #: ../../../explanation/how-snaps-work/channels-and-tracks.md:166
 msgid ""
@@ -412,3 +428,14 @@ msgid ""
 "24      2016-04-19T15:37:06Z  all       6          latest/beta,latest/"
 "candidate,latest/edge,latest/stable\n"
 msgstr ""
+"$ snapcraft list-revisions hello-world\n"
+"Rev.    Uploaded              Arches    Version    Channels\n"
+"29      2019-04-17T16:43:58Z  all       6.4        latest/beta*,latest/"
+"candidate*,latest/edge*,latest/stable*\n"
+"28      2017-11-20T07:59:46Z  all       6.3        latest/edge\n"
+"27      2016-07-12T16:37:23Z  all       6.3        latest/beta,latest/"
+"candidate,latest/edge,latest/stable\n"
+"26      2016-05-31T07:02:32Z  all       6.1        latest/edge,latest/"
+"stable\n"
+"24      2016-04-19T15:37:06Z  all       6          latest/beta,latest/"
+"candidate,latest/edge,latest/stable\n"

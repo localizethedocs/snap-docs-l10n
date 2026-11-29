@@ -109,6 +109,9 @@ msgid ""
 "To run a command as administrator (user \"root\"), use \"sudo <command>\".\n"
 "See \"man sudo_root\" for details.\n"
 msgstr ""
+"$ snap run --shell mysnap.mycommand\n"
+"To run a command as administrator (user \"root\"), use \"sudo <command>\".\n"
+"See \"man sudo_root\" for details.\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:37
 msgid ""
@@ -162,7 +165,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:53
 msgid "sudo snap install strace-static\n"
-msgstr ""
+msgstr "sudo snap install strace-static\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:57
 msgid ""
@@ -172,7 +175,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:59
 msgid "snap run --strace <snap-name>\n"
-msgstr ""
+msgstr "snap run --strace <snap-name>\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:63
 msgid ""
@@ -188,7 +191,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:67
 msgid "snap run --strace=--raw <snap-name>\n"
-msgstr ""
+msgstr "snap run --strace=--raw <snap-name>\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:71
 msgid ""
@@ -199,7 +202,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:73
 msgid "Developer mode"
-msgstr ""
+msgstr "開發者模式"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:75
 msgid ""
@@ -236,7 +239,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:89
 msgid "`snap` command's version,"
-msgstr ""
+msgstr "`snap` 命令的版本、"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:90
 msgid "active model assertion,"
@@ -303,6 +306,7 @@ msgstr ""
 msgid ""
 "sudo /snap/snapd/current/usr/lib/snapd/snap-debug-info.sh > snap-debug.log\n"
 msgstr ""
+"sudo /snap/snapd/current/usr/lib/snapd/snap-debug-info.sh > snap-debug.log\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:110
 msgid "Debugging policy violation logs"
@@ -395,7 +399,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:153
 msgid "$ sudo journalctl --since=yesterday | grep audit\n"
-msgstr ""
+msgstr "$ sudo journalctl --since=yesterday | grep audit\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:157
 msgid ""
@@ -414,6 +418,8 @@ msgid ""
 "$ sudo sysctl -w kernel.printk_ratelimit=0 ; journalctl --follow | grep "
 "audit\n"
 msgstr ""
+"$ sudo sysctl -w kernel.printk_ratelimit=0 ; journalctl --follow | grep "
+"audit\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:165
 msgid "As shown above, kernel log rate limiting can be disabled manually with:"
@@ -421,7 +427,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:166
 msgid "$ sudo sysctl -w kernel.printk_ratelimit=0\n"
-msgstr ""
+msgstr "$ sudo sysctl -w kernel.printk_ratelimit=0\n"
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:170
 msgid "Understanding AppArmor violations"
@@ -454,7 +460,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:182
 msgid "For example:"
-msgstr ""
+msgstr "例如："
 
 #: ../../../how-to-guides/snap-development/debug-snaps.md:184
 msgid "build the  snap"

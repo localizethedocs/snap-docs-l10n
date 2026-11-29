@@ -68,7 +68,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/snap-performance.md:20
 msgid "Execution time"
-msgstr ""
+msgstr "執行時間"
 
 #: ../../../explanation/how-snaps-work/snap-performance.md:22
 msgid ""
@@ -83,7 +83,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/snap-performance.md:26
 msgid "snap debug timings <change-id>\n"
-msgstr ""
+msgstr "snap debug timings <change-id>\n"
 
 #: ../../../explanation/how-snaps-work/snap-performance.md:30
 msgid ""
@@ -469,10 +469,17 @@ msgid ""
 " ^                              170ms            -    query store for "
 "catalogs\n"
 msgstr ""
+"$ snap debug timings --ensure=refresh-catalogs\n"
+"ID                Status        Doing      Undoing  Summary\n"
+"refresh-catalogs                309ms            -  \n"
+" ^                               69ms            -    query store for "
+"sections\n"
+" ^                              170ms            -    query store for "
+"catalogs\n"
 
 #: ../../../explanation/how-snaps-work/snap-performance.md:206
 msgid "Subsystem startup times"
-msgstr ""
+msgstr "子系統啟動時間"
 
 #: ../../../explanation/how-snaps-work/snap-performance.md:208
 msgid ""
@@ -498,6 +505,21 @@ msgid ""
 " ^                        5ms            -    load unchanged security "
 "profiles of snap \"vlc\"\n"
 msgstr ""
+"$ snap debug timings --startup=ifacemgr\n"
+"ID        Status        Doing      Undoing  Summary\n"
+"ifacemgr                    -            -  \n"
+" ^                        8ms            -    setup security backend "
+"\"apparmor\" for snap \"core\"\n"
+" ^                        7ms            -    setup security backend "
+"\"mount\" for snap \"lxd\"\n"
+" ^                       16ms            -    setup security backend "
+"\"apparmor\" for snap \"lxd\"\n"
+" ^                       12ms            -    load unchanged security "
+"profiles of snap \"lxd\"\n"
+" ^                        7ms            -    setup security backend "
+"\"apparmor\" for snap \"vlc\"\n"
+" ^                        5ms            -    load unchanged security "
+"profiles of snap \"vlc\"\n"
 
 #: ../../../explanation/how-snaps-work/snap-performance.md:222
 msgid ""

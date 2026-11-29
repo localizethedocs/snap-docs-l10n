@@ -66,8 +66,8 @@ msgid ""
 "allowing developers to focus on their applications while users get a "
 "consistent experience across platforms."
 msgstr ""
-"Snap 守護行程（\\ *snapd*\\ ）負責處理安裝、隔離與更新，讓開發者能專注於應用"
-"程式開發，同時讓使用者在不同平台上獲得一致的體驗。"
+"Snap 守護行程（*snapd*）負責處理安裝、隔離與更新，讓開發者能專注於應用程式開"
+"發，同時讓使用者在不同平台上獲得一致的體驗。"
 
 #: ../../../index.md:16
 msgid ""
@@ -101,7 +101,7 @@ msgstr ""
 #: ../../../index.md:26
 msgid ""
 "Get snap running and take a tour of its core features before diving deeper."
-msgstr ""
+msgstr "在深入了解之前，先讓 snap 執行起來並導覽其核心功能。"
 
 #: ../../../index.md:28
 msgid ""
@@ -233,7 +233,7 @@ msgstr ""
 msgid ""
 "**Desktop integration**: {ref}`XDG desktop portals <interfaces-xdg-desktop-"
 "portals>`"
-msgstr ""
+msgstr "**桌面整合**：{ref}`XDG 桌面門戶 <interfaces-xdg-desktop-portals>`"
 
 #: ../../../index.md:57
 msgid ""
@@ -344,7 +344,7 @@ msgstr ""
 
 #: ../../../index.md:83
 msgid "[Join the Discourse forum](https://forum.snapcraft.io/)"
-msgstr ""
+msgstr "[加入 Discourse 論壇](https://forum.snapcraft.io/)"
 
 #: ../../../index.md:84
 msgid "[Interactive chat on Matrix.org](https://matrix.to/#/#snapd:ubuntu.com)"
@@ -356,10 +356,12 @@ msgstr ""
 
 #: ../../../index.md:86
 msgid "[Project roadmap](https://forum.snapcraft.io/t/the-snapd-roadmap/1973)"
-msgstr ""
+msgstr "[專案路線圖](https://forum.snapcraft.io/t/the-snapd-roadmap/1973)"
 
 #: ../../../index.md:88
 msgid ""
 "Thinking about using snap for your next project? [Get in touch!](https://"
 "forum.snapcraft.io/)"
 msgstr ""
+"考慮在您的下一個專案中使用 snap 嗎？[歡迎與我們聯繫！](https://"
+"forum.snapcraft.io/)"

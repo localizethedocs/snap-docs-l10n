@@ -94,7 +94,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/revisions.md:41
 msgid "Revision package management"
-msgstr ""
+msgstr "修訂版軟體包管理"
 
 #: ../../../explanation/how-snaps-work/revisions.md:43
 msgid ""
@@ -125,6 +125,8 @@ msgid ""
 "$ snap install hello-world --revision 27\n"
 "hello-world 6.3 from Canonical✓ installed\n"
 msgstr ""
+"$ snap install hello-world --revision 27\n"
+"hello-world 6.3 from Canonical✓ installed\n"
 
 #: ../../../explanation/how-snaps-work/revisions.md:58
 msgid ""
@@ -153,7 +155,7 @@ msgstr ""
 
 #: ../../../explanation/how-snaps-work/revisions.md:69
 msgid "Data management"
-msgstr ""
+msgstr "資料管理"
 
 #: ../../../explanation/how-snaps-work/revisions.md:71
 msgid ""

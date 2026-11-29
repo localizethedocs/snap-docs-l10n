@@ -46,7 +46,7 @@ msgstr ""
 
 #: ../../../explanation/security/decommissioning.md:14
 msgid "Ubuntu Core systems"
-msgstr ""
+msgstr "Ubuntu Core 系統"
 
 #: ../../../explanation/security/decommissioning.md:16
 msgid ""
@@ -85,7 +85,7 @@ msgstr ""
 
 #: ../../../explanation/security/decommissioning.md:26
 msgid "Classic systems"
-msgstr ""
+msgstr "經典系統"
 
 #: ../../../explanation/security/decommissioning.md:28
 msgid ""
@@ -187,23 +187,23 @@ msgstr ""
 
 #: ../../../explanation/security/decommissioning.md:59
 msgid "`/var/snap`"
-msgstr ""
+msgstr "`/var/snap`"
 
 #: ../../../explanation/security/decommissioning.md:60
 msgid "`/var/lib/snapd/`"
-msgstr ""
+msgstr "`/var/lib/snapd/`"
 
 #: ../../../explanation/security/decommissioning.md:61
 msgid "`/var/cache/snapd/`"
-msgstr ""
+msgstr "`/var/cache/snapd/`"
 
 #: ../../../explanation/security/decommissioning.md:62
 msgid "`/snap/`"
-msgstr ""
+msgstr "`/snap/`"
 
 #: ../../../explanation/security/decommissioning.md:64
 msgid "User data"
-msgstr ""
+msgstr "使用者資料"
 
 #: ../../../explanation/security/decommissioning.md:66
 msgid ""

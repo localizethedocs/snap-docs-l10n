@@ -108,7 +108,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:56
 msgid "Authentication"
-msgstr ""
+msgstr "認證"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:58
 msgid "The API incorporates three levels of access:"
