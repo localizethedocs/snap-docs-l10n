@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-27 18:16:26 +0100",
-      "hash" : "37cc04b6e77b4b2ad7eee28b40770a168d5e8f44",
-      "title" : "drop dependency on removed rst2html package (#710)"
+      "date" : "2026-11-30 16:31:15 +0100",
+      "hash" : "f996c724a5f134fa886e15f38d47a9709bde7ed7",
+      "title" : "reference: add dracut-support interface page (#713)"
     }
   },
   "type" : "branch",

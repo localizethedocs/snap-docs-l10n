@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-11-30 20:36+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -741,7 +741,7 @@ msgstr ""
 #: ../../../explanation/security/security-policies.md:241
 msgid ""
 "{ref}`How to request store approval for snap policy changes <interfaces-"
-"reviewing-classic-confinement-snaps>`"
+"process-for-aliases-auto-connections-and-tracks>`"
 msgstr ""
 
 #: ../../../explanation/security/security-policies.md:243
