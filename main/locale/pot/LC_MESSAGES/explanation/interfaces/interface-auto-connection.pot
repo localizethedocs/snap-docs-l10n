@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-11-30 20:36+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -68,9 +68,9 @@ msgstr ""
 
 #: ../../../explanation/interfaces/interface-auto-connection.md:17
 msgid ""
-"See {ref}`Process for aliases, auto-connections and tracks <interfaces-"
-"process-for-aliases-auto-connections-and-tracks>` for details on how to "
-"submit an auto-connection is requested ."
+"See {ref}`Store-reviews: process and criteria <interfaces-process-for-"
+"aliases-auto-connections-and-tracks>` for details on how to submit an auto-"
+"connection is requested ."
 msgstr ""
 
 #: ../../../explanation/interfaces/interface-auto-connection.md:19
