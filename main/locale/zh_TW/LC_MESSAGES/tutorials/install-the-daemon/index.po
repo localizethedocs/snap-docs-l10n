@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,47 +19,47 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "AlmaLinux OS"
-msgstr ""
+msgstr "AlmaLinux OS"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "Arch Linux"
-msgstr ""
+msgstr "Arch Linux"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "CentOS"
-msgstr ""
+msgstr "CentOS"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "Elementary OS"
-msgstr ""
+msgstr "Elementary OS"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "Fedora"
-msgstr ""
+msgstr "Fedora"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "GalliumOS"
-msgstr ""
+msgstr "GalliumOS"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "Kali Linux"
-msgstr ""
+msgstr "Kali Linux"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "Linux Mint"
-msgstr ""
+msgstr "Linux Mint"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "Manjaro Linux"
-msgstr ""
+msgstr "Manjaro Linux"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "KDE Neon"
-msgstr ""
+msgstr "KDE Neon"
 
 #: ../../../tutorials/install-the-daemon/index.md:47
 msgid "openMandriva"
@@ -101,7 +101,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/index.md:8
 msgid "Install the daemon"
-msgstr ""
+msgstr "安裝守護進程"
 
 #: ../../../tutorials/install-the-daemon/index.md:10
 msgid ""
@@ -160,7 +160,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "[Zorin OS](https://zorinos.com/)"
-msgstr ""
+msgstr "[Zorin OS](https://zorinos.com/)"
 
 #: ../../../tutorials/install-the-daemon/index.md:29
 msgid "Without snap"
@@ -174,76 +174,77 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`AlmaLinux OS <tutorials-install-the-daemon-almalinux-os>`"
-msgstr ""
+msgstr "{ref}`AlmaLinux OS <tutorials-install-the-daemon-almalinux-os>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Arch Linux <tutorials-install-the-daemon-arch-linux>`"
-msgstr ""
+msgstr "{ref}`Arch Linux <tutorials-install-the-daemon-arch-linux>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`CentOS <interfaces-installing-snap-on-centos>`"
-msgstr ""
+msgstr "{ref}`CentOS <interfaces-installing-snap-on-centos>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Debian <tutorials-install-the-daemon-debian>`"
-msgstr ""
+msgstr "{ref}`Debian <tutorials-install-the-daemon-debian>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`elementary OS <tutorials-install-the-daemon-elementary-os>`"
-msgstr ""
+msgstr "{ref}`elementary OS <tutorials-install-the-daemon-elementary-os>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Fedora <tutorials-install-the-daemon-fedora>`"
-msgstr ""
+msgstr "{ref}`Fedora <tutorials-install-the-daemon-fedora>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`GalliumOS <interfaces-installing-snap-on-galliumos>`"
-msgstr ""
+msgstr "{ref}`GalliumOS <interfaces-installing-snap-on-galliumos>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Kali Linux <interfaces-installing-snap-on-kali>`"
-msgstr ""
+msgstr "{ref}`Kali Linux <interfaces-installing-snap-on-kali>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`KDE Neon* <interfaces-installing-snap-on-kde-neon>`"
-msgstr ""
+msgstr "{ref}`KDE Neon* <interfaces-installing-snap-on-kde-neon>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Linux Mint <tutorials-install-the-daemon-linux-mint>`"
-msgstr ""
+msgstr "{ref}`Linux Mint <tutorials-install-the-daemon-linux-mint>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Manjaro* <tutorials-install-the-daemon-manjaro-linux>`"
-msgstr ""
+msgstr "{ref}`Manjaro* <tutorials-install-the-daemon-manjaro-linux>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`OpenMandriva <tutorials-install-the-daemon-openmandriva>`"
-msgstr ""
+msgstr "{ref}`OpenMandriva <tutorials-install-the-daemon-openmandriva>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`openSUSE <tutorials-install-the-daemon-opensuse>`"
-msgstr ""
+msgstr "{ref}`openSUSE <tutorials-install-the-daemon-opensuse>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid ""
 "{ref}`Parrot Security OS <interfaces-installing-snap-on-parrot-security-os>`"
 msgstr ""
+"{ref}`Parrot Security OS <interfaces-installing-snap-on-parrot-security-os>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Pop!_OS <tutorials-install-the-daemon-pop-os>`"
-msgstr ""
+msgstr "{ref}`Pop!_OS <tutorials-install-the-daemon-pop-os>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Raspberry Pi OS <interfaces-installing-snap-on-raspbian>`"
-msgstr ""
+msgstr "{ref}`Raspberry Pi OS <interfaces-installing-snap-on-raspbian>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Rocky Linux <tutorials-install-the-daemon-rocky-linux>`"
-msgstr ""
+msgstr "{ref}`Rocky Linux <tutorials-install-the-daemon-rocky-linux>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:0
 msgid "{ref}`Ubuntu* <tutorials-install-the-daemon-ubuntu>`"
-msgstr ""
+msgstr "{ref}`Ubuntu* <tutorials-install-the-daemon-ubuntu>`"
 
 #: ../../../tutorials/install-the-daemon/index.md:45
 msgid ""

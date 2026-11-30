@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -336,7 +336,7 @@ msgstr ""
 
 #: ../../../index.md:81
 msgid "[Our Code of Conduct](https://ubuntu.com/community/code-of-conduct)"
-msgstr ""
+msgstr "[我們的行為守則](https://ubuntu.com/community/code-of-conduct)"
 
 #: ../../../index.md:82
 msgid "[Get support](https://forum.snapcraft.io/c/snap/14)"

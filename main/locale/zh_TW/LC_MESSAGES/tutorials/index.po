@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,11 +19,11 @@ msgstr ""
 
 #: ../../../tutorials/index.md:12 ../../../tutorials/index.md:54
 msgid "Get started"
-msgstr ""
+msgstr "開始使用"
 
 #: ../../../tutorials/index.md:54
 msgid "Install the daemon"
-msgstr ""
+msgstr "安裝守護進程"
 
 #: ../../../tutorials/index.md:0
 msgid ""
@@ -118,11 +118,11 @@ msgstr ""
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`AlmaLinux OS <tutorials-install-the-daemon-almalinux-os>`"
-msgstr ""
+msgstr "{ref}`AlmaLinux OS <tutorials-install-the-daemon-almalinux-os>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Arch Linux <tutorials-install-the-daemon-arch-linux>`"
-msgstr ""
+msgstr "{ref}`Arch Linux <tutorials-install-the-daemon-arch-linux>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`CentOS <interfaces-installing-snap-on-centos>`"
@@ -130,15 +130,15 @@ msgstr ""
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Debian <tutorials-install-the-daemon-debian>`"
-msgstr ""
+msgstr "{ref}`Debian <tutorials-install-the-daemon-debian>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`elementary OS <tutorials-install-the-daemon-elementary-os>`"
-msgstr ""
+msgstr "{ref}`elementary OS <tutorials-install-the-daemon-elementary-os>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Fedora <tutorials-install-the-daemon-fedora>`"
-msgstr ""
+msgstr "{ref}`Fedora <tutorials-install-the-daemon-fedora>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`GalliumOS <interfaces-installing-snap-on-galliumos>`"
@@ -154,19 +154,19 @@ msgstr ""
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Linux Mint <tutorials-install-the-daemon-linux-mint>`"
-msgstr ""
+msgstr "{ref}`Linux Mint <tutorials-install-the-daemon-linux-mint>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Manjaro* <tutorials-install-the-daemon-manjaro-linux>`"
-msgstr ""
+msgstr "{ref}`Manjaro* <tutorials-install-the-daemon-manjaro-linux>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`OpenMandriva <tutorials-install-the-daemon-openmandriva>`"
-msgstr ""
+msgstr "{ref}`OpenMandriva <tutorials-install-the-daemon-openmandriva>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`openSUSE <tutorials-install-the-daemon-opensuse>`"
-msgstr ""
+msgstr "{ref}`openSUSE <tutorials-install-the-daemon-opensuse>`"
 
 #: ../../../tutorials/index.md:0
 msgid ""
@@ -175,7 +175,7 @@ msgstr ""
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Pop!_OS <tutorials-install-the-daemon-pop-os>`"
-msgstr ""
+msgstr "{ref}`Pop!_OS <tutorials-install-the-daemon-pop-os>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Raspberry Pi OS <interfaces-installing-snap-on-raspbian>`"
@@ -183,11 +183,11 @@ msgstr ""
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Rocky Linux <tutorials-install-the-daemon-rocky-linux>`"
-msgstr ""
+msgstr "{ref}`Rocky Linux <tutorials-install-the-daemon-rocky-linux>`"
 
 #: ../../../tutorials/index.md:0
 msgid "{ref}`Ubuntu* <tutorials-install-the-daemon-ubuntu>`"
-msgstr ""
+msgstr "{ref}`Ubuntu* <tutorials-install-the-daemon-ubuntu>`"
 
 #: ../../../tutorials/index.md:51
 msgid ""

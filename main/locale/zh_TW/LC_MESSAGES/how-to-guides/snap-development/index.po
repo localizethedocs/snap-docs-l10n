@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/index.md:21
 msgid "Use the REST API"
-msgstr ""
+msgstr "使用 REST API"
 
 #: ../../../how-to-guides/snap-development/index.md:21
 msgid "Integrate TPM-FDE into an installer"
@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/index.md:21
 msgid "Use snapctl"
-msgstr ""
+msgstr "使用 snapctl"
 
 #: ../../../how-to-guides/snap-development/index.md:21
 msgid "Use the Secret portal"

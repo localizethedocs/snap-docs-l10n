@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -36,6 +36,8 @@ msgid ""
 "sudo apt update\n"
 "sudo apt install snapd\n"
 msgstr ""
+"sudo apt update\n"
+"sudo apt install snapd\n"
 
 #: ../../../tutorials/install-the-daemon/debian.md:16
 msgid ""
@@ -50,6 +52,9 @@ msgid ""
 "# apt update\n"
 "# apt install snapd\n"
 msgstr ""
+"$ su root\n"
+"# apt update\n"
+"# apt install snapd\n"
 
 #: ../../../tutorials/install-the-daemon/debian.md:24
 msgid ""
@@ -64,7 +69,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/debian.md:28
 msgid "sudo snap install snapd\n"
-msgstr ""
+msgstr "sudo snap install snapd\n"
 
 #: ../../../tutorials/install-the-daemon/debian.md:32
 msgid ""
@@ -87,6 +92,10 @@ msgid ""
 "$ hello-world\n"
 "Hello World!\n"
 msgstr ""
+"$ sudo snap install hello-world\n"
+"hello-world 6.3 from Canonical✓ installed\n"
+"$ hello-world\n"
+"Hello World!\n"
 
 #: ../../../tutorials/install-the-daemon/debian.md:43
 msgid "Snap is now installed and ready to go!"

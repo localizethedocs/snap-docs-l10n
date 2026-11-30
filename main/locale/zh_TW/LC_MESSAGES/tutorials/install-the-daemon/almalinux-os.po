@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -47,6 +47,8 @@ msgid ""
 "sudo dnf install epel-release\n"
 "sudo dnf upgrade\n"
 msgstr ""
+"sudo dnf install epel-release\n"
+"sudo dnf upgrade\n"
 
 #: ../../../tutorials/install-the-daemon/almalinux-os.md:20
 msgid ""
@@ -66,7 +68,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/almalinux-os.md:26
 msgid "sudo dnf install snapd\n"
-msgstr ""
+msgstr "sudo dnf install snapd\n"
 
 #: ../../../tutorials/install-the-daemon/almalinux-os.md:30
 msgid ""
@@ -76,7 +78,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/almalinux-os.md:32
 msgid "sudo systemctl enable --now snapd.socket\n"
-msgstr ""
+msgstr "sudo systemctl enable --now snapd.socket\n"
 
 #: ../../../tutorials/install-the-daemon/almalinux-os.md:36
 msgid ""
@@ -86,7 +88,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/almalinux-os.md:38
 msgid "sudo ln -s /var/lib/snapd/snap /snap\n"
-msgstr ""
+msgstr "sudo ln -s /var/lib/snapd/snap /snap\n"
 
 #: ../../../tutorials/install-the-daemon/almalinux-os.md:42
 msgid ""

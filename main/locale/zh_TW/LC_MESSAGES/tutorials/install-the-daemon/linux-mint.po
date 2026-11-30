@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -59,6 +59,8 @@ msgid ""
 "sudo mv /etc/apt/preferences.d/nosnap.pref /etc/apt/preferences.d/"
 "nosnap.bak\n"
 msgstr ""
+"sudo mv /etc/apt/preferences.d/nosnap.pref /etc/apt/preferences.d/"
+"nosnap.bak\n"
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:22
 msgid "With the file renamed, the package database needs to be updated next:"
@@ -66,7 +68,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:24
 msgid "sudo apt update\n"
-msgstr ""
+msgstr "sudo apt update\n"
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:28
 msgid ""
@@ -80,7 +82,7 @@ msgstr ""
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:32
 msgid "sudo apt install snapd\n"
-msgstr ""
+msgstr "sudo apt install snapd\n"
 
 #: ../../../tutorials/install-the-daemon/linux-mint.md:36
 msgid ""

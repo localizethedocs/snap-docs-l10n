@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,12 +25,12 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:8
 msgid "Use the REST API"
-msgstr ""
+msgstr "使用 REST API"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:10
 msgid ""
 "The REST API provides access to snapd's state and many of its key functions."
-msgstr ""
+msgstr "REST API 提供對 snapd 狀態及其許多關鍵功能的存取。"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:12
 msgid ""
@@ -42,7 +42,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:14
 msgid "Accessing the API"
-msgstr ""
+msgstr "存取 API"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:16
 msgid ""
@@ -173,7 +173,7 @@ msgstr ""
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:133
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:153
 msgid "Example:"
-msgstr ""
+msgstr "範例："
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:83
 msgid ""
@@ -187,13 +187,22 @@ msgid ""
 "    }\n"
 "}\n"
 msgstr ""
+"{\n"
+"    \"type\": \"sync\",\n"
+"    \"status-code\": 200,\n"
+"    \"status\": \"OK\",\n"
+"    \"maintenance\": {\n"
+"        \"kind\": \"system-restart\",\n"
+"        \"message\": \"system is restarting\"\n"
+"    }\n"
+"}\n"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:95
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:121
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:143
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:167
 msgid "Fields"
-msgstr ""
+msgstr "欄位"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:97
 msgid "`type`: One of `sync`, `async` or `error`"
@@ -214,7 +223,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:102
 msgid "Maintenance Fields"
-msgstr ""
+msgstr "維護欄位"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:104
 msgid ""
@@ -312,10 +321,19 @@ msgid ""
 "    }\n"
 "}\n"
 msgstr ""
+"{\n"
+"    \"type\": \"error\",\n"
+"    \"status-code\": 401,\n"
+"    \"status\": \"Unauthorized\",\n"
+"    \"result\": {\n"
+"        \"message\": \"access denied\",\n"
+"        \"kind\": \"login-required\",\n"
+"    }\n"
+"}\n"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:171
 msgid "`result`: Error information"
-msgstr ""
+msgstr "`result`：錯誤資訊"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:173
 msgid "Result Fields"
@@ -353,7 +371,7 @@ msgstr ""
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:185
 msgid "pip install snap-http\n"
-msgstr ""
+msgstr "pip install snap-http\n"
 
 #: ../../../how-to-guides/snap-development/use-the-rest-api.md:189
 msgid ""

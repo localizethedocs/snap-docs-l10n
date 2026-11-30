@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 09:08+0000\n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:9
 msgid "Get started"
-msgstr ""
+msgstr "開始使用"
 
 #: ../../../tutorials/get-started.md:11
 msgid ""
@@ -78,7 +78,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:25
 msgid "List installed snaps"
-msgstr ""
+msgstr "列出已安裝的 snap"
 
 #: ../../../tutorials/get-started.md:27
 msgid ""
@@ -94,6 +94,11 @@ msgid ""
 "firefox          120.0.1-1      3504   latest/stable    mozilla✓    -\n"
 "snapd            2.60.4         20290  latest/stable    canonical✓  snapd\n"
 msgstr ""
+"$ snap list\n"
+"Name             Version        Rev    Tracking         Publisher   Notes\n"
+"core22           20231123       1033   latest/stable    canonical✓  base\n"
+"firefox          120.0.1-1      3504   latest/stable    mozilla✓    -\n"
+"snapd            2.60.4         20290  latest/stable    canonical✓  snapd\n"
 
 #: ../../../tutorials/get-started.md:37
 msgid ""
@@ -124,7 +129,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:44
 msgid "Finding snaps"
-msgstr ""
+msgstr "尋找 snap"
 
 #: ../../../tutorials/get-started.md:46
 msgid ""
@@ -153,6 +158,9 @@ msgid ""
 "Name  Version  Developer    Notes  Summary\n"
 "vlc   3.0.4     videolan✓   -      The ultimate media player.\n"
 msgstr ""
+"$ snap find \"media player\"\n"
+"Name  Version  Developer    Notes  Summary\n"
+"vlc   3.0.4     videolan✓   -      The ultimate media player.\n"
 
 #: ../../../tutorials/get-started.md:58
 msgid ""
@@ -290,7 +298,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:89
 msgid "Install the snap"
-msgstr ""
+msgstr "安裝 snap"
 
 #: ../../../tutorials/get-started.md:91
 msgid ""
@@ -317,7 +325,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:101
 msgid "sudo snap install --channel=edge vlc\n"
-msgstr ""
+msgstr "sudo snap install --channel=edge vlc\n"
 
 #: ../../../tutorials/get-started.md:105
 msgid ""
@@ -366,7 +374,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:127
 msgid "sudo snap refresh vlc\n"
-msgstr ""
+msgstr "sudo snap refresh vlc\n"
 
 #: ../../../tutorials/get-started.md:131
 msgid ""
@@ -382,7 +390,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:135
 msgid "sudo snap refresh --channel=beta vlc\n"
-msgstr ""
+msgstr "sudo snap refresh --channel=beta vlc\n"
 
 #: ../../../tutorials/get-started.md:139
 msgid ""
@@ -401,7 +409,7 @@ msgstr "snap refresh --tracking vlc\n"
 
 #: ../../../tutorials/get-started.md:147
 msgid "Pause or stop automatic updates"
-msgstr ""
+msgstr "暫停或停止自動更新"
 
 #: ../../../tutorials/get-started.md:149
 msgid ""
@@ -412,7 +420,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:151
 msgid "snap refresh --hold=<duration> <snap1> <snap2>...\n"
-msgstr ""
+msgstr "snap refresh --hold=<duration> <snap1> <snap2>...\n"
 
 #: ../../../tutorials/get-started.md:155
 msgid ""
@@ -426,6 +434,8 @@ msgid ""
 "$ snap refresh --hold=24h firefox\n"
 "General refreshes of \"firefox\" held until 2023-10-26T14:10:53+01:00\n"
 msgstr ""
+"$ snap refresh --hold=24h firefox\n"
+"General refreshes of \"firefox\" held until 2023-10-26T14:10:53+01:00\n"
 
 #: ../../../tutorials/get-started.md:162
 msgid "If no duration is specified, the hold period defaults to `forever`."
@@ -452,6 +462,8 @@ msgid ""
 "$ sudo snap revert vlc\n"
 "vlc reverted to 3.0.5-1\n"
 msgstr ""
+"$ sudo snap revert vlc\n"
+"vlc reverted to 3.0.5-1\n"
 
 #: ../../../tutorials/get-started.md:175
 msgid ""
@@ -461,7 +473,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:177
 msgid "snap revert vlc --revision 500\n"
-msgstr ""
+msgstr "snap revert vlc --revision 500\n"
 
 #: ../../../tutorials/get-started.md:181
 msgid ""
@@ -505,6 +517,14 @@ msgid ""
 "$ sudo snap refresh vlc\n"
 "vlc 3.0.6 from VideoLAN✓ refreshed\n"
 msgstr ""
+"$ snap list --all vlc\n"
+"Name  Version  Rev  Tracking  Publisher  Notes\n"
+"vlc   3.0.5-1  768  stable    videolan✓  -\n"
+"vlc   3.0.6    770  stable    videolan✓  disabled\n"
+"$ sudo snap refresh\n"
+"All snaps up to date.\n"
+"$ sudo snap refresh vlc\n"
+"vlc 3.0.6 from VideoLAN✓ refreshed\n"
 
 #: ../../../tutorials/get-started.md:200
 msgid ""
@@ -514,7 +534,7 @@ msgstr ""
 
 #: ../../../tutorials/get-started.md:202
 msgid "Connect an interface"
-msgstr ""
+msgstr "連接介面"
 
 #: ../../../tutorials/get-started.md:204
 msgid ""
@@ -548,6 +568,14 @@ msgid ""
 "home            vlc:home               :home                -\n"
 "(...)\n"
 msgstr ""
+"$ snap connections vlc\n"
+"Interface       Plug                   Slot                 Notes\n"
+"audio-playback  vlc:audio-playback     :audio-playback      -\n"
+"audio-record    vlc:audio-record       -                    -\n"
+"camera          vlc:camera             -                    -\n"
+"desktop         vlc:desktop            :desktop             -\n"
+"home            vlc:home               :home                -\n"
+"(...)\n"
 
 #: ../../../tutorials/get-started.md:221
 msgid ""
