@@ -325,7 +325,7 @@ msgstr ""
 
 #: ../../../index.md:77
 msgid "Project and community"
-msgstr ""
+msgstr "專案與社群"
 
 #: ../../../index.md:79
 msgid ""
