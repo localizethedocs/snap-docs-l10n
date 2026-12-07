@@ -1,0 +1,328 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:0
+msgid ""
+"Prepare a snap for parallel instances by using instance-aware paths, "
+"avoiding shared-resource conflicts, and checking unsupported features."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:8
+msgid "Support parallel instances"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:10
+msgid ""
+"{ref}`Parallel instances <interfaces-parallel-instances>` lets users install "
+"a snap more than once, with separate data, configuration, services, and "
+"interface connections. This feature is enabled by default from snapd version "
+"2.79."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:12
+msgid ""
+"If Snapd considers that your snap supports parallel instances, you should "
+"ensure that the applications, services, and hooks from multiple snap "
+"instances can run independently at the same time, without conflicts. "
+"Successful installation alone does not prove that a snap is ready for "
+"parallel instances."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:14
+msgid ""
+"As a snap developer, you should first {ref}`check support for parallel "
+"instances of your snap <support-parallel-instances-check-support>`. If your "
+"snap is not supported for parallel instances, then you don't need to take "
+"any further action. Otherwise, ensure that you {ref}`use the snapd-provided "
+"environment variables <support-parallel-instances-use-environment-"
+"variables>` and {ref}`make shared resources configurable <support-parallel-"
+"instances-make-shared-resources-configurable>` in your snap. Finally, you "
+"can {ref}`test your snap for correct behavior with parallel instances "
+"<support-parallel-instances-test-snap>`."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:16
+msgid ""
+"For more details see {ref}`Parallel instances <interfaces-parallel-"
+"instances>`."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:19
+msgid "Check snapd support for parallel instances"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:21
+msgid ""
+"To determine whether your snap is compatible with parallel instances, "
+"inspect {ref}`snap.yaml <reference-development-yaml-schemas-the-snap-"
+"format>`. If your snap declares any {ref}`unsupported plug, slot <interfaces-"
+"parallel-instances-unsupported-table>`, or {ref}`app property <interfaces-"
+"parallel-instances-unsupported-app-properties>`, snapd refuses to install "
+"multiple instances of it."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:23
+msgid ""
+"Compare your snap's declared plugs and slots against the table in {ref}"
+"`Unsupported interfaces <interfaces-parallel-instances-unsupported-table>`. "
+"Plugs and slots of the same interface can have different support coverage. "
+"For example, `dbus` plugs are supported, while `dbus` slots are not."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:25
+msgid ""
+"If your snap is not compatible with parallel instances, you don't need to "
+"worry about the rest of this guide."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:28
+msgid ""
+"Be aware that advanced users have a mechanism to bypass the support checks; "
+"see {ref}`Installing an unsupported snap anyway <interfaces-parallel-"
+"instances-bypass>`."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:31
+msgid "Use the snapd-provided environment variables"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:33
+msgid ""
+"To make sure that multiple instances of your snap can run in parallel, all "
+"apps, hooks, and scripts must refer to the right instance. That requires "
+"using the correct environment variables. Snapd provides variables to "
+"identify an instance of the snap, as well as path variables pointing to the "
+"files it needs to access."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:35
+msgid "Identify the running instance"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:37
+msgid ""
+"When installing a parallel instance, users choose an instance key (`^[a-z0-9]"
+"{1,10}$`), giving the instance a name of the form `<snap>_<key>`. Use "
+"`SNAP_INSTANCE_NAME` to refer to the name of that snap instance."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:39
+msgid ""
+"For the full list of runtime variables and example values, see {ref}`Snap "
+"environment, data and namespace <interfaces-parallel-instances-environment>` "
+"and {ref}`Environment variables <reference-development-environment-"
+"variables>`. The following table shows the most relevant variables to keep "
+"in mind."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid "Variable"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid "Use case"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid "`SNAP_NAME`"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid "Use when you need the store name of your snap"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid "`SNAP_INSTANCE_NAME`"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid "Use whenever referring to the instance of the snap"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid "`SNAP_INSTANCE_KEY`"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:27
+msgid ""
+"Use to determine if the snap is running as an instance; it will be empty if "
+"the snap is not running as a parallel instance"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:47
+msgid "Use instance-specific paths"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:49
+msgid ""
+"To ensure that the snap instance points to the correct files, use snapd-"
+"provided paths, instead of constructing them from the hard-coded snap name. "
+"Choose the environment variables that best suit your desired functionality."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:51
+msgid ""
+"For example, a user application's database of one specific instance can be "
+"set up this way:"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:53
+msgid ""
+"mkdir -p \"$SNAP_USER_COMMON\"\n"
+"exec \"$SNAP/bin/<app-name>\" --database \"$SNAP_USER_COMMON/state.db\"\n"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:58
+msgid ""
+"`SNAP_USER_COMMON` resolves to `/home/<usr>/snap/<snap>_<key>/common`, "
+"making it a parallel-instance safe choice for maintaining instance-"
+"separated, user-specific, and revision-agnostic data."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:60
+msgid ""
+"See {ref}`Snap environment, data and namespace <interfaces-parallel-"
+"instances-environment>` for a complete list of environment variables."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:62
+msgid ""
+"For classic snaps, use the snap data variables for instance-specific state "
+"and check how you access the user's home directory and other host paths. See "
+"{ref}`Classic confinement <parallel-instances-classic-confinement>` and {ref}"
+"`Parallel instances <interfaces-parallel-instances>` for further details."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:65
+msgid "Avoid conflicts in shared resources"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:67
+msgid ""
+"Snapd does not coordinate how a supported interface accesses its resources. "
+"To ensure that the resources shared between instances of your snap do not "
+"cause them to clash, provide explicit coordination between instances or "
+"document that only one instance can run at a time. Alternatively, avoid "
+"clashes by configuring each instance to use a separate resource."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:69
+msgid ""
+"Review everything your application owns outside its snap data directories "
+"and see {ref}`Current limitations<parallel-instances-current-limitations>` "
+"for details on specific features. If your snap uses services, configure one "
+"port for each instance. See {ref}`Ports <interfaces-parallel-instances-"
+"ports>` for details."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:72
+msgid "Test parallel instances of your snap"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:74
+msgid ""
+"Test your snap's behavior when installed as a parallel instance to avoid "
+"unexpected issues. The tests below are some of the ways in which you can "
+"test whether parallel instances work correctly."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:76
+msgid "**Installation**"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:78
+msgid ""
+"Install three parallel instances `<snap>`, `<snap>_<key1>`, `<snap>_<key2>`: "
+"one instance without a key and two with different keys. All three should "
+"successfully install without errors."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:80
+msgid "Adapt the commands below to install the instances from a local file:"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:82
+msgid ""
+"sudo snap install --dangerous ./<snap-file>.snap\n"
+"sudo snap install --dangerous --name=<snap>_<key1> ./<snap-file>.snap\n"
+"sudo snap install --dangerous --name=<snap>_<key2> ./<snap-file>.snap\n"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:88
+msgid "**Concurrent operation**"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:90
+msgid ""
+"Run all instances and test the application's main workflows. Verify that "
+"ports, locks, and sockets do not conflict."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:92
+msgid "**Data isolation**"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:94
+msgid ""
+"Write different settings and data through each instance. Confirm that "
+"neither reads or changes the other's state, including caches and external "
+"resources."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:96
+msgid "**Configuration and services**"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:98
+msgid ""
+"Change a setting, restart a service and stop an instance. Confirm that the "
+"other instance remains unchanged and operational. Test missing configuration "
+"and resource conflicts."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:100
+msgid "**Interfaces**"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:102
+msgid ""
+"Inspect `snap connections` for each instance. Confirm correct hook execution "
+"and test manual connections through `snap connect`. If your snap acts as a "
+"provider on some interface, check that consumers are correctly receiving "
+"data."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:104
+msgid "**Refresh and revert**"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:106
+msgid ""
+"Refresh one instance to a newer build, then revert. Confirm that hooks, data "
+"migrations and connections do not attempt to alter the other instance."
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:108
+msgid "**Removal**"
+msgstr ""
+
+#: ../../../how-to-guides/snap-development/support-parallel-instances.md:110
+msgid ""
+"Remove either instance and confirm that the other's data, services, "
+"launchers and shared-resource registrations still work."
+msgstr ""

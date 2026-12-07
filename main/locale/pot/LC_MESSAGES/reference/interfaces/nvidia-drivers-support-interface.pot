@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/nvidia-drivers-support-interface.md:0
+msgid ""
+"Reference documentation for the nvidia-drivers-support interface, restricted "
+"to Ubuntu Core kernel snaps for NVIDIA driver assembly and loading."
+msgstr ""
+
 #: ../../../reference/interfaces/nvidia-drivers-support-interface.md:8
 msgid "nvidia-drivers-support interface"
 msgstr ""
@@ -54,7 +59,7 @@ msgstr ""
 #: ../../../reference/interfaces/nvidia-drivers-support-interface.md:23
 msgid ""
 "The `nvidia-drivers-support` plug is {ref}`unsupported for parallel "
-"instances <interfaces-parallel-installs-unsupported>`."
+"instances <interfaces-parallel-instances-unsupported>`."
 msgstr ""
 
 #: ../../../reference/interfaces/nvidia-drivers-support-interface.md:26

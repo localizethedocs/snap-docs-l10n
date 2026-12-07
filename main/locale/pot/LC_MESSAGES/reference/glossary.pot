@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -496,12 +496,12 @@ msgid ""
 msgstr ""
 
 #: ../../../reference/glossary.md:176
-msgid "parallel installs"
+msgid "parallel instances"
 msgstr ""
 
 #: ../../../reference/glossary.md:178
 msgid ""
-"Parallel installs enable you to run multiple instances of the same snap on "
+"*Parallel instances* lets users run multiple instances of the same snap on "
 "the same system. Each instance is completely isolated from all other "
 "instances, including its name, configuration, interface connections, data "
 "locations, services, applications and aliases."
@@ -509,7 +509,7 @@ msgstr ""
 
 #: ../../../reference/glossary.md:180
 msgid ""
-"See {ref}`Parallel installs <interfaces-parallel-installs>` for more "
+"See {ref}`Parallel instances <interfaces-parallel-instances>` for more "
 "information."
 msgstr ""
 
