@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -131,10 +131,10 @@ msgid ""
 "Paths declared in a slot's `source` attribute can also reference "
 "`$SNAP_INSTANCE_NAME`, but only within a path that starts with `$SNAP_DATA` "
 "or `$SNAP_COMMON`. This is useful for sharing a separate, per-instance "
-"directory with consumers of a {ref}`parallel-installed <interfaces-parallel-"
-"installs>` producer snap. See the {ref}`Parallel installed content providers "
-"section <interfaces-content-interface-parallel-installs>` below. Requires "
-"_snapd_ 2.79+."
+"directory with consumers of a producer snap with {ref}`parallel instances "
+"<interfaces-parallel-instances>`. See the {ref}`Parallel instances of "
+"content providers <interfaces-content-interface-parallel-instances>` section "
+"below. Requires _snapd_ 2.79+."
 msgstr ""
 
 #: ../../../reference/interfaces/content-interface.md:39
@@ -296,7 +296,7 @@ msgid "Directory names are preserved after a reboot."
 msgstr ""
 
 #: ../../../reference/interfaces/content-interface.md:101
-msgid "Parallel installed content providers"
+msgid "Parallel instances of content providers"
 msgstr ""
 
 #: ../../../reference/interfaces/content-interface.md:103
@@ -307,8 +307,8 @@ msgstr ""
 msgid ""
 "When a slot's `source` attribute declares paths starting with `$SNAP_DATA` "
 "or `$SNAP_COMMON` and with `$SNAP_INSTANCE_NAME` as the final path element, "
-"it allows a consumer snap to get a separate directory for each instance of "
-"the {ref}`parallel-installed <interfaces-parallel-installs>` producer snap."
+"it allows a consumer snap to get a separate directory for each {ref}"
+"`parallel instance <interfaces-parallel-instances>` of the producer snap."
 msgstr ""
 
 #: ../../../reference/interfaces/content-interface.md:108

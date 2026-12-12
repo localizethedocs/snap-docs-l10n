@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/avahi-control-interface.md:0
+msgid ""
+"Reference documentation for the avahi-control interface, which lets snaps "
+"control local network service discovery via the mDNS/DNS-SD protocol suite."
+msgstr ""
+
 #: ../../../reference/interfaces/avahi-control-interface.md:8
 msgid "avahi-control interface"
 msgstr ""
@@ -35,7 +40,7 @@ msgstr ""
 #: ../../../reference/interfaces/avahi-control-interface.md:15
 msgid ""
 "The `avahi-control` slot is {ref}`unsupported for parallel instances "
-"<interfaces-parallel-installs-unsupported>`. The slot owns a unique system-"
+"<interfaces-parallel-instances-unsupported>`. The slot owns a unique system-"
 "wide resource that instances would conflict over."
 msgstr ""
 

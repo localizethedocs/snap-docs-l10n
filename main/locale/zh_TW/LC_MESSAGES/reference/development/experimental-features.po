@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -345,7 +345,7 @@ msgid ""
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "{ref}`Parallel installs <interfaces-parallel-installs>`"
+msgid "{ref}`Parallel instances <interfaces-parallel-instances>`"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
@@ -363,7 +363,7 @@ msgstr ""
 #: ../../../reference/development/experimental-features.md:0
 msgid ""
 "Some interfaces and app properties are not supported on parallel instances. "
-"See {ref}`interfaces-parallel-installs-unsupported`."
+"See {ref}`interfaces-parallel-instances-unsupported`."
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0

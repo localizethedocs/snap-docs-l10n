@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/microceph-support-interface.md:0
+msgid ""
+"Reference documentation for the microceph-support interface, which lets "
+"snaps operate as the MicroCeph service used by the MicroCeph snap."
+msgstr ""
+
 #: ../../../reference/interfaces/microceph-support-interface.md:8
 msgid "microceph-support interface"
 msgstr ""
@@ -49,7 +54,7 @@ msgstr ""
 #: ../../../reference/interfaces/microceph-support-interface.md:18
 msgid ""
 "The `microceph-support` plug is {ref}`unsupported for parallel instances "
-"<interfaces-parallel-installs-unsupported>`."
+"<interfaces-parallel-instances-unsupported>`."
 msgstr ""
 
 #: ../../../reference/interfaces/microceph-support-interface.md:21

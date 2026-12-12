@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/shared-memory-interface.md:0
+msgid ""
+"Reference documentation for the shared-memory interface, which lets snaps "
+"communicate with another snap via a predefined shared-memory path in /dev/"
+"shm."
+msgstr ""
+
 #: ../../../reference/interfaces/shared-memory-interface.md:8
 msgid "shared-memory interface"
 msgstr ""
@@ -73,7 +79,7 @@ msgstr ""
 #: ../../../reference/interfaces/shared-memory-interface.md:23
 msgid ""
 "The `shared-memory` slot is {ref}`unsupported for parallel instances "
-"<interfaces-parallel-installs-unsupported>`. The `shared-memory` plug is "
+"<interfaces-parallel-instances-unsupported>`. The `shared-memory` plug is "
 "supported for parallel instances only if it sets `private: true`."
 msgstr ""
 

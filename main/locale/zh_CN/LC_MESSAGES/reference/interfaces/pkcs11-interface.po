@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/pkcs11-interface.md:0
+msgid ""
+"Reference documentation for the pkcs11 interface, which lets snaps use the "
+"PKCS#11 Cryptographic Token Interface Standard with exposed tokens."
+msgstr ""
+
 #: ../../../reference/interfaces/pkcs11-interface.md:8
 msgid "pkcs11 interface"
 msgstr ""
@@ -49,8 +54,8 @@ msgstr ""
 #: ../../../reference/interfaces/pkcs11-interface.md:19
 msgid ""
 "The `pkcs11` slot is {ref}`unsupported for parallel instances <interfaces-"
-"parallel-installs-unsupported>`. The slot owns a unique system-wide resource "
-"that instances would conflict over."
+"parallel-instances-unsupported>`. The slot owns a unique system-wide "
+"resource that instances would conflict over."
 msgstr ""
 
 #: ../../../reference/interfaces/pkcs11-interface.md:22

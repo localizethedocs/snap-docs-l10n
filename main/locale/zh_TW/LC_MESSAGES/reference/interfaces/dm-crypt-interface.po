@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/dm-crypt-interface.md:0
+msgid ""
+"Reference documentation for the dm-crypt interface, which lets snaps set up "
+"and manage dm-crypt encrypted external block storage devices."
+msgstr ""
+
 #: ../../../reference/interfaces/dm-crypt-interface.md:8
 msgid "dm-crypt interface"
 msgstr ""
@@ -67,7 +72,7 @@ msgstr ""
 #: ../../../reference/interfaces/dm-crypt-interface.md:25
 msgid ""
 "The `dm-crypt` plug is {ref}`unsupported for parallel instances <interfaces-"
-"parallel-installs-unsupported>`. Instances would perform conflicting "
+"parallel-instances-unsupported>`. Instances would perform conflicting "
 "operations on the same system resources."
 msgstr ""
 

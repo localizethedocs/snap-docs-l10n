@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../../../how-to-guides/index.md:21 ../../../how-to-guides/index.md:53
+#: ../../../how-to-guides/index.md:21 ../../../how-to-guides/index.md:54
 msgid "Manage snaps"
 msgstr ""
 
-#: ../../../how-to-guides/index.md:41 ../../../how-to-guides/index.md:53
+#: ../../../how-to-guides/index.md:41 ../../../how-to-guides/index.md:54
 msgid "Snap development"
 msgstr ""
 
@@ -176,22 +176,29 @@ msgstr ""
 
 #: ../../../how-to-guides/index.md:47
 msgid ""
+"{ref}`Support parallel instances <how-to-guides-snap-development-support-"
+"parallel-instances>`: how to ensure your snap behaves properly with parallel "
+"instances."
+msgstr ""
+
+#: ../../../how-to-guides/index.md:48
+msgid ""
 "{ref}`Test snapd fixes <how-to-guides-fix-common-issues-test-snapd-fixes>`: "
 "test out the latest release of the snap daemon."
 msgstr ""
 
-#: ../../../how-to-guides/index.md:48
+#: ../../../how-to-guides/index.md:49
 msgid ""
 "{ref}`Debug snaps <how-to-guides-fix-common-issues-debug-snaps>`: solve "
 "issues with snapped application."
 msgstr ""
 
-#: ../../../how-to-guides/index.md:49
+#: ../../../how-to-guides/index.md:50
 msgid ""
 "{ref}`snap try <interfaces-snap-try>`: test a snap package on your system."
 msgstr ""
 
-#: ../../../how-to-guides/index.md:50
+#: ../../../how-to-guides/index.md:51
 msgid ""
 "{ref}`Using in-development features <interfaces-using-in-development-"
 "features>`: learn how to use cutting edge snap features."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/fpga-interface.md:0
+msgid ""
+"Reference documentation for the fpga interface, which lets snaps access and "
+"control the Linux kernel's FPGA subsystem on supported hardware."
+msgstr ""
+
 #: ../../../reference/interfaces/fpga-interface.md:8
 msgid "fpga interface"
 msgstr ""
@@ -39,7 +44,7 @@ msgstr ""
 #: ../../../reference/interfaces/fpga-interface.md:19
 msgid ""
 "The `fpga` plug is {ref}`unsupported for parallel instances <interfaces-"
-"parallel-installs-unsupported>`. Instances would perform conflicting "
+"parallel-instances-unsupported>`. Instances would perform conflicting "
 "operations on the same system resources."
 msgstr ""
 

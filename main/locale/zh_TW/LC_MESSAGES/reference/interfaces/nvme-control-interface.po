@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../reference/interfaces/nvme-control-interface.md:0
+msgid ""
+"Reference documentation for the nvme-control interface, which lets snaps "
+"manage NVMe controllers and namespaces via in-kernel NVMe interfaces."
+msgstr ""
+
 #: ../../../reference/interfaces/nvme-control-interface.md:8
 msgid "nvme-control interface"
 msgstr ""
@@ -72,8 +77,8 @@ msgid ""
 "use it can be installed as parallel instances, but every instance acts on "
 "the same system resource and snapd does not coordinate between them. Make "
 "sure each instance manages different resources, or run only one instance at "
-"a time. See {ref}`Snaps that are unsupported as parallel instances "
-"<interfaces-parallel-installs-shared-resources>` for details.."
+"a time. See {ref}`Interfaces that control shared system resources "
+"<interfaces-parallel-instances-shared-resources>` for details."
 msgstr ""
 
 #: ../../../reference/interfaces/nvme-control-interface.md:27

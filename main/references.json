@@ -16,9 +16,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-11-27 18:16:26 +0100",
-        "hash" : "37cc04b6e77b4b2ad7eee28b40770a168d5e8f44",
-        "title" : "drop dependency on removed rst2html package (#710)"
+        "date" : "2026-12-02 09:40:52 +0100",
+        "hash" : "279e734ca2e0eb6c80db4075e825abe1aef7c239",
+        "title" : "Fix typo in snap performance documentation (#718)"
       }
     },
     "zh_TW" : 
@@ -26,9 +26,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-11-27 18:16:26 +0100",
-        "hash" : "37cc04b6e77b4b2ad7eee28b40770a168d5e8f44",
-        "title" : "drop dependency on removed rst2html package (#710)"
+        "date" : "2026-12-02 09:40:52 +0100",
+        "hash" : "279e734ca2e0eb6c80db4075e825abe1aef7c239",
+        "title" : "Fix typo in snap performance documentation (#718)"
       }
     }
   },

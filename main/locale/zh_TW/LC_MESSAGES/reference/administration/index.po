@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-07 21:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -38,7 +38,7 @@ msgid "Timer string format"
 msgstr ""
 
 #: ../../../reference/administration/index.md:26
-msgid "Request aliases, tracks and connections"
+msgid "Store-reviews: process and criteria"
 msgstr ""
 
 #: ../../../reference/administration/index.md:26
@@ -46,7 +46,7 @@ msgid "Public, Private and unlisted snaps"
 msgstr ""
 
 #: ../../../reference/administration/index.md:26
-msgid "Reviewing classic confinement"
+msgid "Classic confinement guidelines"
 msgstr ""
 
 #: ../../../reference/administration/index.md:0
@@ -106,9 +106,9 @@ msgstr ""
 
 #: ../../../reference/administration/index.md:22
 msgid ""
-"{ref}`Process for aliases, auto-connections and tracks <interfaces-process-"
-"for-aliases-auto-connections-and-tracks>`: How to ask for permission reviews "
-"on your snaps."
+"{ref}`Store-reviews: process and criteria <interfaces-process-for-aliases-"
+"auto-connections-and-tracks>`: How to ask for permission reviews on your "
+"snaps."
 msgstr ""
 
 #: ../../../reference/administration/index.md:23
@@ -120,6 +120,7 @@ msgstr ""
 
 #: ../../../reference/administration/index.md:24
 msgid ""
-"{ref}`Reviewing classic confinement snaps <interfaces-reviewing-classic-"
-"confinement-snaps>`: How classic confinement permissions are granted."
+"{ref}`Classic confinement guidelines <interfaces-reviewing-classic-"
+"confinement-snaps>`: When is classic confinement typically required and when "
+"it is not."
 msgstr ""
