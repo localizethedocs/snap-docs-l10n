@@ -1,0 +1,192 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-63.md:0
+msgid ""
+"Release notes for Snapd 2.63, released on 23 May 2024. Read about selected "
+"updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:8
+msgid "Snapd 2.63"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:10
+msgid "*Released on 23 May 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:12
+msgid ""
+"Snap-based [Ubuntu Core](https://ubuntu.com/core) devices will benefit from "
+"many of our the features for this release, including support for [Offline "
+"remodelling](https://documentation.ubuntu.com/core/explanation/remodeling/"
+"#offline-remodeling), the use of {ref}`Validation sets <explanation-how-"
+"snaps-work-validation-sets>` in the [model assertion](https://ubuntu.com/"
+"core/docs/reference/assertions/model) and setting a custom port for SSH."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:14
+msgid ""
+"There’s also a new `snap sign` [`--chain`](https://documentation.ubuntu.com/"
+"core/how-to-guides/manage-ubuntu-core/add-a-system-user/#generating-auto-"
+"import-assert) argument in this release, that can be used to aggregate all "
+"the assertions required to create a new system user."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:16
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:18
+msgid ""
+"Support for snap services to show the current status of user services "
+"(experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:19
+msgid ""
+"Refresh app awareness: record snap-run-inhibit notice when starting app from "
+"snap that is busy with refresh (experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:20
+msgid ""
+"Refresh app awareness: use warnings as fallback for desktop notifications "
+"(experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:21
+msgid ""
+"Aspect based configuration: make request fields in the aspect-bundle's rules "
+"optional (experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:22
+msgid ""
+"Aspect based configuration: make map keys conform to the same format as path "
+"sub-keys (experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:23
+msgid ""
+"Aspect based configuration: make unset and set behaviour similar to "
+"configuration options (experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:24
+msgid ""
+"Aspect based configuration: limit nesting level for setting value "
+"(experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:25
+msgid "Components: use symlinks to point active snap component revisions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:26
+msgid "Components: add model assertion support for components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:27
+msgid ""
+"Components: fix to ensure local component installation always gets a new "
+"revision number"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:28
+msgid "Add basic support for a CIFS remote filesystem-based home directory"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:29
+msgid "Add support for AppArmor profile kill mode to avoid snap-confine error"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:30
+msgid ""
+"Allow more than one interface to grant access to the same API endpoint or "
+"notice type"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:31
+msgid ""
+"Allow all snapd service's control group processes to send systemd "
+"notifications to prevent warnings flooding the log"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:32
+msgid "Enable not preseeded single boot install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:33
+msgid "Update secboot to handle new `sbatlevel`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:34
+msgid "Fix to not use cgroup for non-strict confined snaps (devmode, classic)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:35
+msgid "Fix two race conditions relating to freedesktop notifications"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:36
+msgid "Fix missing tunables in snap-update-ns AppArmor template"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:37
+msgid ""
+"Fix rejection of snapd snap udev command line by older host snap-device-"
+"helper"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:38
+msgid "Rework seccomp allow/deny list"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:39
+msgid "Clean up files removed by gadgets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:40
+msgid "Remove non-viable boot chains to avoid secboot failure"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:41
+msgid ""
+"posix_mq interface: add support for missing time64 `mqueue` syscalls "
+"mq_timedreceive_time64 and mq_timedsend_time64"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:42
+msgid "password-manager-service interface: allow `kwalletd` version 6"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:43
+msgid "kubernetes-support interface: allow SOCK_SEQPACKET sockets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:44
+msgid ""
+"system-observe interface: allow listing systemd units and their properties"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-63.md:45
+msgid ""
+"opengl interface: enable use of nvidia container toolkit CDI config "
+"generation"
+msgstr ""

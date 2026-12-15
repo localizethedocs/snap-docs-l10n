@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-23-6.md:0
+msgid ""
+"Release notes for Snapd 2.23.6, announced in beta on 29 March 2017. Read "
+"about selected fixes and improvements to configuration hooks."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:8
+msgid "Snapd 2.23.6"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:10
+msgid ""
+"The 2.23.6 release focuses on improving the robustness of the configuration "
+"hook system."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:12
+msgid "Highlights"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:14
+msgid "tests: fix `interfaces-cups-control` for zesty"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:15
+msgid ""
+"configstate,hookstate: timeout the configure hook after 5 minutes, report "
+"failures"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:16
+msgid ""
+"packaging: rename the file shipping the snap-confine AppArmor profile to "
+"work around `dpkg` bug #858004"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:17
+msgid ""
+"many: ignore configure hook failures on core refresh to ensure upgrades are "
+"always possible"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:18
+msgid ""
+"`snapstate`: restart as needed if we undid unlinking, i.e. relinked core or "
+"kernel snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:19
+msgid ""
+"Support for `snap core set pi-config.framebuffer_{width,height}` (and more "
+"config.txt settings; see the [configuration options for core snap](https://"
+"forum.snapcraft.io/t/configuration-options-for-core-snap/87) topic)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-23-6.md:21
+msgid ""
+"The source is available at the [2.23.6 release tag](https://github.com/"
+"snapcore/snapd/releases/tag/2.23.6)."
+msgstr ""

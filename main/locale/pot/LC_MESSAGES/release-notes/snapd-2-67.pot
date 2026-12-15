@@ -1,0 +1,414 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-67.md:0
+msgid ""
+"Release notes for Snapd 2.67, released on 11 January 2025. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:8
+msgid "Snapd 2.67"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:10
+msgid "*Released on 11 January 2025.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:12
+msgid "Highlights:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:14
+msgid "**Registry views**"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:16
+msgid ""
+"This feature has evolved beyond cross-snap configuration, now enabling "
+"custodian snaps to validate changes and store registry data outside of snapd."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:18
+msgid "**Components**"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:20
+msgid ""
+"Standard components are now broadly usable, after the addition of the `snap "
+"components` command, support for joint install of snaps and components from "
+"local files, and tab completion."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:22
+msgid ""
+"Building on standard components, kernel components have been enhanced with "
+"support for the `snapctl model` command for kernel snaps as well as other "
+"improvements to enable kernel drivers for proprietary hardware on Ubuntu "
+"Core."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:24
+msgid "Notable bug fixes:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:26
+msgid ""
+"AppArmor Prompting: Fixed an issue with overlapping rules ([bug report]"
+"(https://github.com/canonical/desktop-security-center/issues/74))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:27
+msgid ""
+"Resolved a deadlock edge case related to app awareness during refresh "
+"operations ([LP2084730](https://bugs.launchpad.net/snapd/+bug/2084730))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:28
+msgid ""
+"Addressed issues with reloading service activation units to prevent systemd "
+"errors ([LP2083961](https://bugs.launchpad.net/snapd/+bug/2083961))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:29
+msgid ""
+"Fixed the generation of AppArmor profiles with incorrect revisions during "
+"concurrent refreshes of snaps using the content interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:30
+#: ../../../release-notes/snapd-2-67.md:95
+msgid ""
+"Fix AppArmor permissions to allow snaps access to kernel modules and "
+"firmware on UC24, which also fixes the kernel-modules-control interface on "
+"UC24"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:31
+msgid ""
+"Fix ‘snap run’ getent based user lookup in case of bad PATH (LP2090938 2)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:32
+msgid ""
+"Fix snapd using the incorrect AppArmor version during undo of an refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:33
+msgid ""
+"Extended hardware-observe interface to allow support riscv_hwprobe syscall "
+"and mount-observe interface to allow listmount and statmount syscalls"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:35
+#: ../../../release-notes/snapd-2-67.md:100
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:37
+msgid "AppArmor prompting (experimental): allow overlapping rules"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:38
+msgid ""
+"Registry view (experimental): Changes to registry data (from both users and "
+"snaps) can be validated and saved by custodian snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:39
+msgid ""
+"Registry view (experimental): Support 'snapctl get --pristine' to read the "
+"registry data excluding staged transaction changes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:40
+msgid ""
+"Registry view (experimental): Put registry commands behind experimental "
+"feature flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:41
+msgid ""
+"Components: Make modules shipped/created by kernel-modules components "
+"available right after reboot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:42
+msgid "Components: Add tab completion for local component files"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:43
+msgid ""
+"Components: Allow installing snaps and components from local files jointly "
+"on the CLI"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:44
+msgid "Components: Allow 'snapctl model' command for gadget and kernel snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:45
+msgid "Components: Add 'snap components' command"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:46
+msgid "Components: Bug fixes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:47
+msgid ""
+"eMMC gadget updates (WIP): add syntax support in gadget.yaml for eMMC schema"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:48
+msgid "Support for ephemeral recovery mode on hybrid systems"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:49
+msgid "Support for dm-verity options in snap-bootstrap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:50
+msgid ""
+"Support for `overlayfs` options and allow empty what argument for `tmpfs`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:51
+msgid "Enable ubuntu-image to determine the size of the disk image to create"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:52
+msgid "Expose 'snap debug' commands 'validate-seed' and 'seeding'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:53
+msgid ""
+"Add debug API option to use dedicated snap socket /run/snapd-snap.socket"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:54
+msgid ""
+"Hide experimental features that are no longer required (accepted/rejected)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:55
+msgid ""
+"Mount ubuntu-save partition with no{exec,dev,`suid`} at install, run and "
+"factory-reset"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:56
+msgid "Improve memory controller support with cgroup v2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:57
+msgid "Support ssh socket activation configurations (used by ubuntu 22.10+)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:58
+msgid ""
+"Fix generation of AppArmor profile with incorrect revision during multi snap "
+"refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:59
+msgid "Fix refresh app awareness related deadlock edge case"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:60
+msgid "Fix not caching delta updated snap download"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:61
+msgid "Fix passing non root uid, guid to initial `tmpfs` mount"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:62
+msgid "Fix ignoring snaps in try mode when amending"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:63
+msgid "Fix reloading of service activation units to avoid systemd errors"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:64
+msgid ""
+"Fix snapd snap FIPS build on Launchpad to use Advantage Pro FIPS updates PPA"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:65
+msgid ""
+"Make killing of snap apps best effort to avoid possibility of malicious "
+"failure loop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:66
+msgid "Alleviate impact of auto-refresh failure loop with progressive delay"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:67
+msgid "Dropped `timedatex` in selinux-policy to avoid runtime issue"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:68
+msgid "Fix missing syscalls in seccomp profile"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:69
+msgid "Modify AppArmor template to allow using SNAP_REEXEC on arch systems"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:70
+msgid ""
+"Modify AppArmor template to allow using vim.tiny (available in base snaps)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:71
+msgid "Modify AppArmor template to add read-access to debian_version"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:72
+msgid ""
+"Modify AppArmor template to allow owner to read @{PROC}/@{pid}/sessionid"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:73
+msgid ""
+"{common,personal,system}-files interface: prohibit trailing @ in filepaths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:74
+msgid ""
+"{desktop,shutdown,system-observe,upower-observe} interface: improve for "
+"Ubuntu Core Desktop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:75
+msgid "custom-device interface: allow @ in custom-device filepaths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:76
+msgid ""
+"desktop interface: improve launch entry and systray integration with session"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:77
+msgid "desktop-legacy interface: allow DBus access to com.canonical.dbusmenu"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:78
+msgid "fwupd interface: allow access to `nvmem` for thunderbolt plugin"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:79
+msgid "mpris interface: add `plasmashell` as label"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:80
+msgid "mount-control interface: add support for nfs mounts"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:81
+msgid "network-{control,manager} interface: add missing dbus link rules"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:82
+msgid "network-manager-observe interface: add `getDevices` methods"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:83
+msgid "opengl interface: add Kernel Fusion Driver access to opengl"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:84
+msgid ""
+"screen-inhibit-control interface: improve screen inhibit control for use on "
+"core"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:85
+msgid "udisks2 interface: allow ping of the UDisks2 service"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:86
+msgid "u2f-devices interface: add Nitrokey Passkey"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:89
+msgid "Snapd 2.67.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:91
+msgid "*Released on 7 March 2025.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:93
+msgid "Notable updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:96
+msgid ""
+"Fix 'snap run' getent based user lookup in case of bad PATH ([LP: #2090938]"
+"(https://launchpad.net/bugs/2090938))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:97
+msgid "Fix snapd using the incorrect AppArmor version during undo of a refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:98
+msgid ""
+"Extended hardware-observe interface to allow the riscv_hwprobe syscall, and "
+"mount-observe interface to allow the listmount and statmount syscalls"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:102
+msgid ""
+"Fix apparmor permissions to allow snaps access to kernel modules and "
+"firmware on UC24, which also fixes the kernel-modules-control interface on "
+"UC24"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:103
+msgid ""
+"AppArmor prompting (experimental): disallow /./ and /../ in path patterns"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:104
+msgid ""
+"[LP: #2090938](https://bugs.launchpad.net/snapd/+bug/2090938) Fix 'snap run' "
+"getent based user lookup in case of bad PATH"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:105
+msgid ""
+"Fix snapd using the incorrect AppArmor version during undo of an refresh for "
+"regenerating snap profiles"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:106
+msgid "Add new syscalls to base templates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:107
+msgid "hardware-observe interface: allow riscv_hwprobe syscall"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-67.md:108
+msgid "mount-observe interface: allow listmount and statmount syscalls"
+msgstr ""

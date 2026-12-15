@@ -1,0 +1,965 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-77.md:0
+msgid ""
+"Release notes for Snapd 2.77, first released to stable as 2.77.1 on 2 "
+"October 2026. Read about selected updates and fixes."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:8
+msgid "Snapd 2.77"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:10
+msgid "*Released to candidate on 20 August 2026*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:12
+msgid "This release contains the 26.10 image content."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:14
+msgid ""
+"*We discovered a regression that was addressed in snapd 2.77.1: https://"
+"github.com/canonical/snapd/pull/17492.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:16
+#: ../../../release-notes/snapd-2-77.md:237
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:18
+msgid ""
+"Account for differences in names of the binaries in the snapd FIPS build"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:19
+msgid "Add code to calculate canonical subject name hash"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:20
+msgid "Add commands for debugging or accessing snap mount namespaces"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:21
+msgid "Add helpers for listing and iterating device mediation groups"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:22
+msgid ""
+"Add package `ebpf` with helpers wrapping eBPF exposed objects with "
+"dependency on github.com/cilium/ebpf"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:23
+msgid ""
+"Add secondary prerequisites task that acts as the synchronization point, "
+"which ensures that a snap's prerequisites are available before it's installed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:24
+msgid "Add support for shell conditional syntax in envs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:25
+msgid "Added /usr/share/{man,help,info} to system-packages-doc"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:26
+msgid "asserts: add validation-sets confdb-schema builtin"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:27
+msgid "asserts: ensure that compatibility labels are strings"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:28
+msgid ""
+"asserts: extend on-classic constraints to accept \"distro/variant\", "
+"\"distro/*\", and \"distro/\" under a new snap-declaration format 7"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:29
+msgid "asserts: validate serial in newDeviceIDFromString"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:30
+msgid ""
+"Bump github.com/canonical/go-efilib to v1.8.0 to include fixes for `efivars` "
+"probe"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:31
+msgid ""
+"confdb: add validation-sets handler and fix data loss when writing to new "
+"schemas or accounts"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:32
+msgid "confdb: fix bug on reading uneven lists"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:33
+msgid "confdb: literal subkeys are sorted after placeholders"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:34
+msgid "confdb: run observe-view-* hooks after commit"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:35
+msgid "confdb: support Encode/Decode for builtins"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:36
+msgid "confdb: support sign-only external keypair backends"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:37
+msgid ""
+"core-initrd: add missing `libbpf` and systemd `dlopen` dependencies, and "
+"increase mount burst"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:38
+msgid "Drop task logs for delayed effects"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:39
+msgid ""
+"During snap removal, clear-snap task errors early if there are user mounts "
+"in snap data dirs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:40
+msgid "Enable reverts to trigger a seed refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:41
+msgid "Ensure profiles are setup before running prepare-{slot, plug}* hooks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:42
+msgid ""
+"Ensure that prereqs created by initial refresh run before create-recovery-"
+"system"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:43
+msgid "Exclude Georgian from translation linting"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:44
+msgid ""
+"experimental features: graduate layouts, classic-preserves-xdg-runtime-dir, "
+"refresh-app-awareness, and dbus-activation features"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:45
+msgid ""
+"experimental features: warn when setting graduated or default-enabled "
+"experimental features and do not store settings for graduated features"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:46
+msgid "Expose individual certs as well as c_rehash emulation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:47
+msgid "Extend `autogen` with explicit --sysconfdir"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:48
+msgid ""
+"External keypair manager: add shared external key manager implementation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:49
+msgid ""
+"External keypair manager: refactor GPG and external keypair managers to use "
+"extKeypairMgrImpl"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:50
+msgid ""
+"External keypair manager: support external OPENPGP signing in "
+"ExternalKeypairManager"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:51
+msgid "FDE: add post install actions API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:52
+msgid "FDE: add reprovision API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:53
+msgid "FDE: add reprovision recovery key generation API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:54
+msgid "FDE: add reseal check after snapd refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:55
+msgid "FDE: allow reprovision without factory reset"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:56
+msgid ""
+"FDE: change `makebootable` part of the boot package to not take install "
+"observers as parameters"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:57
+msgid "FDE: extend storage-encrypted system information"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:58
+msgid "FDE: make reprovision only seal"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:59
+msgid "FDE: remove all tmp keyslots on error"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:60
+msgid "FDE: remove check for unchanged authentication options"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:61
+msgid "FDE: run post install checks during auto repair"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:62
+msgid "Filter seed-refresh based on model and seed presence"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:63
+msgid ""
+"Fix failing snap remove when there are snapctl created mounts under snap "
+"global data dirs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:64
+msgid "Fix `postNotices` to validate before locking state"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:65
+msgid "Guard the ensure check from running on classic"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:66
+msgid "Implement remodeling fully in terms of updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:67
+msgid "Implement ShutDown for HookManager"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:68
+msgid ""
+"Include variables SNAP_APP_NAME, and when applicable SNAP_APP_COMMON_ID, "
+"SNAP_APP_DESKTOP_FILE and SNAP_APP_BUS_NAME in snap application environments"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:69
+msgid "interfaces: add xdg-portal-permission-store interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:70
+msgid "interfaces: allow gtk css in subdirectories"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:71
+msgid "interfaces: allow systemd `networkd` link property changes via D-Bus"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:72
+msgid "interfaces: allow the systemd `networkctl` command"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:73
+msgid ""
+"interfaces: allow Wine to execute files accessed via the Document Portal"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:74
+msgid "interfaces: apparmor-observe | add interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:75
+msgid "interfaces: attempt to fix content with parallel installs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:76
+msgid "interfaces: `devlxd` | fix access for LXD containers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:77
+msgid "interfaces: docker | allow connecting to system-wide docker on classic"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:78
+msgid "interfaces: grant default access to memory.high in a snap's cgroup"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:79
+msgid "interfaces: iscsi-initiator | allow access to /var/lib/iscsi/nodes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:80
+msgid ""
+"interfaces: kernel-sched-ext-control | add the kernel sched-ext control "
+"interface implementation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:81
+msgid "interfaces: make polkit and upower implicit on Core systems only"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:82
+msgid "interfaces: open-iscsi | add missing state paths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:83
+msgid "interfaces: opengl | expose wsl libraries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:84
+msgid "interfaces: u2f-devices | add atkey PID and relative VID support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:85
+msgid "List dir contents on failure to remove snap base data dir"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:86
+msgid "List non-snapctl mounts in snap data dirs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:87
+msgid "LP: #2072331 Validate map keys in JSON config values"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:88
+msgid "LP: #2110510 Interfaces: allow reading of /proc/self/smaps_rollup"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:89
+msgid ""
+"LP: #2143934 Interfaces: network-control, network-manager | allow missing "
+"resolve1 link setters"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:90
+msgid ""
+"LP: #2160691 Security logging: strip trailing whitespace from audit netlink "
+"message payload"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:91
+msgid "LP: #2161982 Interfaces: `vsock` | add interface for VM guest services"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:92
+msgid ""
+"Make arguments of debug mount-namespace consistent with other debug commands"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:93
+msgid "Make bootloader logging less verbose"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:94
+msgid "Make cert manager garbage check run after symlink migration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:95
+msgid ""
+"Make secondary prerequisite synchronization task handle same-change retries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:96
+msgid "`mkversion.sh`: do describe in worktrees too"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:97
+msgid "multi-entry snapd: merge snap and snapd binaries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:98
+msgid ""
+"multi-entry snapd: move debug device-cgroup implementation file under cmd/"
+"snapd/cli"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:99
+msgid ""
+"multi-entry snapd: move snap-gpio-helper sources around before transitioning "
+"to multi-entry dispatch"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:100
+msgid ""
+"multi-entry snapd: move snapd-apparmor sources to a dedicated tool location"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:101
+msgid ""
+"multi-entry snapd: move source files around in preparation for snapd/snap "
+"merge"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:102
+msgid "multi-entry snapd: move the snap-preseed sources around in preparation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:103
+msgid ""
+"multi-entry snapd: move the sources of snapctl and snap-exec in preparation "
+"for the multi-entry dispatch"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:104
+msgid "Never create seed refresh tasks during a remodel"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:105
+msgid ""
+"packaging: assign a default label for /tmp/snap-private-tmp and set it "
+"during installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:106
+msgid ""
+"packaging: build deb with Go 1.23 for noble and jammy, Go 1.22 for focal"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:107
+msgid "packaging: drop SNAP_TAGS"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:108
+msgid "packaging: drop symlinks for opensuse 15.5/15.6 packaging"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:109
+msgid ""
+"packaging: fix service startup during install and session-agent socket "
+"handling on Ubuntu 26.04+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:110
+msgid "packaging: fix stderr redirection"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:111
+msgid "packaging: restore gbp.conf output directory for Ubuntu 26.04 builds"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:112
+msgid "packaging: switch to apparmor 5.x with 5 ABI"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:113
+msgid ""
+"packaging: update bundled AppArmor to 5.0.2 and accept the 5.0 ABI when "
+"running as deb"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:114
+msgid ""
+"packaging: use a relative symlink for snapctl and update steam-support udev "
+"rules"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:115
+msgid "Preserve component in hook security tags"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:116
+msgid "Prevent removal of seed-refresh snaps when seed-refresh is enabled"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:117
+msgid "Refactor base-declaration into 1st class builtin assertion"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:118
+msgid "Refactor how the is-originating-from-snap-command advisory check works"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:119
+msgid ""
+"Refactor prerequisites task handler to enable proper seed-refresh integration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:120
+msgid "Reintroduce `fdstore` helpers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:121
+msgid "remote device management: add task to validate request messages"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:122
+msgid ""
+"remote device management: apply management messages, queue response "
+"messages, and improve sequencing and redelivery handling"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:123
+msgid "Remove `osutil` unused AtomicWriteFollow flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:124
+msgid "Remove `xerrors` dependency"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:125
+msgid ""
+"Reuse existing seed-refresh implementation for free during single-path "
+"installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:126
+msgid "Rework how SnapSetup.SnapPath is used"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:127
+msgid "seccomp: allow rseq_slice_yield"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:128
+msgid ""
+"security logging: add `seclog` API for administrative actions and token "
+"create/remove events"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:129
+msgid ""
+"security logging: add security logging for adding, updating and removing a "
+"snapd user"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:130
+msgid "Set target hostname from install-mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:131
+msgid ""
+"snap-confine: improve loading of BPF programs, retry on failures to collect "
+"verifier logs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:132
+msgid ""
+"snap-confine: use profile and flags= in snap-confine and snap-update-ns' "
+"AppArmor profiles"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:133
+msgid "snap-confine: work around kernel mnt_ns_loop() ordering bug on 6.18.x"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:134
+msgid ""
+"snap: add debug command for listing currently mediated devices for a given "
+"snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:135
+msgid "snap: fix self-managed cgroup support checks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:136
+msgid ""
+"snap: report hidden file access for paths allowed by home when prompting is "
+"active"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:137
+msgid ""
+"snap: report read-only file access for paths allowed by system-package-doc"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:138
+msgid ""
+"snapctl async support: add --format json to snap tasks to be consistent with "
+"snapctl"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:139
+msgid "snapctl async support: add snapctl tasks command"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:140
+msgid ""
+"snapctl async support: async feature negotiation between snap client and "
+"daemon"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:141
+msgid "snapctl async support: fix snapctl is-ready exit codes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:142
+msgid "snapctl async support: re-enable snapctl async functionality"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:143
+msgid "snapshots: restore preserves snapctl created mounts"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:144
+msgid "snapshots: save excludes all mount points"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:145
+msgid "Support ca-certificate.crt only systems like core26"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:146
+msgid "Turn on quota-groups by default"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:147
+msgid "Use 0755 for certificate generation directories"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:148
+msgid "Use CreateTemp for NewAtomicFile tmp file creation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:149
+msgid "Verify cached downloads in the do path and detect obvious corruption"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:151
+msgid "Snapd 2.77.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:153
+msgid "*Released on 2 October 2026.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:156
+msgid ""
+"Snapd 2.77.1 is the first stable release in the 2.77.x series, since the "
+"following blocking issue was found in 2.77:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:158
+msgid ""
+"Fix undo of `unlink-component` after its snap revision was discarded. This "
+"is the regression that kept 2.77 from release. A refresh or removal that had "
+"to undo unlinking a component could fail once that revision was already gone."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:159
+msgid "`power-control`: allow reading battery state files (low impact)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:161
+msgid "FDE"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:163
+msgid ""
+"Snapd 2.77.1 carries the 26.10 FDE work for reprovision and post-install "
+"handling."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:165
+msgid ""
+"A device can be reprovisioned without a factory reset. The release adds APIs "
+"for reprovision, for generating a recovery key as part of reprovision, and "
+"for post-install actions."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:166
+msgid "Storage-encrypted system information is extended."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:167
+msgid "Perform a reseal dry-run check after a snapd refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:168
+msgid "Improve cleanup robustness of FDE tasks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:170
+msgid "Packaging and AppArmor"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:172
+msgid ""
+"Update the bundled AppArmor to 5.0.2, and accept the 5.0 ABI when snapd is "
+"running as a deb"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:173
+msgid "Build the deb with Go 1.23 on Noble and Jammy, and Go 1.22 on Focal"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:174
+msgid ""
+"Fix service startup during install, and session-agent socket handling, on "
+"Ubuntu 26.04 and later"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:175
+msgid ""
+"Use a relative symlink for `snapctl`, and update the steam-support udev rules"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:177
+msgid "Interfaces"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:179
+msgid ""
+"New interfaces: `apparmor-observe`, `kernel-sched-ext-control`, `vsock` "
+"([LP: #2161982](https://bugs.launchpad.net/snapd/+bug/2161982)), and `xdg-"
+"portal-permission-store`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:180
+msgid ""
+"`content`: a plug now mounts the parallel instance that provides the slot "
+"([LP: #1915709](https://bugs.launchpad.net/snapd/+bug/1915709))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:181
+msgid "`docker`: allow connecting to the system-wide Docker socket on classic"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:182
+msgid "Make `polkit` and `upower` implicit on Ubuntu Core only"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:183
+msgid "`opengl`: expose WSL libraries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:184
+msgid "Allow Wine to execute files opened through the Document Portal"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:185
+msgid "Allow `networkctl` and systemd-networkd link property changes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:186
+msgid ""
+"Allow reading `/proc/self/smaps_rollup` ([LP: #2110510](https://"
+"bugs.launchpad.net/snapd/+bug/2110510))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:187
+msgid ""
+"`network-control` and `network-manager`: allow a missing resolve1 link ([LP: "
+"#2143934](https://bugs.launchpad.net/snapd/+bug/2143934))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:189
+msgid "Other"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:191
+msgid ""
+"Seed refresh and remodel: express remodeling as updates; let reverts trigger "
+"a seed refresh; make a snap's prerequisites available before it is "
+"installed; keep snaps required by seed refresh from being removed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:192
+msgid ""
+"Snap applications receive `SNAP_APP_NAME` and, when applicable, "
+"`SNAP_APP_COMMON_ID`, `SNAP_APP_DESKTOP_FILE`, and `SNAP_APP_BUS_NAME`. "
+"Environment entries may use shell conditional syntax"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:193
+msgid ""
+"Snapshots: restore keeps mounts created with snapctl; save skips mount points"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:194
+msgid ""
+"Removal: fail early when user mounts are still present under snap data; "
+"snapctl mounts under global data no longer make `snap remove` fail"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:195
+msgid "Verify cached downloads and detect obvious corruption"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:196
+msgid "Support systems that ship only `ca-certificate.crt`, such as core26"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:197
+msgid ""
+"snap-confine: retry BPF program loading when verifier logs cannot be "
+"collected; set AppArmor profile flags; work around a kernel mount-namespace "
+"ordering bug on 6.18 ([LP: #2161539](https://bugs.launchpad.net/snapd/+bug/"
+"2161539))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:198
+msgid "Set the target hostname from install mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:199
+msgid ""
+"Prompting: report hidden-file access for paths allowed by `home`, and read-"
+"only access for paths allowed by `system-packages-doc`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:200
+msgid "Option names with underscores are no longer permitted"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:202
+msgid "Experimental features"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:204
+msgid "Graduated"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:206
+msgid ""
+"These experimental features have graduated. They are now always enabled."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:208
+msgid ""
+"**layouts:** a snap can bind-mount, symlink, or place a `tmpfs` inside its "
+"mount namespace"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:209
+msgid ""
+"**classic-preserves-xdg-runtime-dir:** on classic, a snap keeps the session "
+"`XDG_RUNTIME_DIR` and can reach user-session services there"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:210
+msgid ""
+"**refresh-app-awareness:** snapd holds a refresh while that snap’s apps are "
+"running"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:211
+msgid ""
+"**dbus-activation:** a snap app or service can be started by D-Bus activation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:213
+msgid "Enabled by default"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:215
+msgid ""
+"**quota-groups:** resource limits for snaps are available without setting "
+"the experimental flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:217
+msgid "In development"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:219
+msgid ""
+"The following are still under active development and are not yet considered "
+"stable for general use."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:221
+msgid ""
+"**confdb:** validation-sets support; fix data loss when writing to a new "
+"schema or account; run `observe-view-*` hooks after commit; sign-only "
+"external keypair backends; validate map keys in JSON config values ([LP: "
+"#2072331](https://bugs.launchpad.net/snapd/+bug/2072331))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:222
+msgid ""
+"**Security logging:** log administrative actions, token create and remove "
+"events, and adding, updating, or removing a snapd user; strip trailing "
+"whitespace from audit message payloads ([LP: #2160691](https://"
+"bugs.launchpad.net/snapd/+bug/2160691))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:223
+msgid ""
+"**Remote device management:** validate request messages, apply management "
+"messages, queue responses, and improve sequencing and redelivery"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:225
+msgid "Test Feedback"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:227
+msgid ""
+"Feel free to provide your test feedback here or directly in [Launchpad]"
+"(https://bugs.launchpad.net/snapd/+filebug). To help fast track "
+"investigations please provide (1) details about the system, (2) snapd "
+"version(s) and (3) steps to reproduce the issue."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:229
+msgid "Security reports"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:231
+msgid ""
+"Please report security vulnerabilities in private. The [snapd security "
+"policy](https://github.com/canonical/snapd/blob/master/SECURITY.md) "
+"describes what qualifies and how to report it."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:233
+msgid "Known issues"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:235
+msgid ""
+"The bundled AppArmor update to 5.0.2 can cause issues on some outdated "
+"kernels. If you see issues related to network access, update your kernel to "
+"the latest version provided by your system. If you are using the EOL 25.04 "
+"version of Ubuntu, you cannot use 2.77.1 or any later version of the snapd "
+"snap. Add `SNAP_REEXEC=0` to `/etc/environment` to force using the deb "
+"package."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:239
+msgid "Fix undo of unlink-component after its snap revision was discarded"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-77.md:240
+msgid "interfaces: power-control | allow reading all battery state files"
+msgstr ""

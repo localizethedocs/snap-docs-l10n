@@ -1,0 +1,292 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-69.md:0
+msgid ""
+"Release notes for Snapd 2.69 and 2.69.1, which did not reach stable. Their "
+"changes were included in Snapd 2.70 on 8 July 2025."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:8
+msgid "Snapd 2.69"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:10
+msgid "*Not released to stable; superseded by Snapd 2.69.1.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:12
+msgid ""
+"FDE: re-factor listing of the disks based on run mode model and model to "
+"correctly resolve paths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:13
+msgid "FDE: run snapd from snap-failure with the correct keyring mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:14
+msgid ""
+"Snap components: allow remodeling back to an old snap revision that includes "
+"components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:15
+msgid ""
+"Snap components: fix remodel to a kernel snap that is already installed on "
+"the system, but not the current kernel due to a previous remodel."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:16
+msgid "Snap components: fix for snapctl inputs that can crash snapd"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:17
+msgid ""
+"Confdb (experimental): load ephemeral data when reading data via snapctl get"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:18
+msgid ""
+"Confdb (experimental): load ephemeral data when reading data via snap get"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:19
+msgid ""
+"Confdb (experimental): rename {plug}-view-changed hook to observe-view-{plug}"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:20
+msgid "Confdb (experimental): rename confdb assertion to confdb-schema"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:21
+msgid ""
+"Confdb (experimental): change operator grouping in confdb-control assertion"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:22
+msgid "Confdb (experimental): add confdb-control API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:23
+msgid ""
+"AppArmor: extend the probed features to include the presence of files, as "
+"well as directories"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:24
+msgid "AppArmor prompting (experimental): simplify the listener"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:25
+msgid "AppArmor metadata tagging (disabled): probe parser support for tags"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:26
+msgid ""
+"AppArmor metadata tagging (disabled): implement notification protocol v5"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:27
+msgid ""
+"Confidential VMs: sysroot.mount is now dynamically created by snap-bootstrap "
+"instead of being a static file in the initramfs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:28
+msgid "Confidential VMs: Add new implementation of snap integrity API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:29
+msgid ""
+"Non-suid snap-confine: first phase to replace snap-confine `suid` with "
+"capabilities to achieve the required permissions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:30
+msgid "Initial changes for dynamic security profiles updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:31
+msgid ""
+"Provide snap icon fallback for /v2/icons without requiring network access at "
+"runtime"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:32
+msgid "Add eMMC gadget update support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:33
+msgid ""
+"Support reexec when using /usr/libexec/snapd on the host (Arch Linux, "
+"openSUSE)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:34
+msgid "Auto detect snap mount dir location on unknown distributions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:35
+msgid ""
+"Modify snap-confine AppArmor template to allow all `glibc` HWCAPS "
+"subdirectories to prevent launch errors"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:36
+msgid ""
+"LP: #2102456 update secboot to bf2f40ea35c4 and modify snap-bootstrap to "
+"remove usage of go templates to reduce size by 4MB"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:37
+msgid ""
+"Fix snap-bootstrap to mount kernel snap from /sysroot/writable/system-data"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:38
+msgid "LP: #2106121 fix snap-bootstrap busy loop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:39
+msgid ""
+"Fix encoding of time.Time by using `omitzero` instead of `omitempty` (on go "
+"1.24+)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:40
+msgid "Fix setting snapd permissions through `permctl` for openSUSE"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:41
+msgid "Fix snap struct json tags typo"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:42
+msgid "Fix snap pack configure hook permissions check incorrect file mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:43
+msgid "Fix gadget snap reinstall to honor existing sizes of partitions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:44
+msgid "Fix to update command line when re-executing a snapd tool"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:45
+msgid ""
+"Fix 'snap validate' of specific missing newline and add error on missed case "
+"of 'snap validate --refresh' without another action"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:46
+msgid ""
+"Workaround for snapd-confine time_t size differences between architectures"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:47
+msgid ""
+"Disallow pack and install of snapd, base and os with specific configure hooks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:48
+msgid ""
+"Drop udev build dependency that is no longer required and add missing "
+"systemd-dev dependency"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:49
+msgid "Build snap-bootstrap with `nomanagers` tag to decrease size by 1MB"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:50
+msgid "Interfaces: polkit | support custom polkit rules"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:51
+msgid ""
+"Interfaces: opengl | LP: #2088456 fix GLX on nvidia when xorg is confined by "
+"AppArmor"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:52
+msgid "Interfaces: log-observe | add missing udev rule"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:53
+msgid "Interfaces: hostname-control | fix call to `hostnamectl` in core24"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:54
+msgid "Interfaces: network-control | allow removing created network namespaces"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:55
+msgid ""
+"Interfaces: scsi-generic | re-enable base declaration for scsi-generic plug"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:56
+msgid "Interfaces: u2f | add support for Arculus AuthentiKey"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:58
+msgid "Snapd 2.69.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:60
+msgid "*Not released to stable; superseded by Snapd 2.70.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:62
+msgid ""
+"The current release candidate for 2.69.1 requires a fix for [LP: #2109843]"
+"(https://bugs.launchpad.net/snapd/+bug/2109843). To ensure we continue "
+"delivering the latest changes in a timely manner, we’ve decided to supersede "
+"the 2.69.1 candidate with 2.70. It will include the bug fix, additional "
+"improvements, and help align with our release plan for the 25.10 cycle."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:64
+msgid ""
+"AppArmor prompting (experimental): avoid race between closing/reading socket "
+"fd"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:65
+msgid "Fix potential validation set deadlock due to bases waiting on snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:66
+msgid ""
+"[LP: #2104066](https://bugs.launchpad.net/snapd/+bug/2104066) Only cancel "
+"notices requests on Stop/shutdown"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:67
+msgid ""
+"Run '`systemctl` start' for mount units to ensure they are run also when "
+"unchanged"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-69.md:68
+msgid ""
+"Interfaces: timeserver-control | allow `timedatectl` `timesync` commands"
+msgstr ""

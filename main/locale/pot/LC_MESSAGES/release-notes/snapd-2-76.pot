@@ -1,0 +1,1095 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-76.md:0
+msgid ""
+"Release notes for Snapd 2.76, released on 1 July 2026. Read about selected "
+"updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:8
+msgid "Snapd 2.76"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:10
+msgid "*Released on 1 July 2026.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:12
+#: ../../../release-notes/snapd-2-76.md:256
+msgid "Overview"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:14
+msgid ""
+"This release contains the remainder of the planned 26.04 content. It "
+"includes:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:16
+msgid ""
+"Snap delta infrastructure, laying the groundwork for smaller snap updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:17
+msgid ""
+"Mount namespace and layout improvements for more robust and predictable snap "
+"confinement"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:18
+msgid ""
+"Performance improvements reducing overhead during snap operations and Ubuntu "
+"Core boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:19
+msgid "Improved snap component visibility and reliability"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:20
+msgid "Security hardening across snap-confine"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:21
+msgid ""
+"Continued progress on features in development, including snap deltas, "
+"[confdb](https://snapcraft.io/docs/confdb-configuration-management), "
+"[AppArmor prompting](https://snapcraft.io/install/prompting-client/ubuntu), "
+"remote device management, dm-verity, security logging and `openshell`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:22
+msgid "FDE (Full Disk Encryption) maintenance updates and bug fixes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:23
+msgid "New interfaces and interface improvements"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:24
+msgid "Packaging updates for cross-distro builds and Ubuntu 26.04 (Resolute)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:26
+msgid "Components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:28
+msgid ""
+"Snapd 2.76 contains many enhancements to the components subsystem, providing "
+"greater transparency and stability for end users. Users can discover "
+"installed components directly through `snap info` and `snap list`, while "
+"several reliability fixes improve the experience around installation, "
+"refresh, and enable/disable workflows."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:30
+msgid "Show hint in `snap list` that a snap has components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:31
+#: ../../../release-notes/snapd-2-76.md:204
+msgid "List snap components in `snap-debug-info` via debug-tools"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:32
+msgid "Display detailed component information in `snap info`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:33
+msgid ""
+"Fix download of private snap components by setting UserID ([LP: #2110368]"
+"(https://bugs.launchpad.net/snapd/+bug/2110368))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:34
+msgid ""
+"Fix snap enable/disable cycle forgetting components ([LP: #2147207](https://"
+"bugs.launchpad.net/snapd/+bug/2147207))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:35
+#: ../../../release-notes/snapd-2-76.md:192
+msgid ""
+"Ensure existing snap confinement flags are not dropped when installing or "
+"removing components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:36
+#: ../../../release-notes/snapd-2-76.md:200
+msgid ""
+"Improve `snapctl install` consistency when components are already installed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:37
+msgid ""
+"Fix component installation for private snaps via `snapctl` ([LP: #2110368]"
+"(https://bugs.launchpad.net/snapd/+bug/2110368))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:39
+msgid "Mount namespace and layout"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:41
+msgid ""
+"The 2.76 release continues to see improvements to how the mount namespace, "
+"the world view, of a snap is constructed and updated. Starting with 2.75, a "
+"mechanism was introduced for opportunistically discarding the mount "
+"namespace whenever a snap itself or one of its dependencies is updated. This "
+"ensures that snaps always start with the most up-to-date world view. In "
+"2.76, this effort continued, ensuring that the mount namespace construction "
+"process itself is more robust and that snap features, such as content "
+"sharing and layouts, are applied in an orderly and predictable way, while "
+"squashing a number of bugs in the area."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:43
+#: ../../../release-notes/snapd-2-76.md:175
+msgid ""
+"snap-update-ns: switch to a multi-pass process for constructing and updating "
+"mount namespaces"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:44
+msgid ""
+"Fix mount namespace updates with synthetic bind mounts on same target paths "
+"([LP: #2144666](https://bugs.launchpad.net/snapd/+bug/2144666))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:46
+msgid "Performance"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:48
+msgid ""
+"Snapd 2.76 includes several targeted performance improvements that reduce "
+"overhead during common snap operations and speed up boot on Ubuntu Core "
+"devices."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:50
+#: ../../../release-notes/snapd-2-76.md:219
+msgid ""
+"Reduce the number of AppArmor profile regenerations during snap operations"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:51
+#: ../../../release-notes/snapd-2-76.md:230
+msgid "Unroll CPU-heavy recursive function in snap state handlers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:52
+#: ../../../release-notes/snapd-2-76.md:189
+msgid "Dispatch `systemctl` commands asynchronously when calling `Stop()`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:53
+#: ../../../release-notes/snapd-2-76.md:107
+msgid "core-initrd: increase mount burst from 5 to 128 for faster boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:54
+msgid ""
+"core-initrd: add `nfnetlink` module to fix `nf` netlink socket speed "
+"regression ([LP: #2150773](https://bugs.launchpad.net/snapd/+bug/2150773))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:56
+msgid "Security hardening"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:58
+msgid ""
+"Snapd 2.76 hardens the snap-confine execution environment, addressing a "
+"memory safety issue and tightening security boundaries for BPF and mount "
+"operations."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:60
+#: ../../../release-notes/snapd-2-76.md:169
+msgid ""
+"snap-confine: fix out-of-bounds read in `mountinfo` parser for partial "
+"escape sequences"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:61
+#: ../../../release-notes/snapd-2-76.md:170
+msgid ""
+"snap-confine: harden `bpffs` mount with `nosuid`, `nodev`, `noexec` flags"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:62
+#: ../../../release-notes/snapd-2-76.md:172
+msgid ""
+"snap-confine: set `FD_CLOEXEC` on file descriptors returned by BPF helpers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:63
+#: ../../../release-notes/snapd-2-76.md:171
+msgid ""
+"snap-confine: remove experimental persistent per-user mount namespace feature"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:65
+msgid "Features in development"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:67
+msgid ""
+"The following features are under active development and included in this "
+"release as building blocks for upcoming functionality. They are not yet "
+"considered stable for general use."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:69
+msgid ""
+"**snap deltas:** introduces internal tooling for generating and applying "
+"binary deltas between snap revisions; supports the existing `xdelta3` format "
+"and adds the new `snap-1-1-xdelta3` format with improved compression of the "
+"squashfs artefact"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:70
+msgid ""
+"**[confdb](https://snapcraft.io/docs/confdb-configuration-management):** "
+"block concurrent confdb accesses; allow only API admin read access to confdb "
+"secrets; support `--wait-for` timeouts"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:71
+msgid ""
+"**[AppArmor prompting](https://snapcraft.io/install/prompting-client/"
+"ubuntu):** re-enable the prompting notice backend; validate permissions "
+"while unmarshalling; escape paths in prompt constraints; respond with full "
+"user-allowed permission set"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:72
+msgid ""
+"**remote device management:** support remote device management with the "
+"`dispatch-mgmt-messages` task with sequencing support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:73
+msgid ""
+"**dm-verity:** add helper for validating integrity data; copy integrity data "
+"files during snap install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:74
+msgid "**Security audit logging:** add security audit logging subsystem"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:75
+msgid ""
+"**`openshell`:** allow `openshell` snap to use experimental `daemon-scope: "
+"user`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:77
+#: ../../../release-notes/snapd-2-76.md:268
+msgid "Other"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:79
+msgid ""
+"**mounts:** ensure `/tmp/.X11-unix` created inside mount namespace has "
+"correct permissions; allow configuring mount unit options based on "
+"filesystem type; `RemoveMountUnitFile` now unmounts even if mount unit file "
+"is missing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:80
+msgid ""
+"**interfaces:** new `podman` interface for `podman` socket access; `docker` "
+"plug now implicit on classic systems; bluez: drop explicit `deny "
+"send_destination` in D-Bus configuration; disallow auto-connect to parallel "
+"installs; restore auto-connections on failed refresh undo; conditionally "
+"deny `/proc/self/mountinfo` to suppress Go 1.25+ denials; support deep SoC "
+"sysfs paths for LED brightness in bool-file ([LP: #2148544](https://"
+"bugs.launchpad.net/snapd/+bug/2148544)); stricter validation for content "
+"interface plugs and layout entries now applies to snaps using bases core26 "
+"(or later) and bare. For snaps using a content interface plug, or a layout "
+"entry (bind, bind-file or `tmpfs`) where the target path resides under "
+"`$SNAP`, the target path's presence is now mandatory and enforced during "
+"snap installation or refresh."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:81
+msgid ""
+"**FDE:** deprecate `check-pin`/`passphrase` API actions; move auto-repair "
+"logic to `overlord/fdestate`; update secboot for TPM/FDE bug fixes including "
+"Intel HAP and recovery key parsing; give inactive state on classic ([LP: "
+"#2147606](https://bugs.launchpad.net/snapd/+bug/2147606))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:82
+msgid ""
+"**snap CLI:** allow removing a snap and its base at the same time; avoid "
+"empty channel forwarding message ([LP: #2125344](https://bugs.launchpad.net/"
+"snapd/+bug/2125344)); clarify `snap install` help text for `--classic` and "
+"`--devmode` ([LP: #2150683](https://bugs.launchpad.net/snapd/+bug/2150683)); "
+"print complex attributes in `snap interface --attrs` output ([LP: #2152908]"
+"(https://bugs.launchpad.net/snapd/+bug/2152908))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:83
+msgid ""
+"**packaging:** FIPS bootstrap and dispatch via `snap-fips-dispatch`; add "
+"cross-distro build script; update bundled AppArmor to 4.1.7; drop "
+"transitional packages for Ubuntu 26.04; make Ubuntu 16.04 packaging dep17 "
+"compliant ([LP: #2139213](https://bugs.launchpad.net/snapd/+bug/2139213))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:84
+#: ../../../release-notes/snapd-2-76.md:231
+msgid "Update seccomp syscalls list for kernel 7.1.0"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:85
+msgid ""
+"Improve handling of failed downloads and retain partial files for resume "
+"([LP: #2146337](https://bugs.launchpad.net/snapd/+bug/2146337))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:86
+msgid ""
+"Skip redundant xdg-settings confirmation prompt when setting is already "
+"correct ([LP: #1966067](https://bugs.launchpad.net/snapd/+bug/1966067))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:88
+msgid "Test Feedback"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:90
+msgid ""
+"Feel free to provide your test feedback here or directly in [Launchpad]"
+"(https://bugs.launchpad.net/snapd/+filebug). To help fast track "
+"investigations please provide (1) details about the system, (2) snapd "
+"version(s) and (3) steps to reproduce the issue."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:92
+#: ../../../release-notes/snapd-2-76.md:277
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:94
+msgid "assertions: add helper for validating integrity data"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:95
+msgid "assertions: drop incorrect/non-standard Ed25519 support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:96
+msgid "confdb: allow only API admin read access to confdb secrets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:97
+msgid "confdb: block concurrent confdb accesses"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:98
+msgid "confdb: block concurrent snapctl accesses to configuration database"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:99
+msgid ""
+"confdb: check for ephemeral data when missing `save-view` hook on commit"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:100
+msgid "confdb: ignore not-found errors in confdb-schema refreshes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:101
+msgid "confdb: support `--wait-for` timeouts when accessing confdb"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:102
+msgid "core-initrd: add group referenced in udev rules"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:103
+msgid "core-initrd: add `libbpf` dependency to initramfs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:104
+msgid "core-initrd: add missing `libbpf` dependency in 24.04 packaging"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:105
+msgid "core-initrd: ensure audio is a system group"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:106
+msgid ""
+"core-initrd: fix `/boot/uboot` mount with u-boot env in dedicated partition"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:108
+msgid "core-initrd: sync partition udev rules with the ones in core-base"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:109
+msgid "core-initrd: sync with latest upload to snappy-dev PPA"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:110
+msgid "core-initrd: synchronize changelogs with latest PPA upload"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:111
+msgid "core-initrd: update changelog with latest PPA upload"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:112
+msgid ""
+"LP: #2150773 core-initrd: add `nfnetlink` module to fix `nf` netlink socket "
+"speed regression (Ubuntu Core only)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:113
+msgid ""
+"cross-distro: allow snapd to manipulate systemd unit files in SELinux policy"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:114
+msgid "cross-distro: FIPS bootstrap and dispatch via `snap-fips-dispatch`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:115
+msgid "desktop: fix common ID selection with multiple desktop plugs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:116
+msgid "FDE: allow user mode on core in secboot TPM handling"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:117
+msgid "FDE: bump go-efilib dependency"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:118
+msgid "FDE: bump secboot to rev cdcb64992e54 for FDE fixes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:119
+msgid "FDE: deprecate `check-pin`/`passphrase` API endpoints"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:120
+msgid "LP: #2147606 FDE: give inactive state on classic"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:121
+msgid "FDE: improve tracing for OP-TEE probing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:122
+msgid "FDE: move auto-repair logic to `overlord/fdestate` and provide state"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:123
+msgid ""
+"FDE: update secboot for TPM/FDE bug fixes including Intel HAP and recovery "
+"key parsing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:124
+msgid "FDE: use any primary key matching digest when adding a keyslot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:125
+msgid "FDE: use ignore action for preinstall check in VM"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:126
+msgid ""
+"interfaces: bluez | drop explicit `deny send_destination` in D-Bus "
+"configuration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:127
+msgid ""
+"interfaces: conditionally deny `/proc/self/mountinfo` to suppress Go 1.25+ "
+"denials"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:128
+msgid ""
+"interfaces: custom-device | fix `for-device` validation panic on non-string "
+"value"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:129
+msgid "interfaces: disallow auto-connect to parallel installs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:130
+msgid "interfaces: docker | make plug implicit on classic systems"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:131
+msgid ""
+"interfaces: ignore errors in disconnect hooks during explicit snap disconnect"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:132
+msgid "interfaces: mediatek-accel | add plug interface base declaration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:133
+msgid "interfaces: microceph-support | suppress noisy sudo denial audit logs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:134
+msgid "interfaces: `podman` | add new interface for `podman` socket access"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:135
+msgid "interfaces: pulseaudio | fix security tag syntax inconsistency"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:136
+msgid ""
+"interfaces: raw-usb | allow USB device enumeration on Fairphone 5 with "
+"NexDock"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:137
+msgid "interfaces: restore auto-connections on failed refresh undo"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:138
+msgid ""
+"LP: #2148544 interfaces: bool-file | support deep SoC sysfs paths for LED "
+"brightness"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:139
+msgid "LP: #2139213 packaging: make Ubuntu 16.04 packaging dep17 compliant"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:140
+msgid "packaging: add cross-distro build script and instructions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:141
+msgid "packaging: add openSUSE 16.0 spread support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:142
+msgid "packaging: Debian build improvements"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:143
+msgid ""
+"packaging: default openSUSE to `/var/lib/snapd/snap` and sync from downstream"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:144
+msgid "packaging: drop transitional packages only for Ubuntu 26.04 (Resolute)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:145
+msgid "packaging: fix Launchpad FIPS build detection for `snapd-fips` job"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:146
+msgid ""
+"packaging: refactor and clean up `snapd.mk`, standardize test-data "
+"directories"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:147
+msgid "packaging: switch to `golang-github-chai2010-gettext-go-dev`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:148
+msgid "packaging: update bundled AppArmor 4.1.7 (snapd snap only)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:149
+msgid "prompting: escape paths in prompt constraints"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:150
+msgid "prompting: improve API error handling and validation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:151
+msgid "prompting: improve error message when no handler service is present"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:152
+msgid "prompting: re-enable the prompting notice backend"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:153
+msgid "prompting: respond with full user-allowed permission set"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:154
+msgid "prompting: validate permissions while unmarshalling"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:155
+msgid ""
+"remote device management: implement `dispatch-mgmt-messages` task with "
+"sequencing support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:156
+msgid "LP: #2125344 snap: avoid empty channel forwarding message"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:157
+msgid ""
+"LP: #2150683 snap: clarify `snap install` help text for `--classic` and `--"
+"devmode`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:158
+msgid ""
+"LP: #2152908 snap: print complex attributes in `snap interface --attrs` "
+"output"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:159
+msgid "snap: add run-inhibit hint and inhibit info when a snap is disabled"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:160
+msgid "snap: allow removing a snap and its base at the same time"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:161
+msgid "snap: display detailed component information in `snap info`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:162
+msgid "snap: extend `AlreadyInstalledError` to multiple snaps and components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:163
+msgid ""
+"snap: extend `set-quota` command options description with accepted value "
+"formats"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:164
+msgid "snap: implement `snap delta` command for computing snap deltas"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:165
+msgid ""
+"snap: improve consistency for `snap install` when some snaps are already "
+"installed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:166
+msgid "snap: show hint in `snap list` that a snap has components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:167
+msgid "snap-confine: allow inheriting `unix` sockets from snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:168
+msgid "snap-confine: allow linking to `libm` in AppArmor profile"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:173
+msgid "snap-confine: support `transparent_hugepage` in AppArmor profile"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:174
+msgid "snap-confine: use `strchr` after NUL-terminating in `infofile` parser"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:176
+msgid "`RemoveMountUnitFile` now unmounts even if mount unit file is missing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:177
+msgid ""
+"Add explicit mount phase during single-reboot refresh to fix undo of kernel "
+"refreshes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:178
+msgid "Add security audit logging subsystem"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:179
+msgid ""
+"Add base prioritized AppArmor snippets for strictly confined or jailed snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:180
+msgid "Allow `openshell` snap to use experimental `daemon-scope: user`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:181
+msgid "Allow configuring mount unit options based on filesystem type"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:182
+msgid "Allow equals signs in `uevent` values in netlink parser"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:183
+msgid "Also bind-mount directories modified by kmod backend during preseed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:184
+msgid "Clean up potentially corrupted files during snap download undo"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:185
+msgid "Complete the bootloader environment implementation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:186
+msgid "Copy integrity data files during snap install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:187
+msgid "Create hook for seed refresh mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:188
+msgid "Create removal tasks for old seed-refresh seeds"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:190
+msgid ""
+"Ensure `/tmp/.X11-unix` created inside mount namespace has correct "
+"permissions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:191
+msgid "Ensure exclusive changes conflict with refresh/revert"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:193
+msgid "Export ubuntu-boot-state filename constant from bootloader package"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:194
+msgid "Fix duplicate removal of apps under `$SNAP_MOUNT_DIR/bin`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:195
+msgid "Fix integration between prerequisites task and seed-refresh mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:196
+msgid "Fix split-refresh overwriting provided lane"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:197
+msgid "Fix use of `umask` in `GetListener` for socket activation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:198
+msgid "Ignore `net.ErrClosed` during daemon shutdown"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:199
+msgid "Implement `ResolveValidationSetsEnforcementError` in terms of one call"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:201
+msgid "Inject seed creation tasks into snap refresh flow"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:202
+msgid "Introduce system options for custom certificates on Ubuntu Core"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:203
+msgid "Keep idle services with activation units stopped on reload"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:205
+msgid ""
+"Look at gadget.yaml instead of marker file to determine `ubootpart` usage"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:206
+msgid ""
+"LP: #1966067 Skip redundant xdg-settings confirmation prompt when setting is "
+"already correct"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:207
+msgid "LP: #2110368 Fix component installation for private snaps via `snapctl`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:208
+msgid "LP: #2110368 Fix download of private snap components by setting UserID"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:209
+msgid ""
+"LP: #2144666 Fix mount namespace updates with synthetic bind mounts on same "
+"target paths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:210
+msgid ""
+"LP: #2146337 Improve handling of failed downloads and retain partial files "
+"for resume"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:211
+msgid "LP: #2147207 Fix snap enable/disable cycle forgetting components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:212
+msgid "Make run-inhibit hint for kill-snap-apps task based on kill reason"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:213
+msgid "Merge content-provider prerequisite updates into seed-refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:214
+msgid "Move `SortServices` into `Backend.StartServices`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:215
+msgid "Move state to client change conversion to `ctlcmd` package"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:216
+msgid ""
+"Omit misleading \"try to refresh snapd\" suggestion for ISA-related errors"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:217
+msgid ""
+"Only create `link-component` tasks when needed during refresh to existing "
+"revision"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:218
+msgid ""
+"Reconfigure `piboot` bootloader on gadget refreshes to preserve `os_prefix`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:220
+msgid "Refactor seed-refresh ownership to `devicestate`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:221
+msgid "Regenerate certificate database on remodels"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:222
+msgid "Remove obsolete FIXME comment in `VersionCompare`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:223
+msgid "Remove unused `GenerateDmVerityData` helper from snap/integrity"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:224
+msgid "Rename and document error type for ISA assumes flags"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:225
+msgid "Restart snapd from `daemon.Stop` to improve restart reliability"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:226
+msgid ""
+"Restart stopped services on error in `stopSnapServices` for transactionality"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:227
+msgid "Simplify certificate-db updates on model-base refresh/installs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:228
+msgid "Support racing `Loop` and `Stop` correctly in overlord"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:229
+msgid "Support sending file descriptors to systemd via `sd_notify`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:232
+msgid "Use change ID to prevent nested seed-refresh spawned by prerequisites"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:233
+msgid ""
+"Validate content interface plug target directories exist for core26+ snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:234
+msgid ""
+"Validate layout paths exist in snap tree for snaps using bare or core26+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:236
+msgid "Snapd 2.76.1 (Security Release)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:238
+msgid "*Released on 23 July 2026.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:240
+msgid "CVE-2024-5300"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:241
+msgid "CVE-2026-8933"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:242
+msgid "CVE-2026-15226"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:244
+msgid "Snapd 2.76.2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:246
+msgid "*Released on 11 August 2026.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:248
+msgid "interfaces: steam-support, docker-support | fix `mountinfo` denial"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:250
+msgid "Snapd 2.76.3"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:252
+msgid "*Released to candidate on 20 August 2026.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:254
+msgid ""
+"The snapd 2.76.3 Debian packages were released to Jammy, Noble and Resolute."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:258
+msgid ""
+"Snapd 2.76.3 delivers the final 26.04.1 content. It includes the 2.76.2 "
+"`mountinfo` regression fix that was previously released as a snap only. It "
+"includes:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:260
+msgid ""
+"FDE (Full Disk Encryption) install-time passphrase/PIN support, first-boot "
+"keyboard configuration, and a requirement for volume authentication when a "
+"hardware root of trust is missing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:261
+msgid "The 2.76.2 `mountinfo` regression fix for Steam and Docker snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:262
+msgid "Packaging and hook-ordering fixes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:264
+msgid "FDE"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:266
+msgid ""
+"Snapd 2.76.3 completes the remaining 26.04.1 FDE objectives for install and "
+"first boot. It adds passphrase and PIN support for volume authentication, "
+"allowing installation to continue when a hardware root of trust is missing. "
+"It also adds support for applying the selected keyboard layout on first boot "
+"so Plymouth uses the correct layout before snapd is running."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:270
+msgid ""
+"Cross-distro: modify SELinux policy to use `init_named_socket_activation()` "
+"for allowing systemd to start snapd through socket activation; packaging: "
+"make sure that `usr/bin/snap` is built with correct build tags on debian sid"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:271
+msgid "Ensure profiles are set up before running `prepare-{slot,plug}*` hooks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:273
+msgid "Test feedback"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:275
+msgid ""
+"Feel free to provide your test feedback on the [forum](https://"
+"forum.snapcraft.io/c/snapd/5), or directly in [Launchpad](https://"
+"bugs.launchpad.net/snapd/+filebug). To help fast track investigations please "
+"provide (1) details about the system, (2) snapd version(s) and (3) steps to "
+"reproduce the issue."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:279
+msgid "FDE: support keyboard configuration at install-time for first-boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:280
+msgid "FDE: re-enable passphrases/PINs at install-time"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:281
+msgid "FDE: require volumes authentication if HWROT is missing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:282
+msgid "FDE: bump secboot to rev 457b03a16d19"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:283
+msgid "FDE: use new secboot API for reprovision TPM"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:284
+msgid ""
+"Cross-distro: modify SELinux policy to use init_named_socket_activation() "
+"for allowing systemd to start snapd through socket activation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:285
+msgid ""
+"packaging: make sure that usr/bin/snap is built with correct build tags on "
+"debian sid"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-76.md:286
+msgid "Ensure profiles are setup before running prepare-{slot, plug}* hooks"
+msgstr ""

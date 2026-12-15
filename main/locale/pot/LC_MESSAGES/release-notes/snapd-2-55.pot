@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-55.md:0
+msgid ""
+"Release notes for Snapd 2.55, released as 2.55.3 on 20 April 2022. Read "
+"about the layout regression fix and selected updates."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:8
+msgid "Snapd 2.55"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:10
+msgid "Snapd 2.55.2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:12
+msgid ""
+"A regression was discovered in the snapd 2.55.2 release after it became "
+"available in the stable channel, so the stable release was reverted back to "
+"2.54.4."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:14
+msgid ""
+"The bug was that when \"layouts\" are applied to content snap content, those "
+"layouts could be mounted in the wrong way, resulting in missing files for "
+"the snap. This caused, for example, the `newsflash` snap to fail to start. "
+"The fix shipped in 2.55.3."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:16
+msgid "Snapd 2.55.3"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:18
+msgid "*Released on Apr 20 2022.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:20
+msgid "Fix refresh layout construction (fixes Firefox crash)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:21
+msgid "Support for the \"`piboot`\" bootloader"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:22
+msgid "Interface operations are faster by using more batched operations"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:23
+msgid ""
+"New mount-control interface ([topic](https://forum.snapcraft.io/t/the-mount-"
+"control-interface/28953))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-55.md:24
+msgid ""
+"New polkit interface ([topic](https://forum.snapcraft.io/t/the-polkit-"
+"interface/28408))"
+msgstr ""

@@ -1,0 +1,238 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-61.md:0
+msgid ""
+"Release notes for Snapd 2.61, released on 3 January 2024. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:8
+msgid "Snapd 2.61"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:10
+msgid "*Released on 3 January 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:12
+msgid ""
+"This release included a lot of background work that will later be used by "
+"`confdb` (see Snapd 2.66), to help with  cross-snap configuration. This "
+"includes new rules for parsing assertions and a per-aspect field, plus a "
+"vital new ability to unset values from the command line."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:14
+msgid ""
+"We also got closer to finishing our opt-in AppArmor prompting support , with "
+"some important background improvements, and created a specification for the "
+"desktop user-experience flow. Our cross-distribution support also improved "
+"with this release, with a new repository and packages for Amazon Linux , and "
+"snapd 2.61.1 releases for Debian Sid and Fedora 38, 39, Rawhide and EPEL 7, "
+"8 and 9."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:16
+msgid "Snapd 2.61.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:18
+msgid "*Released on 03 Jan 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:20
+msgid ""
+"Stop requiring default provider snaps on image building and first boot if "
+"alternative providers are included and available"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:21
+msgid "Fix auth.json access for login as non-root group ID"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:22
+msgid ""
+"Fix incorrect remodelling conflict when changing track to older snapd version"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:23
+msgid "Improved check-rerefresh message"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:24
+msgid ""
+"Fix UC16/18 kernel/gadget update failure due volume mismatch with installed "
+"disk"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:25
+msgid "Stop auto-import of assertions during install modes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:26
+msgid "Desktop interface exposes GetIdletime"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:27
+msgid "Polkit interface support for new polkit versions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:28
+msgid "Fix not applying snapd snap changes in tracked channel when remodelling"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:29
+msgid "Fix control of activated services in 'snap start' and 'snap stop'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:30
+msgid "Correctly reflect activated services in 'snap services'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:31
+msgid "Disabled services are no longer enabled again when snap is refreshed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:32
+msgid "Interfaces/builtin: added support for Token2 U2F keys"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:33
+msgid "Interfaces/u2f-devices: add Swissbit iShield Key"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:34
+msgid ""
+"Interfaces/builtin: update gpio apparmor to match pattern that contains "
+"multiple subdirectories under /sys/devices/platform"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:35
+msgid "Interfaces: add a polkit-agent interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:36
+msgid "Interfaces: add pcscd interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:37
+msgid "Kernel command-line can now be edited in the gadget.yaml"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:38
+msgid ""
+"Only track validation-sets in run-mode, fixes validation-set issues on first "
+"boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:39
+msgid "Added support for using store.access to disable access to snap store"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:40
+msgid "Support for fat16 partition in gadget"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:41
+msgid "Pre-seed authority delegation is now possible"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:42
+msgid "Support new system-user name *daemon*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:43
+msgid "Several bug fixes and improvements around remodelling"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:44
+msgid "Offline remodelling support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:46
+msgid "Snapd 2.61.2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:48
+msgid "*Released on 4 Mar 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:50
+msgid "Fix to enable plug/slot sanitization for prepare-image"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:51
+msgid "Fix panic when device-service.access=offline"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:52
+msgid "Support offline remodeling"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:53
+msgid "Allow offline update only remodels without serial"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:54
+msgid "Fail early when remodeling to old model revision"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:55
+msgid "Fix to enable plug/slot sanitization for validate-seed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:56
+msgid "Allow removal of core snap on classic systems"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:57
+msgid "Fix network-control interface denial for file lock on /run/netns"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:58
+msgid "Add well-known core24 snap-id"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:59
+msgid "Fix remodel snap installation order"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:60
+msgid "Prevent remodeling from UC18+ to UC16"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:61
+msgid "Fix cups auto-connect on classic with cups snap installed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:62
+msgid "u2f-devices interface support for GoTrust Idem Key with USB-C"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:63
+msgid "Fix to restore services after unlink failure"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:64
+msgid "Add `libcudnn.so` to Nvidia libraries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-61.md:65
+msgid "Fix skipping base snap download due to false snapd downgrade conflict"
+msgstr ""
