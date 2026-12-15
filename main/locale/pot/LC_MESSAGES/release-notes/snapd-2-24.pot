@@ -1,0 +1,93 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-24.md:0
+msgid ""
+"Release notes for Snapd 2.24, confirmed stable on 1 May 2017. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:8
+msgid "Snapd 2.24"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:10
+msgid ""
+"The 2.24 release focuses on new features after several 2.23 maintenance "
+"releases."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:12
+msgid "Highlights"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:14
+msgid "Remove snap config values when a snap is removed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:15
+msgid "Fix potential transition issue from ubuntu-core to core"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:16
+msgid "Work towards improved aliases"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:17
+msgid "Many cross-distro improvements"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:18
+msgid "Fixes to work better with gnome-software"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:19
+msgid "Enable large file support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:20
+msgid "Handle missing `snap-confine` gracefully"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:21
+msgid "Rework internal interface API to be more flexible and extensible"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:22
+msgid "Detect devmode by inspecting AppArmor support in the kernel"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:23
+msgid "Allow `chroot` in the base template"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:24
+msgid ""
+"Fix `pi-config` and add new `sdtv_aspect`, `config_hdmi_boost`, "
+"`hdmi_force_hotplug` options"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:25
+msgid ""
+"Interface updates: `browser-support`, `unity7`, `framebuffer`, `location-"
+"observe`, `location-control`, `mir`, `opengl`, `unity8`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-24.md:26
+msgid "New interfaces: `joystick`, `maliit`, `autopilot`"
+msgstr ""

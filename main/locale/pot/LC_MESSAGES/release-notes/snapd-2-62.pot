@@ -1,0 +1,428 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-62.md:0
+msgid ""
+"Release notes for Snapd 2.62, released on 15 April 2024. Read about selected "
+"updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:8
+msgid "Snapd 2.62"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:10
+msgid "*Released on 15 April 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:12
+msgid ""
+"The functionality to add custom device interfaces to an app is now complete, "
+"as is our create and removal functionality for Ubuntu Core recovery systems. "
+"We’ve also finally made a commitment on what minimum [system requirements]"
+"(https://ubuntu.com/core/docs/system-requirements) might actually be for "
+"Ubuntu Core, even if you can’t actually buy a device with less than several "
+"gigabytes of on-board RAM."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:14
+msgid ""
+"This release also included two significant additions to our documentation. "
+"Firstly, the Docker interface now includes a fully realised example "
+"implementation, and secondly, we’ve completed a new page on recovery system "
+"via the REST API, thanks to Andrew."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:16
+msgid ""
+"Finally, this release included new packages for Arch Linux, Amazon Linux, "
+"Debian, Fedora, openSUSE and Solus."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:18
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:20
+msgid "Aspects based configuration schema support (experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:21
+msgid "Refresh app awareness support for UI (experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:22
+msgid ""
+"Support for user daemons by introducing new control switches --user/--"
+"system/--users for service start/stop/restart (experimental)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:23
+msgid ""
+"Add AppArmor prompting experimental flag (feature currently unsupported)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:24
+msgid "Installation of local snap components of type test"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:25
+msgid "Packaging of components with snap pack"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:26
+msgid ""
+"Expose experimental features supported/enabled in snapd REST API endpoint /"
+"v2/system-info"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:27
+msgid "Support creating and removing recovery systems for use by factory reset"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:28
+msgid ""
+"Enable API route for creating and removing recovery systems using /v2/"
+"systems with action create and /v2/systems/{label} with action remove"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:29
+msgid "Lift requirements for fde-setup hook for single boot install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:30
+msgid "Enable single reboot gadget update for UC20+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:31
+msgid "Allow core to be removed on classic systems"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:32
+msgid "Support for remodeling on hybrid systems"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:33
+msgid "Install desktop files on Ubuntu Core and update after snapd upgrade"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:34
+msgid "Upgrade sandbox features to account for cgroup v2 device filtering"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:35
+msgid "Support snaps to manage their own cgroups"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:36
+msgid "Add support for AppArmor 4.0 unconfined profile mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:37
+msgid "Add AppArmor based read access to /etc/default/keyboard"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:38
+msgid "Upgrade to squashfuse 0.5.0"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:39
+msgid "Support `useradd` utility to enable removing Perl dependency for UC24+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:40
+msgid "Support for recovery-chooser to use console-conf snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:41
+msgid "Add support for --uid/--gid using strace-static"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:42
+msgid ""
+"Add support for notices (from pebble) and expose via the snapd REST API "
+"endpoints /v2/notices and /v2/notice"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:43
+msgid ""
+"Add polkit authentication for snapd REST API endpoints /v2/snaps/{snap}/conf "
+"and /v2/apps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:44
+msgid "Add refresh-inhibit field to snapd REST API endpoint /v2/snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:45
+msgid "Add refresh-inhibited select query to REST API endpoint /v2/snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:46
+msgid "Take into account validation sets during remodeling"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:47
+msgid ""
+"Improve offline remodeling to use installed revisions of snaps to fulfill "
+"the remodel revision requirement"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:48
+msgid "Add rpi configuration option sdtv_mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:49
+msgid ""
+"When snapd snap is not installed, pin policy ABI to 4.0 or 3.0 if present on "
+"host"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:50
+msgid ""
+"Fix gadget zero-sized disk mapping caused by not ignoring zero sized storage "
+"traits"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:51
+msgid ""
+"Fix gadget install case where size of existing partition was not correctly "
+"taken into account"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:52
+msgid "Fix trying to unmount early kernel mount if it does not exist"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:53
+msgid "Fix restarting mount units on snapd start"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:54
+msgid "Fix call to udev in preseed mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:55
+msgid ""
+"Fix to ensure always setting up the device cgroup for base bare and core24+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:56
+msgid "Fix not copying data from newly set homedirs on revision change"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:57
+msgid ""
+"Fix leaving behind empty snap home directories after snap is removed "
+"(resulting in broken symlink)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:58
+msgid "Fix to avoid using `libzstd` from host by adding to snapd snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:59
+msgid "Fix autorefresh to correctly handle forever refresh hold"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:60
+msgid "Fix username regex allowed for system-user assertion to not allow '+'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:61
+msgid ""
+"Fix incorrect application icon for notification after autorefresh completion"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:62
+msgid "Fix to restart mount units when changed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:63
+msgid "Fix to support AppArmor running under incus"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:64
+msgid ""
+"Fix case of snap-update-ns dropping synthetic mounts due to failure to "
+"match  desired mount dependencies"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:65
+msgid ""
+"Fix parsing of base snap version to enable pre-seeding of Ubuntu Core Desktop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:66
+msgid "Fix packaging and tests for various distributions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:67
+msgid ""
+"Add remoteproc interface to allow developers to interact with Remote "
+"Processor Framework which enables snaps to load firmware to ARM Cortex "
+"microcontrollers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:68
+msgid ""
+"Add kernel-control interface to enable controlling the kernel firmware "
+"search path"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:69
+msgid "Add nfs-mount interface to allow mounting of NFS shares"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:70
+msgid ""
+"Add ros-opt-data interface to allow snaps to access the host /opt/ros/ paths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:71
+msgid ""
+"Add snap-refresh-observe interface that provides refresh-app-awareness "
+"clients access to relevant snapd API endpoints"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:72
+msgid ""
+"steam-support interface: generalize Pressure Vessel root paths and allow "
+"access to driver information, features and container versions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:73
+msgid "steam-support interface: make implicit on Ubuntu Core Desktop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:74
+msgid ""
+"desktop interface: improved support for Ubuntu Core Desktop and limit "
+"autoconnection to implicit slots"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:75
+msgid ""
+"cups-control interface: make autoconnect depend on presence of cupsd on host "
+"to ensure it works on classic systems"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:76
+msgid "opengl interface: allow read access to /usr/share/nvidia"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:77
+msgid ""
+"personal-files interface: extend to support automatic creation of missing "
+"parent directories in write paths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:78
+msgid "network-control interface: allow creating /run/resolveconf"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:79
+msgid ""
+"network-setup-control and network-setup-observe interfaces: allow `busctl` "
+"bind as required for systemd 254+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:80
+msgid ""
+"libvirt interface: allow r/w access to /run/libvirt/libvirt-sock-ro and read "
+"access to /var/lib/libvirt/dnsmasq/**"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:81
+msgid ""
+"fwupd interface: allow access to IMPI devices (including locking of device "
+"nodes), sysfs attributes needed by `amdgpu` and the COD capsule update "
+"directory"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:82
+msgid "uio interface: allow configuring UIO drivers from userspace libraries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:83
+msgid "serial-port interface: add support for NXP Layerscape SoC"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:84
+msgid ""
+"lxd-support interface: add attribute enable-unconfined-mode to require LXD "
+"to opt-in to run unconfined"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:85
+msgid "block-devices interface: add support for ZFS volumes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:86
+msgid ""
+"system-packages-doc interface: add support for reading jquery and sphinx "
+"documentation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:87
+msgid ""
+"system-packages-doc interface: workaround to prevent autoconnect failure for "
+"snaps using base bare"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:88
+msgid ""
+"microceph-support interface: allow more types of block devices to be added "
+"as an OSD"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:89
+msgid ""
+"mount-observe interface: allow read access to /proc/{pid}/task/{tid}/mounts "
+"and proc/{pid}/task/{tid}/mountinfo"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:90
+msgid ""
+"polkit interface: changed to not be implicit on core because installing "
+"policy files is not possible"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:91
+msgid "upower-observe interface: allow stats refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:92
+msgid ""
+"gpg-public-keys interface: allow creating lock file for certain gpg "
+"operations"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:93
+msgid "shutdown interface: allow access to SetRebootParameter method"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:94
+msgid "media-control interface: allow device file locking"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-62.md:95
+msgid ""
+"u2f-devices interface: support for Trustkey G310H, JaCarta U2F, Kensington "
+"VeriMark Guard, RSA DS100, Google Titan v2"
+msgstr ""

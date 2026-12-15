@@ -1,0 +1,49 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-34-3.md:0
+msgid ""
+"Release notes for Snapd 2.34.3, announced on 8 August 2018. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-34-3.md:8
+msgid "Snapd 2.34.3"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-34-3.md:10
+msgid ""
+"**Interface connection via gadget** ([topic](https://forum.snapcraft.io/t/"
+"1431)): This allows defining interface connections on the gadget snap so "
+"that on first boot the given plugs and slots get connected."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-34-3.md:11
+msgid ""
+"**New interfaces**: New `dvb` interface ([topic](https://forum.snapcraft.io/"
+"t/3497)), `can-bus` interface, and new `{contacts,calendar}-service` "
+"interfaces are now available."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-34-3.md:12
+msgid ""
+"**New system configuration**: A new system config option to configure the "
+"hardware watchdog on Ubuntu Core ([topic](https://forum.snapcraft.io/t/"
+"5695)). A new option to disable/enable IPv6 on the system is also available "
+"via `snap set system network.disable-ipv6`."
+msgstr ""

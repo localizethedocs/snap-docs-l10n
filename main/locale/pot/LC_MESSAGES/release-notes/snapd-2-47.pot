@@ -1,0 +1,59 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-47.md:0
+msgid ""
+"Release notes for Snapd 2.47, released on 21 October 2020. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-47.md:8
+msgid "Snapd 2.47"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-47.md:10
+msgid "*Released on Oct 21 2020.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-47.md:12
+msgid ""
+"better portal support with GLib ([PR](https://github.com/snapcore/snapd/pull/"
+"8301))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-47.md:13
+msgid ""
+"add cups interface and update cups-control for cups as a strict snap ([PR]"
+"(https://github.com/snapcore/snapd/pull/8920))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-47.md:14
+msgid ""
+"disable console-conf from gadget with core setting ([PR](https://github.com/"
+"snapcore/snapd/pull/9272))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-47.md:15
+msgid ""
+"Improve disk-space awareness of snapd ([topic](https://forum.snapcraft.io/t/"
+"20007))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-47.md:16
+msgid "New \"snap reboot\" command"
+msgstr ""

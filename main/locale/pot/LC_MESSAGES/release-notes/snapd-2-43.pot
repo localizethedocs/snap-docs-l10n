@@ -1,0 +1,57 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-43.md:0
+msgid ""
+"Release notes for Snapd 2.43, released on 19 February 2020. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-43.md:8
+msgid "Snapd 2.43"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-43.md:10
+msgid "*Released on Feb 19 2020.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-43.md:12
+msgid ""
+"snapctl is-connected plug|slot ([topic](https://forum.snapcraft.io/t/14144))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-43.md:13
+msgid "Remodel: gadget support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-43.md:14
+msgid ""
+"Plug/slot declaration rules: greedy plugs ([topic](https://"
+"forum.snapcraft.io/t/12438))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-43.md:15
+msgid ""
+"`system-backup` interface ([PR](https://github.com/snapcore/snapd/pull/6436))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-43.md:16
+msgid ""
+"Speedup seccomp backend setup ([PR](https://github.com/snapcore/snapd/pull/"
+"7821))"
+msgstr ""

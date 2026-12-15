@@ -1,0 +1,559 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-74.md:0
+msgid ""
+"Release notes for Snapd 2.74, whose changes were released as 2.74.1 on 19 "
+"March 2026. Read about selected updates and fixes."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:8
+msgid "Snapd 2.74"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:10
+msgid "*Not released, superseded by 2.74.1*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:12
+msgid "FDE: use new activation API from secboot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:13
+msgid "FDE: use activation API also with non keydata keys"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:14
+msgid "FDE: ignore internal recovery key expiration during install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:15
+msgid "FDE: support adding/removing PINs post-installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:16
+msgid "FDE: support changing PINs post-installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:17
+msgid "FDE: support adding a recovery key post-installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:18
+msgid ""
+"FDE: provide activation status via new endpoint v2/system-info/storage-"
+"encrypted"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:19
+msgid "FDE: support sealing and resealing using the preinstall check result"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:20
+msgid "FDE: disable passphrase support during install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:21
+msgid "FDE: add keyboard configuration helpers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:22
+msgid "FDE: lazily inject keyboard layout configuration in kernel cmdline"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:23
+msgid "FDE: enable pin tries and limits PIN entry attempts to 3"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:24
+msgid "FDE: extend secureboot endpoint to accept DB, KEK, and PK"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:25
+msgid ""
+"FDE: simplify /v2/system-volumes keyslots handling by allowing name-only "
+"entries, implicitly expanding to all system containers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:26
+msgid ""
+"FDE: support extra non-system key slot names to support agents such as "
+"Landscape to set dedicated recovery keys"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:27
+msgid "FDE: initialize fde state after device state"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:28
+msgid "FDE: use device node to find the storage container and keys"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:29
+msgid "FDE: provide user visible name for disk based on ID_MODEL"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:30
+msgid "FDE: update secboot in snapd with latest additions and fixes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:31
+msgid ""
+"core-initrd: add systemd service for setting plymouth keyboard layout and "
+"X11 keyboard layouts"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:32
+msgid "core-initrd: set plymouth cleartext toggle option"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:33
+msgid "core-initrd: fix plymouth missing font issue"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:34
+msgid "core-initrd: update dependency from libteec1 to libteec2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:35
+msgid "core-initrd: add new dlopened libs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:36
+msgid ""
+"LP: #2116949 Preseeding: add support for preseeding of hybrid systems via "
+"the installer API$"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:37
+msgid "Preseeding: check whether a path is a mount point before remounting"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:38
+msgid "Confdb: support tagging paths as secret in storage schemas"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:39
+msgid "Confdb: support filtering on placeholder sub-keys"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:40
+msgid "Confdb: support filtering in API and confdbstate"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:41
+msgid "Confdb: support field filtering on reads"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:42
+msgid "Confdb: support \"parameters\" stanza and check filters against them"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:43
+msgid "Confdb: add support for '--with' constraints"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:44
+msgid "Confdb: parsing fixes and error handling improvements"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:45
+msgid "Assertions: restrict serials to new format in confdb-control"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:46
+msgid "Assertions: add verify signature function"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:47
+msgid ""
+"Remote device management: modify request-message assertion to expose its "
+"time constraints for remote device management"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:48
+msgid "Remote device management: support polling of store messages"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:49
+msgid ""
+"Remote device management: add signing of response messages with device key"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:50
+msgid ""
+"Prompting: enable notify protocol v5 and test prompt restoration after snapd "
+"restart"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:51
+msgid "snap: change malformed '--channel=' warning to error"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:52
+msgid ""
+"snap: add 'snap report-issue' command to get the available contact details "
+"for the specified snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:53
+msgid ""
+"snap: add 'snap version --verbose' flag to include information on snap "
+"binaries origin"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:54
+msgid "snap: create the XDG_RUNTIME_DIR folder"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:55
+msgid "LP: #2068493 snap: add support for 'snap refresh --tracking'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:56
+msgid "snapctl: add '--tracking' flag to 'snapctl refresh'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:57
+msgid "Reexec: include the info filepath in the version compare debug log"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:58
+msgid ""
+"Reexec: add support for forcing reexec into and older snapd snap by setting "
+"SNAP_REEXEC=force in the environment"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:59
+msgid ""
+"snap-confine: correct error message related to snap-confine group policy "
+"validation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:60
+msgid "snap-confine: ensure we only mount existing directories"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:61
+msgid ""
+"LP: #2134364 snap-confine: handle potential race when creating /tmp/snap-"
+"private-tmp when lacking systemd-tmpfiles support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:62
+msgid "snap-confine: filter plus characters from security tags"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:63
+msgid "Desktop: use desktop file IDs as desktop IDs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:64
+msgid "Desktop: store the common ID in the desktop file"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:65
+msgid "Desktop: allow graphical daemons to show icons in the dock"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:66
+msgid ""
+"Desktop: change user daemons with desktop plug defined to depend on "
+"graphical-session.target"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:67
+msgid "dm-verity for essential snaps: made change to prerequisite struct"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:68
+msgid "Cross-distro: modify SELinux profile to allow connecting to squid proxy"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:69
+msgid "Cross-distro: add support for migrating snap mount directory"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:70
+msgid "Packaging: drop ubuntu-14.04 packaging"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:71
+msgid "Packaging: drop ubuntu-{14.04,16.04} transitional binary packages"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:72
+msgid "Packaging: remove desktop files and state lock file during snapd purge"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:73
+msgid ""
+"Packaging: fix inhibition hint file being left behind on failed unlink-"
+"current-snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:74
+msgid "Disallow timeouts < 1us in systemd units"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:75
+msgid "Add snap-store to the user-daemons support overrides"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:76
+msgid "Support for `SuccessExitStatus=` generation for systemd daemon"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:77
+msgid "Make standby output more verbose"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:78
+msgid "Add prepare-serial-request hook"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:79
+msgid ""
+"Try to discard snap mount namespaces when no processes are running during "
+"snap updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:80
+msgid ""
+"Improve handling of snap downloads cache by introducing periodic cleanup "
+"with more aggressive policy"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:81
+msgid "Interfaces: mediatek-accel | create new interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:82
+msgid "Interfaces: nvidia-video-driver-libs | create new interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:83
+msgid "Interfaces: *-driver-libs | accept component paths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:84
+msgid ""
+"Interfaces: desktop-legacy, unity7 | remove workaround for slash filtering "
+"in ibus address"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:85
+msgid "Interfaces: fwupd | allow writing reboot notification in /run"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:86
+msgid "Interfaces: add 'install' coreutils to base AppArmor template"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:87
+msgid ""
+"Interfaces: u2f-devices | add apparmor permissions to allow the use of the "
+"libfido2 library in snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:88
+msgid "Interfaces: u2f-devices | add support for Thetis security key"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:89
+msgid "Interfaces: add AppArmor workaround for mmap MAP_HUGETLB"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:90
+msgid ""
+"Interfaces: timeserver-control | manage per-link ntp settings via systemd-"
+"networkd"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:92
+msgid "Snapd 2.74.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:94
+msgid "*Released on 19 March 2026.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:96
+msgid "Overview"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:98
+msgid ""
+"Snapd 2.74.1 delivers TPM-backed Full Disk Encryption (FDE) to Resolute "
+"(26.04). It includes the content of 2.74, which was not released."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:100
+msgid ""
+"Delivers TPM-backed full-disk encryption (FDE) with support for third-party "
+"NVIDIA kernel modules in Resolute for Classic Hybrid systems (Classic Ubuntu "
+"with Kernel and Gadget snaps)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:101
+msgid "Bug fixes and robustness improvements"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:102
+msgid "Interface additions supporting new and emerging use cases"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:103
+msgid "Additions for other work-in-progress features, including:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:104
+msgid ""
+"[Confdb](https://snapcraft.io/docs/confdb-configuration-management) and "
+"related remote device-management capabilities"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:105
+msgid ""
+"[AppArmor prompting](https://snapcraft.io/install/prompting-client/ubuntu) "
+"for camera access"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:107
+msgid "Notable updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:109
+msgid ""
+"FDE: reuse preinstall check context during install to account for user-"
+"ignored errors ([LP: #2141328](https://bugs.launchpad.net/snapd/+bug/"
+"2141328))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:110
+msgid ""
+"FDE: fix db updates by allowing multiple payloads ([LP: #2139611](https://"
+"bugs.launchpad.net/snapd/+bug/2139611))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:111
+msgid ""
+"snap-confine: add CAP_SYS_RESOURCE to allow raising memory lock limit when "
+"required ([LP: #2139300](https://bugs.launchpad.net/snapd/+bug/2139300))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:112
+msgid ""
+"snap-confine: bump the max element count of the BPF map used to store IDs of "
+"allowed/matched devices to 1000 ([LP: #2139099](https://bugs.launchpad.net/"
+"snapd/+bug/2139099))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:113
+msgid ""
+"Desktop: revert change that caused user daemons declaring the desktop plug "
+"to implicitly depend on graphical-session.target ([LP: #2141607](https://"
+"bugs.launchpad.net/snapd/+bug/2141607))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:114
+msgid ""
+"Preseeding: add support for preseeding of hybrid systems via the installer "
+"API ([LP: #2116949](https://bugs.launchpad.net/ubuntu/+source/snapd/+bug/"
+"2116949))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:115
+msgid ""
+"snap: add support for `snap refresh --tracking` ([LP: #2068493](https://"
+"bugs.launchpad.net/snapd/+bug/2068493))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:116
+msgid ""
+"snap-confine: handle potential race when creating /tmp/snap-private-tmp when "
+"lacking systemd-tmpfiles support ([LP: #2134364](https://bugs.launchpad.net/"
+"snapd/+bug/2134364))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:118
+msgid ""
+"For an overview on TPM backed FDE for hybrid Ubuntu 25.10, see: [TPM/FDE "
+"progress for Ubuntu 25.10](https://discourse.ubuntu.com/t/tpm-fde-progress-"
+"for-ubuntu-25-10/65146). You are welcome to try it out for yourself using "
+"the [Resolute Daily Installer Image](https://cdimage.ubuntu.com/daily-live/"
+"current/resolute-desktop-amd64.iso)."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:120
+msgid "Test feedback"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:122
+msgid ""
+"Feel free to provide your test feedback here or directly in [Launchpad]"
+"(https://bugs.launchpad.net/snapd/+filebug). To help fast track "
+"investigations please provide (1) details about the system, (2) snapd "
+"version(s) and (3) steps to reproduce the issue."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:124
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:126
+msgid ""
+"FDE: measure DeployedMode and AuditMode variables if they appear as disabled "
+"in the event log to avoid a potential reseal-failure boot loop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:127
+msgid ""
+"LP: #2141328 FDE: reuse preinstall check context during install to account "
+"for user-ignored errors"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:128
+msgid "LP: #2139611 FDE: fix db updates by allowing multiple payloads"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:129
+msgid ""
+"LP: #2139300 snap-confine: add CAP_SYS_RESOURCE to allow raising memory lock "
+"limit when required"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:130
+msgid ""
+"LP: #2139099 snap-confine: bump the max element count of the BPF map used to "
+"store IDs of allowed/matched devices to 1000"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:131
+msgid ""
+"LP: #2141607 Desktop: revert change that caused user daemons declaring the "
+"desktop plug to implicitly depend on graphical-session.target"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:132
+msgid "Interfaces: Added pidfd_open and memfd_secret to seccomp template"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-74.md:133
+msgid "Interfaces: camera | add locking permission for /dev/video"
+msgstr ""

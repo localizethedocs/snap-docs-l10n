@@ -1,0 +1,86 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-60-3.md:0
+msgid ""
+"Release notes for Snapd 2.60.3, released on 2 September 2023. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:8
+msgid "Snapd 2.60.3"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:10
+msgid "*Released on Sep 02 2023.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:12
+msgid "Bugfixes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:13
+msgid ""
+"Use \"aes-cbc-essiv:sha256\" in `cryptsetup` on arm 32bit devices to "
+"increase speed on devices with CAAM support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:14
+msgid ""
+"Stop using `-O no-expr-simplify` in apparmor_parser to avoid  potential "
+"exponential memory use. This can lead to slower   policy complication in "
+"some cases but it is much safer on  low memory devices."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:15
+msgid "Support for dynamic snapshot data exclusions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:16
+msgid "Apparmor userspace is vendored inside the snapd snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:17
+msgid ""
+"Added a default-configure hook that exposes gadget default configuration  "
+"options to snaps during first install before services are started"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:18
+msgid ""
+"Allow install from initrd to speed up the initial installation for  systems "
+"that do not have a install-device hook"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:19
+msgid ""
+"New `snap sign --chain` flag that appends the account and account-key  "
+"assertions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:20
+msgid "Support validation-sets in the model assertion"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:21
+msgid "Support new \"min-size\" field in gadget.yaml"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-60-3.md:22
+msgid "New interface: \"userns\""
+msgstr ""

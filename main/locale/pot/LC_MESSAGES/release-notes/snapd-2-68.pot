@@ -1,0 +1,737 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-68.md:0
+msgid ""
+"Release notes for Snapd 2.68, released as 2.68.4 on 28 April 2025. Read "
+"about selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:8
+msgid "Snapd 2.68"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:10
+msgid "The official release for this version was Snapd 2.68.4."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:12
+#: ../../../release-notes/snapd-2-68.md:132
+msgid "Highlights"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:14
+msgid ""
+"[FDE](https://ubuntu.com/core/docs/full-disk-encryption): Add support for a "
+"new and more extensible key format and passphrases for encrypted partitions "
+"can now be specified during installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:15
+msgid ""
+"{ref}`Components <how-to-guides-manage-snaps-using-components>`: Support "
+"online/offline [remodeling](https://ubuntu.com/core/docs/remodelling) and "
+"the creation of new recovery systems for models that contain components, on "
+"Ubuntu Core as well as Hybrid systems. Components are useful for "
+"distributing optional resources for a snap, such as debug symbols alongside "
+"snap binaries, and kernel modules alongside a kernel snap."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:16
+msgid ""
+"[Kernel Components](https://documentation.ubuntu.com/snapcraft/stable/"
+"reference/components/): Make kernel components and modules available in "
+"early boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:17
+msgid ""
+"Interfaces: Added {ref}`auditd-support interface <interfaces-auditd-"
+"support>` that allows a snap to ship auditd as part of a snap and `checkbox-"
+"support` interface that allows unrestricted access to devices when testing "
+"with checkbox"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:19
+#: ../../../release-notes/snapd-2-68.md:139
+msgid "Notable updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:20
+#: ../../../release-notes/snapd-2-68.md:102
+#: ../../../release-notes/snapd-2-68.md:141
+msgid "Fix issue preventing hybrid systems from being seeded on first boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:21
+#: ../../../release-notes/snapd-2-68.md:142
+msgid ""
+"Modify AppArmor template to allow using setpriv to run ([LP: #2072987]"
+"(https://bugs.launchpad.net/snapd/+bug/2072987))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:22
+#: ../../../release-notes/snapd-2-68.md:143
+msgid ""
+"Disable udev backend when inside a container ([LP: #1712808](https://"
+"bugs.launchpad.net/snapd/+bug/1712808))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:23
+msgid ""
+"Remove auto-import udev rules not required by deb package to avoid unwanted "
+"syslog errors ([LP: #1966203](https://bugs.launchpad.net/snapd/+bug/1966203))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:24
+#: ../../../release-notes/snapd-2-68.md:145
+msgid ""
+"Fix progress reporting when stdout is on a tty, but stdin is not ([LP: "
+"#1886414](https://bugs.launchpad.net/ubuntu/+source/chromium-browser/+bug/"
+"1886414))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:26
+msgid "Experimental Features"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:27
+msgid "Removed stale `robust-mount-namespace-updates` experimental flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:28
+msgid "Removed rejected `snapd-snap` experimental feature and its feature flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:30
+#: ../../../release-notes/snapd-2-68.md:152
+msgid "Impact on Ubuntu Core using Full Disk Encryption"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:32
+#: ../../../release-notes/snapd-2-68.md:154
+msgid ""
+"If you are planning to test or use this snapd release and you are using full "
+"disk encryption (with both hooks and TPM), some updates to your kernel snap "
+"are needed:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:33
+#: ../../../release-notes/snapd-2-68.md:156
+msgid ""
+"If you maintain your own kernel snap, you will need to include the new snap-"
+"bootstrap."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:34
+msgid ""
+"If you are using a kernel snap maintained by Canonical, all our kernel snaps "
+"will be updated to the new version of snap-bootstrap in due course."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:36
+#: ../../../release-notes/snapd-2-68.md:159
+msgid ""
+"Until all kernel snaps are updated, snapd from latest/edge cannot be used "
+"for installation or remodeling if you are using FDE. If you have not updated "
+"the kernel snap, do not report bugs you encountered when:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:37
+#: ../../../release-notes/snapd-2-68.md:160
+msgid "Remodeling with a snapd from latest/edge, then doing factory reset."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:38
+#: ../../../release-notes/snapd-2-68.md:161
+msgid "Installing fresh images with snapd from latest/edge"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:40
+#: ../../../release-notes/snapd-2-68.md:167
+#: ../../../release-notes/snapd-2-68.md:186
+#: ../../../release-notes/snapd-2-68.md:197
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:42
+msgid ""
+"FDE: add support for new and more extensible key format that is unified "
+"between TPM and FDE hook"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:43
+msgid "FDE: add support for adding passphrases during installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:44
+msgid "FDE: update secboot to 30317622bbbc"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:45
+msgid ""
+"Snap components: make kernel components available on firstboot after either "
+"initramfs or ephemeral rootfs style install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:46
+msgid ""
+"Snap components: mount drivers tree from initramfs so kernel modules are "
+"available in early boot stages"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:47
+msgid "Snap components: support remodeling to models that contain components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:48
+msgid ""
+"Snap components: support offline remodeling to models that contain components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:49
+msgid "Snap components: support creating new recovery systems with components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:50
+msgid ""
+"Snap components: support downloading components with 'snap download' command"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:51
+msgid "Snap components: support sideloading asserted components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:52
+msgid ""
+"AppArmor Prompting(experimental): improve version checks and handling of "
+"listener notification protocol for communication with kernel AppArmor"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:53
+msgid ""
+"AppArmor Prompting(experimental): make prompt replies idempotent, and have "
+"at most one rule for any given path pattern, with potentially mixed outcomes "
+"and lifespans"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:54
+msgid ""
+"AppArmor Prompting(experimental): timeout unresolved prompts after a period "
+"of client inactivity"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:55
+msgid ""
+"AppArmor Prompting(experimental): return an error if a patch request to the "
+"API would result in a rule without any permissions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:56
+msgid ""
+"AppArmor Prompting(experimental): warn if there is no prompting client "
+"present but prompting is enabled, or if a prompting-related error occurs "
+"during snapd startup"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:57
+msgid ""
+"AppArmor Prompting(experimental): do not log error when converting empty "
+"permissions to AppArmor permissions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:58
+msgid ""
+"Confdb(experimental): rename registries to confdbs (including API /v2/"
+"registries => /v2/confdb)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:59
+msgid "Confdb(experimental): support marking confdb schemas as ephemeral"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:60
+msgid "Confdb(experimental): add confdb-control assertion and feature flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:61
+msgid ""
+"Refresh App Awareness(experimental): LP: #2089195 prevent possibility of "
+"incorrect notification that snap will quit and update"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:62
+msgid ""
+"Confidential VMs: snap-bootstrap support for loading partition information "
+"from a manifest file for cloudimg-rootfs mode"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:63
+msgid ""
+"Confidential VMs: snap-bootstrap support for setting up cloudimg-rootfs as "
+"an `overlayfs` with integrity protection"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:64
+msgid "dm-verity for essential snaps: add support for snap-integrity assertion"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:65
+msgid ""
+"Interfaces: modify AppArmor template to allow owner read on @{PROC}/@{pid}/"
+"fdinfo/*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:66
+msgid ""
+"Interfaces: [LP: #2072987](https://bugs.launchpad.net/snapd/+bug/2072987) "
+"modify AppArmor template to allow using setpriv to run daemon as non-root "
+"user"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:67
+msgid ""
+"Interfaces: add `configfiles` backend that ensures the state of "
+"configuration files in the filesystem"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:68
+msgid ""
+"Interfaces: add `ldconfig` backend that exposes libraries coming from snaps "
+"to either the rootfs or to other snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:69
+msgid ""
+"Interfaces: [LP: #1712808](https://bugs.launchpad.net/snapd/+bug/1712808) "
+"[LP: 1865503](https://bugs.launchpad.net/snapd/+bug/1865503) disable udev "
+"backend when inside a container"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:70
+msgid ""
+"Interfaces: add auditd-support interface that grants audit_control "
+"capability and required paths for auditd to function"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:71
+msgid ""
+"Interfaces: add checkbox-support interface that allows unrestricted access "
+"to all devices"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:72
+msgid "Interfaces: fwupd | allow access to dell bios recovery"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:73
+msgid "Interfaces: fwupd | allow access to shim and fallback shim"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:74
+msgid ""
+"Interfaces: mount-control | add mount option validator to detect mount "
+"option conflicts early"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:75
+msgid "Interfaces: cpu-control | add read access to /sys/kernel/irq/<IRQ>"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:75
+msgid "<IRQ>"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:76
+msgid ""
+"Interfaces: locale-control | changed to be implicit on Ubuntu Core Desktop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:77
+msgid ""
+"Interfaces: microstack-support | support for utilizing of AMD SEV "
+"capabilities"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:78
+msgid "Interfaces: u2f | added missing OneSpan device product IDs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:79
+msgid "Interfaces: auditd-support | grant seccomp `setpriority`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:80
+msgid ""
+"Interfaces: opengl interface | enable parsing of nvidia driver information "
+"files"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:81
+msgid ""
+"Interfaces:  [LP: #2095009](https://bugs.launchpad.net/stuttgart/+bug/"
+"2095009) mount-control interface | add CIFS support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:82
+msgid ""
+"Allow `mksquashfs` '`xattrs`' when packing snap types os, core, base and "
+"snapd as part of work to support non-root snap-confine"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:83
+msgid "Upstream/downstream packaging changes and build updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:84
+msgid ""
+"Improve error logs for malformed desktop files to also show which desktop "
+"file is at fault"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:85
+msgid ""
+"Provide more precise error message when overriding channels with grade "
+"during seed creation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:86
+msgid "Expose 'snap prepare-image' validation parameter"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:87
+msgid ""
+"Add snap-seccomp 'dump' command that dumps the filter rules from a compiled "
+"profile"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:88
+msgid "Add fallback release info location /etc/initrd-release"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:89
+msgid ""
+"Added core-initrd to snapd repo and fixed issues with ubuntu-core-initramfs "
+"deb builds"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:90
+msgid "Remove stale robust-mount-namespace-updates experimental feature flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:91
+msgid "Remove snapd-snap experimental feature (rejected) and it's feature flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:92
+msgid "Changed snap-bootstrap to mount base directly on /sysroot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:93
+msgid "Mount ubuntu-seed mounted as no-{`suid`,exec,dev}"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:94
+msgid "Mapping volumes to disks: add support for volume-assignments in gadget"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:95
+msgid ""
+"Fix silently broken binaries produced by distro `patchelf` 0.14.3 by using "
+"locally build `patchelf` 0.18"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:96
+msgid ""
+"Fix mismatch between listed refresh candidates and actual refresh due to "
+"outdated validation sets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:97
+msgid "Fix 'snap get' to produce compact listing for tty"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:98
+msgid "Fix missing store-url by keeping it as part of auxiliary store info"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:99
+msgid ""
+"Fix snap-confine attempting to retrieve device cgroup setup inside container "
+"where it is not available"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:100
+msgid ""
+"Fix 'snap set' and 'snap get' panic on empty strings with early error "
+"checking"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:101
+msgid "Fix logger debug entries to show correct caller and file information"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:103
+msgid ""
+"[LP: #1966203](https://bugs.launchpad.net/snapd/+bug/1966203) remove auto-"
+"import udev rules not required by deb package to avoid unwanted syslog errors"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:104
+msgid ""
+"[LP: #1886414](https://bugs.launchpad.net/ubuntu/+source/chromium-browser/"
+"+bug/1886414) fix progress reporting when stdout is on a tty, but stdin is "
+"nots"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:106
+msgid "Snapd 2.68.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:108
+msgid "*Released to beta on 24 February 2025.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:110
+msgid "Fix snap-confine type specifier type mismatch on armhf"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:112
+msgid "Snapd 2.68.2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:114
+msgid "*Released to candidate on 12 March 2025.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:116
+msgid "FDE: use boot mode for FDE hooks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:117
+msgid ""
+"FDE: add snap-bootstrap compatibility check to prevent image~19 March 2025 "
+"creation with incompatible snapd and kernel snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:118
+msgid "FDE: add argon2 out-of-process KDF support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:119
+msgid "FDE: have separate mutex for the sections writing a fresh `modeenv`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:120
+msgid ""
+"FDE: [LP: #2099709](https://bugs.launchpad.net/snapd/+bug/2099709) update "
+"secboot to e07f4ae48e98"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:121
+msgid ""
+"Confdb: support pruning ephemeral data and process alternative types in order"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:122
+msgid "core-initrd: look at env to mount directly to /sysroot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:123
+msgid "core-initrd: prepare for Plucky build and split out 24.10 (Oracular)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:124
+msgid "Fix missing primed packages in snapd snap manifest"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:125
+msgid ""
+"Interfaces: posix-mq | fix incorrect clobbering of global variable and make "
+"interface more precise"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:126
+msgid "Interfaces: opengl | add more kernel fusion driver files"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:128
+msgid "Snapd 2.68.3"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:130
+msgid "*Released to candidate on 29 March 2025.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:134
+msgid ""
+"[FDE](https://ubuntu.com/core/docs/full-disk-encryption): Add support for a "
+"new and more extensible key format and passphrases for encrypted partitions "
+"can now be specified during installation."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:135
+msgid ""
+"[Components](https://snapcraft.io/docs/components): Support online/offline "
+"[remodeling](https://ubuntu.com/core/docs/remodelling) and the creation of "
+"new recovery systems for models that contain components, on Ubuntu Core as "
+"well as Hybrid systems. Components are useful for distributing optional "
+"resources for a snap, such as debug symbols alongside snap binaries, and "
+"kernel modules alongside a kernel snap."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:136
+msgid ""
+"[Kernel Components](https://documentation.ubuntu.com/snapcraft/stable/"
+"reference/components/): Make kernel components and modules available in "
+"early boot."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:137
+msgid ""
+"Interfaces: Added the [auditd-support interface](https://snapcraft.io/docs/"
+"auditd-support-interface), which allows a snap to ship auditd as part of a "
+"snap, and the `checkbox-support` interface, which allows unrestricted access "
+"to devices when testing with checkbox."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:144
+msgid ""
+"Remove auto-import udev rules not required by the deb package to avoid "
+"unwanted syslog errors ([LP: #1966203](https://bugs.launchpad.net/snapd/+bug/"
+"1966203))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:147
+msgid "Experimental features"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:149
+msgid "Removed the stale `robust-mount-namespace-updates` experimental flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:150
+msgid ""
+"Removed the rejected `snapd-snap` experimental feature and its feature flag"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:157
+msgid ""
+"If you are using a kernel snap maintained by Canonical, all Canonical kernel "
+"snaps will be updated to the new version of snap-bootstrap in due course."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:163
+msgid "However, please do report bugs if you find issues when:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:164
+msgid "You updated to snapd to the latest/edge."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:165
+msgid "You reverted from a snapd coming from latest/edge."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:169
+msgid ""
+"FDE: [LP: #2101834](https://bugs.launchpad.net/snapd/+bug/2101834) snapd "
+"2.68+ and snap-bootstrap <2.68 fallback to old keyring path"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:170
+msgid ""
+"Fix Plucky snapd deb build issue related to /var/lib/snapd/void permissions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:171
+msgid "Fix snapd deb build complaint about `ifneq` with extra bracket"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:173
+msgid "Snapd 2.68.4"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:175
+msgid "*Released on 28 April 2025.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:177
+msgid ""
+"The release process for snapd 2.68.4 took significant time to stabilize. "
+"This update was prompted by a mistake in classic 24.XX models that required "
+"a workaround in snapd."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:179
+msgid ""
+"This release includes the exact content of snapd 2.68.3, along with a couple "
+"of additional changes:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:181
+msgid ""
+"Workaround for classic 24.04/24.10 models that incorrectly specify core22 "
+"instead of core24 ([LP: #2072987](https://bugs.launchpad.net/snapd/+bug/"
+"2072987))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:182
+msgid "Updated build dependencies"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:184
+msgid ""
+"During the 2.68.4 rollout, Ubuntu Core 24 images built with Snapd 2.68.4 and "
+"the then-current 24/stable `pc-kernel` would not function correctly until "
+"kernel version 6.8.0-58.60+1 was promoted to the stable channel. See the "
+"[original release notice](https://forum.snapcraft.io/t/snapd-2-68-4-release-"
+"update/46738/4) for the rollout context."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:188
+msgid ""
+"Snap components: [LP: #2104933](https://bugs.launchpad.net/snapd/+bug/"
+"2104933) workaround for classic 24.04/24.10 models that incorrectly specify "
+"core22 instead of core24"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:189
+msgid "Update build dependencies"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:191
+msgid "Snapd 2.68.5"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:193
+msgid "*Released on 17 June 2025.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:195
+msgid ""
+"Snapd 2.68.5 addresses an issue where preseed files may be missing when "
+"running inside a container ([LP: #2109843](https://bugs.launchpad.net/snapd/"
+"+bug/2109843))."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-68.md:199
+msgid ""
+"[LP: #2109843](https://bugs.launchpad.net/snapd/+bug/2109843) fix missing "
+"preseed files when running in a container"
+msgstr ""

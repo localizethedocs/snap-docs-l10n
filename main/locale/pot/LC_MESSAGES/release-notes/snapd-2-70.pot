@@ -1,0 +1,403 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-70.md:0
+msgid ""
+"Release notes for Snapd 2.70, released on 8 July 2025. Read about selected "
+"updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:8
+msgid "Snapd 2.70"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:10
+msgid "*Released on 8 July 2025*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:12
+msgid "Highlights"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:14
+msgid ""
+"`snap-confine` no longer requires to be `setuid` root, now uses file "
+"capabilities and executes in the security context of the user who invokes it."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:15
+msgid ""
+"snapd.apparmor is now enabled on Fedora, so that a Fedora container running "
+"on an apparmor-capable kernel works correctly."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:17
+msgid "Notable updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:19
+msgid ""
+"Reset SHELL to /bin/bash in non-classic snaps ([LP: #2107443](https://"
+"bugs.launchpad.net/snapd/+bug/2107443))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:20
+msgid ""
+"Only cancel notices requests on stop/shutdown ([LP: #2104066](https://"
+"bugs.launchpad.net/snapstore-server/+bug/2104066))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:21
+msgid ""
+"Fix GLX on nvidia when xorg is confined by AppArmor ([LP: #2088456](https://"
+"bugs.launchpad.net/canonical-kernel-snaps/+bug/2102456))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:22
+msgid ""
+"Fix snap-bootstrap busy loop ([LP: #2106121](https://bugs.launchpad.net/"
+"snapd/+bug/2106121))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:23
+msgid ""
+"Update secboot and modify snap-bootstrap to remove usage of go templates to "
+"reduce size by 4MB ([LP: #2102456](https://bugs.launchpad.net/canonical-"
+"kernel-snaps/+bug/2102456))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:25
+msgid "More about no-setuid snap confine"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:27
+msgid ""
+"In an effort to increase the security and have better control over the "
+"execution of privileged binaries, the snap application bootstrapping helper, "
+"snap-confine, no longer requires to be setuid root. Instead it relies on "
+"file capabilities and executes in the security context of the user who "
+"invoked it. The required capabilities are effectively a subset of all the "
+"capabilities which were previously obtained immediately when executing the "
+"privileged binary. The effective capabilities are dynamically switched at "
+"runtime, such that the helper executes with the least set of effective "
+"privileges at any given time."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:29
+msgid ""
+"Please note that 2.70 includes all the changes in the superseded 2.69 and "
+"2.69.1 releases."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:31
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:33
+msgid "FDE: Fix reseal with v1 hook key format"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:34
+msgid "FDE: set role in TPM keys"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:35
+msgid ""
+"AppArmor prompting (experimental): add handling for expired requests or "
+"listener in the kernel"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:36
+msgid ""
+"AppArmor prompting: log the notification protocol version negotiated with "
+"the kernel"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:37
+msgid ""
+"AppArmor prompting: implement notification protocol v5 (manually disabled "
+"for now)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:38
+msgid ""
+"AppArmor prompting: register listener ID with the kernel and resend "
+"notifications after snapd restart (requires protocol v5+)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:39
+msgid ""
+"AppArmor prompting: select interface from metadata tags and set request "
+"interface accordingly (requires protocol v5+)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:40
+msgid "AppArmor prompting: include request PID in prompt"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:41
+msgid ""
+"AppArmor prompting: move the max prompt ID file to a subdirectory of the "
+"snap run directory"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:42
+msgid "AppArmor prompting: avoid race between closing/reading socket fd"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:43
+msgid ""
+"Confdb (experimental): make save/load hooks mandatory if affecting ephemeral"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:44
+msgid "Confdb: clear `tx` state on failed load"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:45
+msgid ""
+"Confdb: modify 'snap sign' formats JSON in assertion bodies (e.g. confdb-"
+"schema)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:46
+msgid "Confdb: add NestedEphemeral to confdb schemas"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:47
+msgid "Confdb: add early concurrency checks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:48
+msgid "Simplify building Arch package"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:49
+msgid "Enable snapd.apparmor on Fedora"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:50
+msgid "Build snapd snap with `libselinux`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:51
+msgid "Emit snapd.apparmor warning only when using apparmor backend"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:52
+msgid ""
+"When running snap, on system key mismatch e.g. due to network attached HOME, "
+"trigger and wait for a security profiles regeneration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:53
+msgid ""
+"Avoid requiring state lock to get user, warnings, or pending restarts when "
+"handling API requests"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:54
+msgid ""
+"Start/stop ssh.socket for core24+ when enabling/disabling the ssh service"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:55
+msgid "Allow providing a different base when overriding snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:56
+msgid "Modify snap-bootstrap to mount snapd snap directly to /snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:57
+msgid ""
+"Modify snap-bootstrap to mount /lib/{modules,firmware} from snap as fallback"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:58
+msgid "Modify core-initrd to use `systemctl` reboot instead of /sbin/reboot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:59
+msgid ""
+"Copy the initramfs 'manifest-initramfs.yaml' to initramfs file creation "
+"directory so it can be copied to the kernel snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:60
+msgid "Build the early initrd from installed `ucode` packages"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:61
+msgid "Create drivers tree when remodeling from UC20/22 to UC24"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:62
+msgid "Load gpio-aggregator module before the helper-service needs it"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:63
+msgid ""
+"Run '`systemctl` start' for mount units to ensure they are run also when "
+"unchanged"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:64
+msgid "Update `godbus` version to 'v5 v5.1.0'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:65
+msgid ""
+"Add support for POST to /v2/system-info with system-key-mismatch indication "
+"from the client"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:66
+msgid ""
+"Add 'snap sign --update-timestamp' flag to update timestamp before signing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:67
+msgid ""
+"Add `vfs` support for snap-update-ns to use to simulate and evaluate mount "
+"sequences"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:68
+msgid "Add refresh app awareness debug logging"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:69
+msgid "Add snap-bootstrap scan-disk subcommand to be called from udev"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:70
+msgid "Add feature to inject proxy store assertions in build image"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:71
+msgid "Add OP-TEE bindings, enable by default in ARM and ARM64 builds"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:72
+msgid "Fix systemd dependency options target to go under 'unit' section"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:73
+msgid ""
+"Fix snap-bootstrap reading kernel snap instead of base resulting in bad "
+"`modeenv`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:74
+msgid "Fix a regression during seeding when using early-config"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:75
+msgid "LP: #2107443 reset SHELL to /bin/bash in non-classic snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:76
+msgid "Make Azure kernels reboot upon panic"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:77
+msgid ""
+"Fix snap-confine to not drop capabilities if the original user is already "
+"root"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:78
+msgid "Fix data race when stopping services"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:79
+msgid ""
+"Fix task dependency issue by temporarily disable re-refresh on prerequisite "
+"updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:80
+msgid "Fix compiling against op-tee on armhf"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:81
+msgid "Fix `dbx` update when not using FDE"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:82
+msgid "Fix potential validation set deadlock due to bases waiting on snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:83
+msgid "LP: #2104066 Only cancel notices requests on stop/shutdown"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:84
+msgid ""
+"Interfaces: bool-file | fix gpio glob pattern as required for '[XXXX]*' "
+"format"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:85
+msgid "Interfaces: system-packages-doc | allow access to /usr/local/share/doc"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:86
+msgid "Interfaces: ros-snapd-support interface | added new interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:87
+msgid "Interfaces: udisks2 | allow `chown` capability"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:88
+msgid "Interfaces: system-observe | allow reading cpu.max"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:89
+msgid "Interfaces: serial-port | add ttyMAXX to allowed list"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:90
+msgid "Interfaces: modified seccomp template to disallow 'O_NOTIFICATION_PIPE'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:91
+msgid "Interfaces: fwupd | add support for modem-manager plugin"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:92
+msgid ""
+"Interfaces: gpio-chardev | make unsupported and remove experimental flag to "
+"hide this feature until gpio-aggregator is available"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:93
+msgid "Interfaces: hardware-random | fix udev match rule"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:94
+msgid ""
+"Interfaces: timeserver-control | extend to allow `timedatectl` `timesync` "
+"commands"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-70.md:95
+msgid "Interfaces: add symlinks backend"
+msgstr ""

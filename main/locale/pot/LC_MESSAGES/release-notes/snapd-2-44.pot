@@ -1,0 +1,54 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-44.md:0
+msgid ""
+"Release notes for Snapd 2.44, released on 31 March 2020. Read about selected "
+"updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-44.md:8
+msgid "Snapd 2.44"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-44.md:10
+msgid "*Released on March 31 2020.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-44.md:12
+msgid ""
+"Switch within tracks with risk-only channel specification ([old topic]"
+"(https://forum.snapcraft.io/t/11769), [new topic](https://forum.snapcraft.io/"
+"t/14970))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-44.md:13
+msgid ""
+"Support for default tracks ([topic](https://forum.snapcraft.io/t/14970))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-44.md:14
+msgid ""
+"Plug/slot rules: plug-names/slot-names constraints ([topic](https://"
+"forum.snapcraft.io/t/plug-slot-rules-plug-names-slot-names-constraints/"
+"12439))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-44.md:15
+msgid "`snap remove-user` support"
+msgstr ""
