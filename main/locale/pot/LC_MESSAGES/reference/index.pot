@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,10 +19,6 @@ msgstr ""
 
 #: ../../../reference/index.md:43
 msgid "Glossary"
-msgstr ""
-
-#: ../../../reference/index.md:43
-msgid "Release notes"
 msgstr ""
 
 #: ../../../reference/index.md:43

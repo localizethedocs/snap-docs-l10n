@@ -1,0 +1,105 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-28.md:0
+msgid ""
+"Release notes for Snapd 2.28, announced as 2.28.1 on October 10, 2017. Read "
+"about selected updates and improvements in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:8
+msgid "Snapd 2.28"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:10
+msgid ""
+"**New \"post-refresh\" hook** ([topic](https://forum.snapcraft.io/t/"
+"478/10/)): A new hook, `post-refresh`, runs after the snap is refreshed but "
+"before services are started, useful for refresh-related housekeeping."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:11
+msgid ""
+"**Initial base snap support** ([topic](https://forum.snapcraft.io/t/381/)): "
+"The new \"base\" snap allows snaps to select which base filesystem they "
+"require, rather than always using the `core` snap. This release adds support "
+"for bases and provides an example base snap called `bare`, which is empty "
+"and useful for minimal, statically linked snaps. New bases are not "
+"automatically downloaded in this release; that capability came in 2.29."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:12
+msgid ""
+"**Polkit integration** ([topic](https://forum.snapcraft.io/t/1206)): "
+"Provides integration with the \"polkit\" mechanism of the GUI environment, "
+"making it possible to download and install snaps from graphical package "
+"management interfaces without logging into the store, as was previously "
+"required when operating as root or via sudo in the terminal."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:13
+msgid ""
+"**Full xdg-open support via `snap userd`** ([topic](https://"
+"forum.snapcraft.io/t/1420)): Allows opening `http`, `https`, and `mailto` "
+"links directly from confined snaps without installing extra software."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:14
+msgid ""
+"**Full bash-completion** ([topic](https://forum.snapcraft.io/t/2261)): Bash-"
+"completion support was added in 2.27, requiring an extra step to enable it "
+"in the shell. That step is now eliminated and is fully automatic. Completion "
+"of aliases is not yet supported."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:15
+msgid ""
+"**New `snap switch` command** ([topic](https://forum.snapcraft.io/t/1418)): "
+"A convenient way to switch the channel of a snap without refreshing it right "
+"away, useful when offline or on a high-cost connection."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:16
+msgid ""
+"**Proxy configuration on Core devices** ([topic](https://forum.snapcraft.io/"
+"t/467)): Core devices can now have their system-wide proxies configured via "
+"`snap set core proxy.{http,https,ftp}=<url>`."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:17
+msgid ""
+"**Snap service management** ([topic](https://forum.snapcraft.io/t/262)): The "
+"new `snap services <snap>` command shows a snap's services and their status, "
+"also summarized in `snap info <snap>`. Services can be started/stopped via "
+"the new `snap start/stop/restart <snap.app>` commands, with logs available "
+"via `snap logs <snap.app>`. All of these are also exposed via the API."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:18
+msgid ""
+"**Classic confinement on distributions that do not use the `/snap` "
+"directory** ([topic](https://forum.snapcraft.io/t/1732)): Classic-"
+"confinement snaps, which may refer to paths under `/snap`, now also work on "
+"distributions that use a different directory layout, once a symlink from `/"
+"snap` to the non-standard snap directory (usually `/var/lib/snapd/snap`) is "
+"created. The related error message was also improved."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-28.md:20
+msgid "Complete details are available in the project's commit history."
+msgstr ""

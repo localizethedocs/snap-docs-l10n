@@ -1,0 +1,99 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-59.md:0
+msgid ""
+"Release notes for Snapd 2.59, released on March 27, 2023. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:8
+msgid "Snapd 2.59"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:10
+msgid "*Released on Mar 27 2023.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:12
+msgid ""
+"Support setting extra kernel command line parameters via snap configuration "
+"and under a gadget allow-list"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:13
+msgid "Support for Full-Disk-Encryption using ICE"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:14
+msgid "Support for arbitrary home dir locations via snap configuration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:15
+msgid "New nvidia-drivers-support interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:16
+msgid "Support for udisks2 snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:17
+msgid ""
+"Pre-download of snaps ready for refresh and automatic refresh of the snap "
+"when all apps are closed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:18
+msgid "New microovn interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:19
+msgid "Support `uboot` with `CONFIG_SYS_REDUNDAND_ENV=n`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:20
+msgid "Make \"snap-preseed --reset\" re-exec when needed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:21
+msgid "Update the fwupd interface to support fully confined fwupd"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:22
+msgid "The memory,cpu,thread quota options are no longer experimental"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:23
+msgid ""
+"Support debugging snap client requests via the `SNAPD_CLIENT_DEBUG_HTTP` "
+"environment variable"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:24
+msgid "Support ssh listen-address via snap configuration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:25
+msgid "Support for quotas on single services"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-59.md:26
+msgid ""
+"prepare-image now takes into account snapd versions going into the image, "
+"including in the kernel initrd, to fetch supported assertion formats"
+msgstr ""

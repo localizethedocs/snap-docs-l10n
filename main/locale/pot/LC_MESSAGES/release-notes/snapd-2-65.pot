@@ -1,0 +1,489 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-65.md:0
+msgid ""
+"Release notes for Snapd 2.65, released to beta on August 23, 2024. Read "
+"about selected updates and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:8
+msgid "Snapd 2.65"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:10
+msgid "*Released to beta on August 23, 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:12
+msgid "Support building snapd using base Core22 (Snapcraft 8.x)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:13
+msgid ""
+"FIPS: support building FIPS complaint snapd variant that switches to FIPS "
+"mode when the system boots with FIPS enabled"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:14
+msgid "AppArmor: update to latest 4.0.2 release"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:15
+msgid "AppArmor: enable using ABI 4.0 from host parser"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:16
+msgid "AppArmor: fix parser lookup"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:17
+msgid "AppArmor: support AppArmor snippet priorities"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:18
+msgid "AppArmor: allow reading cgroup memory.max file"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:19
+msgid ""
+"AppArmor: allow using snap-exec coming from the snapd snap when starting a "
+"confined process with `jailmode`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:20
+msgid ""
+"AppArmor prompting (experimental): add checks for prompting support, include "
+"prompting status in system key, and restart snapd if prompting flag changes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:21
+msgid ""
+"AppArmor prompting (experimental): include prompt prefix in AppArmor rules "
+"if prompting is supported and enabled"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:22
+msgid ""
+"AppArmor prompting (experimental): add common types, constraints, and "
+"mappings from AppArmor permissions to abstract permissions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:23
+msgid ""
+"AppArmor prompting (experimental): add path pattern parsing and matching"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:24
+msgid ""
+"AppArmor prompting (experimental): add path pattern precedence based on "
+"specificity"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:25
+msgid ""
+"AppArmor prompting (experimental): add packages to manage outstanding "
+"request prompts and rules"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:26
+msgid ""
+"AppArmor prompting (experimental): add prompting API and notice types, which "
+"require snap-interfaces-requests-control interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:27
+msgid ""
+"AppArmor prompting (experimental): feature flag can only be enabled if "
+"prompting is supported, handler service connected, and the service can be "
+"started"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:28
+msgid "Registry views (experimental): rename from aspects to registries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:29
+msgid ""
+"Registry views (experimental): support reading registry views and setting/"
+"unsetting registry data using snapctl"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:30
+msgid ""
+"Registry views (experimental): fetch and refresh registry assertions as "
+"needed"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:31
+msgid ""
+"Registry views (experimental): restrict view paths from using a number as "
+"first character and view names to storage path style patterns"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:32
+msgid ""
+"Snap components: support installing snaps and components from files at the "
+"same time (no REST API/CLI)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:33
+msgid ""
+"Snap components: support downloading components related assertions from the "
+"store"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:34
+msgid "Snap components: support installing components from the store"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:35
+msgid ""
+"Snap components: support removing components individually and during snap "
+"removal"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:36
+msgid "Snap components: support kernel modules as components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:37
+msgid ""
+"Snap components: support for component install, pre-refresh and post-refresh "
+"hooks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:38
+msgid ""
+"Snap components: initial support for building systems that contain components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:39
+msgid ""
+"Refresh app awareness (experimental): add data field for /v2/changes REST "
+"API to allow associating each task with affected snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:40
+msgid ""
+"Refresh app awareness (experimental): use the app name from .desktop file in "
+"notifications"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:41
+msgid ""
+"Refresh app awareness (experimental): give snap-refresh-observe interface "
+"access to /v2/snaps/{name} endpoint"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:42
+msgid "Improve snap-confine compatibility with nvidia drivers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:43
+msgid ""
+"Allow re-exec when SNAP_REEXEC is set for unlisted distros to simplify "
+"testing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:44
+msgid "Allow mixing revision and channel on snap install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:45
+msgid "Generate GNU build ID for Go binaries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:46
+msgid "Add missing `etelpmoc.sh` for shell completion"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:47
+msgid "Do not attempt to run snapd on classic when re-exec is disabled"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:48
+msgid "Packaging/build maintenance for Debian sid, Fedora, Arch, openSuse"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:49
+msgid "Add snap debug API command to enable running raw queries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:50
+msgid "Enable snap-confine snap mount directory detection"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:51
+msgid ""
+"Replace global seccomp filter with deny rules in standard seccomp template"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:52
+msgid "Remove support for Ubuntu Core Launcher (superseded by snap-confine)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:53
+msgid ""
+"Support creating pending serial bound users after serial assertion becomes "
+"available"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:54
+msgid "Support disabling cloud-init using kernel command-line"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:55
+msgid ""
+"In hybrid systems, apps can refresh without waiting for restarts required by "
+"essential snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:56
+msgid "Ship `snap-debug-info.sh` script used for system diagnostics"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:57
+msgid "Improve error messages when attempting to run non-existent snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:58
+msgid "Switch to -u UID:GID for strace-static"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:59
+msgid ""
+"Support enabling snapd logging with snap set system debug.snapd.{log,log-"
+"level}"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:60
+msgid ""
+"Add options system.coredump.enable and system.coredump.maxuse to support "
+"using systemd-coredump on Ubuntu Core"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:61
+msgid "Provide documentation URL for 'snap interface <iface-name>'"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:61
+msgid "<iface-name>"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:62
+msgid ""
+"Fix restarting activated services instead of their activator units (i.e. "
+"sockets, timers)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:63
+msgid "Fix potential unexpected auto-refresh of snap on managed schedule"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:64
+msgid ""
+"Fix potential segfault by guarding against kernel command-line changes on "
+"classic system"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:65
+msgid ""
+"Fix proxy entries in /etc/environment with missing newline that caused later "
+"manual entries to not be usable"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:66
+msgid ""
+"Fix offline remodelling by ignoring prerequisites that will otherwise be "
+"downloaded from store"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:67
+msgid ""
+"Fix devmode seccomp deny regression that caused spamming the log instead of "
+"actual denies"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:68
+msgid "Fix snap lock leak during refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:69
+msgid ""
+"Fix not re-pinning validation sets that were already pinned when enforcing "
+"new validation sets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:70
+msgid "Fix handling of unexpected snapd runtime failure"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:71
+msgid "Fix /v2/notices REST API skipping notices with duplicate timestamps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:72
+msgid "Fix comparing systemd versions that may contain pre-release suffixes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:73
+msgid ""
+"Fix udev potentially starting before snap-device-helper is made available"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:74
+msgid "Fix race in snap seed metadata loading"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:75
+msgid "Fix treating cloud-init exit status 2 as error"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:76
+msgid ""
+"Fix to prevent sending refresh complete notification if snap snap-refresh-"
+"observe interface is connected"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:77
+msgid ""
+"Fix to queue snapctl service commands if run from the default-configure hook "
+"to ensure they get up-to-date config values"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:78
+msgid ""
+"Fix stop service failure when the service is not actually running anymore"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:79
+msgid "Fix parsing /proc/PID/mounts with spaces"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:80
+msgid ""
+"Add registry interface that provides snaps access to a particular registry "
+"view"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:81
+msgid ""
+"Add snap-interfaces-requests-control interface to enable prompting client "
+"snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:82
+msgid ""
+"steam-support interface: remove all AppArmor and seccomp restrictions to "
+"improve user experience"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:83
+msgid "opengl interface: improve compatibility with nvidia drivers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:84
+msgid "home interface: autoconnect home on Ubuntu Core Desktop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:85
+msgid "serial-port interface: support RPMsg tty"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:86
+msgid ""
+"display-control interface: allow changing LVDS backlight power and brightness"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:87
+msgid ""
+"power-control interface: support for battery charging thresholds, type/"
+"status and AC type/status"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:88
+msgid "cpu-control interface: allow CPU C-state control"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:89
+msgid "raw-usb interface: support RPi5 and Thinkpad x13s"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:90
+msgid "custom-device interface: allow device file locking"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:91
+msgid "lxd-support interface: allow LXD to self-manage its own cgroup"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:92
+msgid "network-manager interface: support MPTCP sockets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:93
+msgid ""
+"network-control interface: allow plug/slot access to `gnutls` config and "
+"systemd resolved cache flushing via D-Bus"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:94
+msgid "network-control interface: allow wpa_supplicant dbus api"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:95
+msgid "gpio-control interface: support gpiochip* devices"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:96
+msgid "polkit interface: fix \"rw\" mount option check"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:97
+msgid "u2f-devices interface: enable additional security keys"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:98
+msgid "desktop interface: enable kde theming support"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:100
+msgid "Snapd 2.65.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:102
+#: ../../../release-notes/snapd-2-65.md:108
+msgid "*Released to beta on August 24, 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:104
+msgid "Fix snapd riscv64 build"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:106
+msgid "Snapd 2.65.3"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:110
+msgid "Fix missing aux info from store on snap setup"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-65.md:111
+msgid "Bump squashfuse from version 0.5.0 to 0.5.2 (used in snapd deb only)"
+msgstr ""

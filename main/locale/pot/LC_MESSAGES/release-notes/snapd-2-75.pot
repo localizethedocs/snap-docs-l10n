@@ -1,0 +1,465 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-75.md:0
+msgid ""
+"Release notes for Snapd 2.75, whose changes were released as 2.75.2 on April "
+"23, 2026. Read about selected updates and fixes."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:8
+msgid "Snapd 2.75"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:10
+msgid "*Not released, superseded by 2.75.1.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:12
+msgid "FDE: run early boot check only once per boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:13
+msgid "FDE: update secboot to revision 77bc2457cc76"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:14
+msgid "FDE: add degraded state for status API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:15
+msgid "FDE: prevent resealing tasks from running together"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:16
+msgid "FDE: enable using keyslot tokens to store protected keys for UC26+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:17
+msgid ""
+"FDE: early commit `kcmdline` config transaction in update-gadget-cmdline to "
+"mitigate possible race condition"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:18
+msgid "FDE: ensure extra snapd `kcmdline` fragments are applied"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:19
+msgid "FDE: remove old secboot activation API calls"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:20
+msgid "LP: #2142130 update apparmor parser to 4.1.7"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:21
+msgid ""
+"LP: #2137543 disable translations in formatted output for snapctl services"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:22
+msgid ""
+"LP: #2142655 improve snap size reporting precision in `snap info` output"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:23
+msgid ""
+"LP: #2139664 snap-confine: remove race condition triggered by hat profile"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:24
+msgid "LP: #2139065 skip 70-snap.*.rules when building `dracut` initramfs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:25
+msgid ""
+"LP: #2002697 error early on removal without purge if home is in NFS mount"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:26
+msgid "LP: #2141461 Interfaces: allow snap-update-ns to read /proc/pid/auxv"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:27
+msgid ""
+"LP: #2138268 Interfaces: kerberos-tickets| new interface allow access to "
+"kerberos tickets stored in /tmp"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:28
+msgid "Interfaces: block-devices| allow Xen block devices"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:29
+msgid "Interfaces: u2f-devices| add Tokey 3 FIDO"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:30
+msgid ""
+"Interfaces: `devlxd`| new interface allowing access to LXD `devlxd` socket "
+"and APIs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:31
+msgid ""
+"Interfaces: browser-support| allow reading pressure stall info information"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:32
+msgid ""
+"Interfaces: network-setup-control| allow additional netplan files access"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:33
+msgid ""
+"Interfaces: desktop| allow access `kvantum`, `lxqt`, and gtk4 configuration "
+"files"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:34
+msgid "Interfaces: system-observe| allow `fdinfo` access for GPU monitoring"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:35
+msgid ""
+"Interfaces: ubuntu-pro-control| allow access to Ubuntu Advantage client "
+"configuration"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:36
+msgid ""
+"Prompting: add API endpoint to ask whether application should have access"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:37
+msgid "Prompting: add support for audio-record prompting via API endpoint"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:38
+msgid "Prompting: store snap name instead of apparmor label in requests"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:39
+msgid ""
+"Prompting: respond with 503 to API requests when prompting subsystem is "
+"shutting down"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:40
+msgid ""
+"Prompting: generalize prompting subsystem to support requests from outside "
+"AppArmor"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:41
+msgid "Confdb: unset data for missing paths in set request"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:42
+msgid "Confdb: return 400 for API requests with missing filter constraints"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:43
+msgid "Confdb: return 400 for API requests with unmatched filter constraints"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:44
+msgid "Confdb: support typed constraints in confdb filtering"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:45
+msgid "Confdb: fixed unmarshalling transaction with placeholder path in deltas"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:46
+msgid "Confdb: refresh confdb-schema assertions during manual refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:47
+msgid ""
+"Remote device management (experimental): add skeleton device management "
+"manager"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:48
+msgid "Remote device management (experimental): add message exchange loop"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:49
+msgid ""
+"Components: add `snap component` command, include component summary in `snap "
+"info` output"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:50
+msgid "Components: enforce validation sets when installing components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:51
+msgid ""
+"Configuration: add `system.motd` configuration option to customize message "
+"of the day (motd)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:52
+msgid ""
+"packaging: remove dependencies libbrotli1, libfreetype6, and libpng16-16 "
+"from snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:53
+msgid "snap-bootstrap: use `libblkid` for disk information to speed up boot"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:54
+msgid "snap-confine: improve data handling error"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:55
+msgid "snap-confine: use `ld` cache from the app base for core26+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:56
+msgid "snap: add riscv ISA detection for snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:57
+#: ../../../release-notes/snapd-2-75.md:106
+msgid "squashfs: reduce memory footprint of single file extraction"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:58
+msgid "Add experimental snap delta format"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:59
+msgid "Enable early download of seed snaps during refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:60
+msgid "Enable parallel downloads of essential snaps during refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:61
+msgid "Disallow removing components required by validation sets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:62
+msgid ""
+"Make `snap prepare-image` fail on --validation=ignore if model has enforced "
+"validation-sets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:63
+msgid "Fix correctly handling interrupted snap downloads"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:64
+msgid ""
+"Fix handling of store throttling for refresh-app-awareness monitored snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:65
+msgid "Stop removed \"endure\" services on refresh"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:66
+msgid ""
+"Install by default from the initramfs for UC26+, removing the need for a "
+"reboot after installation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:67
+msgid "Keep `minidebuginfo` in snapd snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:68
+msgid ""
+"Make snap-specific systemd cgroup mandatory for snaps using core26 and "
+"later, improve messaging for failure scenarios"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:69
+msgid "Preserve stale connections of broken snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:70
+msgid "Remove enforce-validation-sets need for network"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:71
+msgid ""
+"Opportunistic discarding of mount namespace when updating slot providers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:72
+msgid ""
+"Support for delaying updates of snap mount namespaces when refreshing slot "
+"providers"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:73
+msgid "Use application CommonID as default source for desktop ID"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:75
+msgid "Snapd 2.75.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:77
+msgid "*Not released, superseded by 2.75.2.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:79
+msgid "FDE: limit number of boot check log entries"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:80
+msgid ""
+"Allow a logged in user to refresh private snaps during a refresh with "
+"multiple snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:81
+#: ../../../release-notes/snapd-2-75.md:96
+msgid "Use precise prune pattern for `tmpfiles` (CVE-2026-3888)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:83
+msgid "Snapd 2.75.2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:85
+msgid "*Released on April 23, 2026.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:87
+msgid "Overview"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:89
+msgid ""
+"Snapd 2.75.2 includes the content of 2.75 and 2.75.1, which were not "
+"released."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:91
+msgid "Bug fixes and robustness improvements"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:92
+msgid ""
+"[Permissions Prompting](https://snapcraft.io/install/prompting-client/"
+"ubuntu) support for audio-record prompting via the snapd API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:94
+msgid "Notable updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:97
+msgid ""
+"AppArmor parser updated to 4.1.7 ([LP: #2142130](https://bugs.launchpad.net/"
+"snapd/+bug/2142130))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:98
+msgid ""
+"Disable translations in formatted output for snapctl services ([LP: #2137543]"
+"(https://bugs.launchpad.net/snapd/+bug/2137543))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:99
+msgid ""
+"Improve snap size reporting precision in `snap info` output ([LP: #2142655]"
+"(https://bugs.launchpad.net/snapd/+bug/2142655))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:100
+msgid ""
+"snap-confine: remove race condition triggered by hat profile ([LP: #2139664]"
+"(https://bugs.launchpad.net/snapd/+bug/2139664))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:101
+msgid ""
+"Skip 70-snap.*.rules when building `dracut` initramfs ([LP: #2139065]"
+"(https://bugs.launchpad.net/snapd/+bug/2139065))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:102
+msgid ""
+"Error early on removal without purge if home is in NFS mount ([LP: #2002697]"
+"(https://bugs.launchpad.net/snapd/+bug/2002697))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:103
+msgid ""
+"Interfaces: allow snap-update-ns to read /proc/pid/auxv ([LP: #2141461]"
+"(https://bugs.launchpad.net/snapd/+bug/2141461))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:104
+msgid ""
+"Interfaces: kerberos-tickets | new interface allowing access to kerberos "
+"tickets stored in /tmp ([LP: #2138268](https://bugs.launchpad.net/snapd/+bug/"
+"2138268))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:105
+msgid "Keep `minidebuginfo` in the snapd snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:107
+msgid "Add `snap component` command"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:109
+msgid "Test feedback"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:111
+msgid ""
+"Feel free to provide your test feedback here or directly in [Launchpad]"
+"(https://bugs.launchpad.net/snapd/+filebug). To help fast track "
+"investigations please provide (1) details about the system, (2) snapd "
+"version(s) and (3) steps to reproduce the issue."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:113
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:115
+msgid ""
+"Interfaces: network-setup-*| allow running python binaries from the base on "
+"UC26+"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:116
+msgid ""
+"Cross-distro: modify SELinux policy to allow mounting on `/var/snap/<snap>/"
+"<rev>`"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-75.md:117
+msgid ""
+"Fix potential task deadlock by considering all tasks in a lane that might be "
+"waiting for a reboot when processing delayed security backend effects"
+msgstr ""

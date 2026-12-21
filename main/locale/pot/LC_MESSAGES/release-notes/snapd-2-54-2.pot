@@ -1,0 +1,49 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-54-2.md:0
+msgid ""
+"Release notes for Snapd 2.54.2, released on January 24, 2022. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-54-2.md:8
+msgid "Snapd 2.54.2"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-54-2.md:10
+msgid "*Released on Jan 24 2022.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-54-2.md:12
+msgid ""
+"New `shared-memory` interface ([topic](https://forum.snapcraft.io/t/the-"
+"shared-memory-interface/28382))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-54-2.md:13
+msgid "Allow sideload of multiple snaps via the API"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-54-2.md:14
+msgid "riscv64 support for snap-seccomp"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-54-2.md:15
+msgid "fixes/improvements for various interfaces"
+msgstr ""

@@ -1,0 +1,85 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-51.md:0
+msgid ""
+"Release notes for Snapd 2.51, released on June 7, 2021. Read about selected "
+"updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:8
+msgid "Snapd 2.51"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:10
+msgid "*Released on June 7 2021.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:12
+msgid "New `swap.size` system config setting for Ubuntu Core devices"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:13
+msgid "Full kernel command line customization for UC20 pc/grub gadgets"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:14
+msgid "REST API support for creating recovery systems on UC20"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:15
+msgid "New `raw-input` interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:16
+msgid "New `dsp` interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:17
+msgid "New `sd-control` interface (2.51.3)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:18
+msgid "New `netlink-driver` interface (2.51.1)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:19
+msgid ""
+"New `install-device` gadget hook to be executed during install mode on UC20"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:20
+msgid ""
+"New `snapctl reboot --poweroff|--halt` command to be used in `install-"
+"device` hook to shut device off after install mode (but before first boot "
+"seeding in run mode)"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:21
+msgid ""
+"New `snapctl reboot system-mode` command to be report what mode a UC20 "
+"system is in."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:22
+msgid "New kernel FDE hook V2 for UC20 devices"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-51.md:23
+msgid "Experimental quota resource groups support"
+msgstr ""

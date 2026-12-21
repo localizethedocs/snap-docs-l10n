@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -397,7 +397,7 @@ msgstr ""
 
 #: ../../../how-to-guides/manage-snaps/manage-updates.md:153
 msgid ""
-"For example, *5:22pm (BST), Tuesday 23rd April 2019*, would look like the "
+"For example, *5:22pm (BST), Tuesday, April 23, 2019*, would look like the "
 "following:"
 msgstr ""
 

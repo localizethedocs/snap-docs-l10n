@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Snap main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:07+0000\n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -331,7 +331,7 @@ msgid "hotplug"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "Jul 2018 (snapd 2.34)"
+msgid "July 2018 (snapd 2.34)"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
@@ -353,7 +353,7 @@ msgid "parallel-instances"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "Jun 2018 (snapd 2.34)"
+msgid "June 2018 (snapd 2.34)"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
@@ -375,7 +375,7 @@ msgid "hidden-snap-folder"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "Aug 2020 (snapd 2.46)"
+msgid "August 2020 (snapd 2.46)"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
@@ -406,7 +406,7 @@ msgid "move-snap-home-dir"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "Jul 2022 (snapd 2.57)"
+msgid "July 2022 (snapd 2.57)"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
@@ -425,7 +425,7 @@ msgid "confdb"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "Apr 2024 (snapd 2.62)"
+msgid "April 2024 (snapd 2.62)"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
@@ -455,7 +455,7 @@ msgid "content-compatibility-label"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "Oct 2025 (snapd 2.72)"
+msgid "October 2025 (snapd 2.72)"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
@@ -471,7 +471,7 @@ msgid "remote-device-management"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0
-msgid "Apr 2026 (snapd 2.75)"
+msgid "April 2026 (snapd 2.75)"
 msgstr ""
 
 #: ../../../reference/development/experimental-features.md:0

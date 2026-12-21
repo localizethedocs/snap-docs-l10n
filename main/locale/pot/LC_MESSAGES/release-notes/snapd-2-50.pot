@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-50.md:0
+msgid ""
+"Release notes for Snapd 2.50, released on June 2, 2021. Read about selected "
+"updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-50.md:8
+msgid "Snapd 2.50"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-50.md:10
+msgid "*Released on June 2 2021.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-50.md:12
+msgid ""
+"Make /etc/ssl available for snaps on Ubuntu classic ([PR](https://github.com/"
+"snapcore/snapd/pull/9819))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-50.md:13
+msgid "Support for DTBs from the kernel snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-50.md:14
+msgid ""
+"Snap service units are now re-written when snapd is refreshed as necessary"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-50.md:15
+msgid "New `dsp` interface"
+msgstr ""
