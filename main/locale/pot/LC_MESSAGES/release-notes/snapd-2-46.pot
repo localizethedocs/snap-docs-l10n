@@ -1,0 +1,68 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-46.md:0
+msgid ""
+"Release notes for Snapd 2.46, released on September 14, 2020. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:8
+msgid "Snapd 2.46"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:10
+msgid "*Released on Sep 14 2020.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:12
+msgid "uinput interface ([PR](https://github.com/snapcore/snapd/pull/8867))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:13
+msgid ""
+"system-source-code interface ([PR](https://github.com/snapcore/snapd/pull/"
+"8868))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:14
+msgid ""
+"system-packages-doc interface ([PR](https://github.com/snapcore/snapd/pull/"
+"8578))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:15
+msgid "snaps can now set default-url-scheme-handler"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:16
+msgid "system-user assertions can be limited to specific serial assertions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:17
+msgid ""
+"experimental user session daemons with `daemon-scope` ([PR](https://"
+"github.com/snapcore/snapd/pull/5822))"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-46.md:18
+msgid ""
+"experimental gdbserver support with snaps ([topic](https://"
+"forum.snapcraft.io/t/new-experimental-snap-run-experimental-gdbserver-option/"
+"18227))"
+msgstr ""

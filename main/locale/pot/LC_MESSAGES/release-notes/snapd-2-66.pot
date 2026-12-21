@@ -1,0 +1,324 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-66.md:0
+msgid ""
+"Release notes for Snapd 2.66 and 2.66.1, released on November 26, 2024. Read "
+"about selected updates and fixes in these releases."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:8
+msgid "Snapd 2.66"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:10
+#: ../../../release-notes/snapd-2-66.md:28
+msgid "*Released on November 26, 2024.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:12
+msgid ""
+"This release added the ability for Snapcraft 8.x to build snapd using with "
+"core22 base, and support for building a snapd variant that's [FIPS](https://"
+"en.wikipedia.org/wiki/FIPS_140-3) compliant."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:14
+msgid "Other highlights include:"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:16
+msgid "**AppArmor prompting**"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:18
+msgid ""
+"In collaboration with the security and desktop teams at Canonical, this "
+"release of snapd includes the functionality required for snaps to request "
+"interface access from the user."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:20
+msgid ""
+"For more information on this feature, including design details and how it "
+"can be tested in Ubuntu 24.10, see [Introducing Permissions Prompting]"
+"(https://discourse.ubuntu.com/t/ubuntu-desktop-s-24-10-dev-cycle-part-5-"
+"introducing-permissions-prompting/47963)."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:22
+msgid "**Experimental confdb support**"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:24
+msgid ""
+"This release includes many updates to support _confdb_, formerly known as "
+"Registry, which will significantly improve how we handle configuration data "
+"and share that data between snaps and devices."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:26
+msgid "Snapd 2.66.1"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:30
+msgid ""
+"This is the first release of the snapd snap built against core22. It "
+"includes important fixes and features worked on over the preceding months."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:32
+msgid ""
+"It also comes with new AppArmor version 4.0.2, which supports AppArmor "
+"prompting and includes a security update that impacts rare and specific "
+"mount-control plug definitions."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:34
+msgid "Changelog"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:36
+msgid "AppArmor prompting (experimental): expand kernel support checks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:37
+msgid ""
+"AppArmor prompting (experimental): consolidate error messages and add error "
+"kinds"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:38
+msgid ""
+"AppArmor prompting (experimental): grant /v2/snaps/{name} via snap-"
+"interfaces-requests-control"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:39
+msgid ""
+"AppArmor prompting (experimental): add checks for duplicate pattern variants"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:40
+msgid ""
+"Registry views (experimental): add handlers that commit (and cleanup) "
+"registry transactions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:41
+msgid ""
+"Registry views (experimental): add a snapctl fail command for rejecting "
+"registry transactions"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:42
+msgid ""
+"Registry views (experimental): allow custodian snaps to implement registry "
+"hooks that modify and save registry data"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:43
+msgid ""
+"Registry views (experimental): run view-changed hooks only for snaps "
+"plugging views affected by modified paths"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:44
+msgid "Registry views (experimental): make registry transactions serialisable"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:45
+msgid ""
+"Snap components: handle refreshing components to revisions that have been on "
+"the system before"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:46
+msgid ""
+"Snap components: enable creating Ubuntu Core images that contain components"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:47
+msgid "Snap components: handle refreshing components independently of snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:48
+msgid ""
+"Snap components: handle removing components when refreshing a snap that no "
+"longer defines them"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:49
+msgid ""
+"Snap components: extend snapd Ubuntu Core installation API to allow for "
+"picking optional snaps and components to install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:50
+msgid ""
+"Snap components: extend kernel.yaml with \"dynamic-modules\", allowing "
+"kernel to define a location for `kmods` from component hooks"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:51
+msgid "Snap components: renamed component type \"test\" to \"standard\""
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:52
+msgid ""
+"Desktop IDs: support installing desktop files with custom names based on "
+"desktop-file-ids desktop interface plug attr"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:53
+msgid ""
+"Auto-install snapd on classic systems as prerequisite for any non-essential "
+"snap install"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:54
+msgid ""
+"Support loading AppArmor profiles on WSL2 with non-default kernel and "
+"`securityfs` mounted"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:55
+msgid "Debian/Fedora packaging updates"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:56
+msgid ""
+"Add snap debug command for investigating execution aspects of the snap "
+"toolchain"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:57
+msgid "Improve snap pack error for easier parsing"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:58
+msgid "Add support for user services when refreshing snaps"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:59
+msgid "Add snap remove --terminate flag for terminating running snap processes"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:60
+msgid "Support building FIPS complaint snapd deb and snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:61
+msgid "Fix to not use `nss` when looking up for users/groups from snapd snap"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:62
+msgid "Fix ordering in which layout changes are saved"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:63
+msgid ""
+"Patch snapd snap dynamic linker to ignore LD_LIBRARY_PATH and related "
+"variables"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:64
+msgid "Fix `libexec` dir for openSUSE Slowroll"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:65
+msgid "Fix handling of the shared snap directory for parallel installs"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:66
+msgid "Allow writing to /run/systemd/journal/dev-log by default"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:67
+msgid ""
+"Avoid state lock during snap removal to avoid delaying other snapd operations"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:68
+msgid "Add nomad-support interface to enable running Hashicorp Nomad"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:69
+msgid "Add intel-qat interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:70
+msgid ""
+"u2f-devices interface: add u2f trustkey t120 product id and fx series fido "
+"u2f devices"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:71
+msgid "desktop interface: improve integration with xdg-desktop-portal"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:72
+msgid "desktop interface: add desktop-file-ids plug attr to desktop interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:73
+msgid ""
+"unity7 interface: support desktop-file-ids in desktop files rule generation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:74
+msgid ""
+"desktop-legacy interface: support desktop-file-ids in desktop files rule "
+"generation"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:75
+msgid "desktop-legacy interface: grant access to `gcin` socket location"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:76
+msgid "login-session-observe interface: allow introspection"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:77
+msgid ""
+"custom-device interface: allow to explicitly identify matching device in "
+"udev tagging block"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:78
+msgid "system-packages-doc interface: allow reading /usr/share/javascript"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:79
+msgid "modem-manager interface: add new format of WWAN ports"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:80
+msgid "pcscd interface: allow pcscd to read opensc.conf"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:81
+msgid "cpu-control interface: add IRQ affinity control to cpu_control"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-66.md:82
+msgid ""
+"opengl interface: add support for cuda workloads on Tegra iGPU in opengl "
+"interface"
+msgstr ""

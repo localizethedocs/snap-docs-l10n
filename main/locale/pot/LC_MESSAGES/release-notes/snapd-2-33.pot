@@ -1,0 +1,37 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-33.md:0
+msgid ""
+"Release notes for Snapd 2.33, announced stable on June 19, 2018. Read about "
+"the release candidate and selected stabilization fixes."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-33.md:8
+msgid "Snapd 2.33"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-33.md:10
+msgid ""
+"The beta channel now contains a new \"core\" snap with the 2.33~rc1 release. "
+"This is the first test-release for the coming 2.33 version of snapd. It "
+"contains a lot of tweaks and fixes but relatively little in terms of big new "
+"features. The recent weeks were very focused on stabilizing for the 18.04 "
+"Ubuntu release and many of the 2.33 fixes were backported into the 2.32 "
+"release."
+msgstr ""

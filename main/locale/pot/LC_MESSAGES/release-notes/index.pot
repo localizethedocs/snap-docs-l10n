@@ -1,0 +1,319 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/index.md:0
+msgid ""
+"Snapd release notes. Review new features, bug fixes, and changes across "
+"recent stable, beta, and earlier Snapd releases."
+msgstr ""
+
+#: ../../../release-notes/index.md:8
+msgid "Release notes"
+msgstr ""
+
+#: ../../../release-notes/index.md:10
+msgid ""
+"This page lists the release notes of all recent versions of Snapd, "
+"summarising new features, bug fixes and changes in each version."
+msgstr ""
+
+#: ../../../release-notes/index.md:12
+msgid "Latest stable release"
+msgstr ""
+
+#: ../../../release-notes/index.md:14
+msgid "**{ref}`Snapd 2.78 <release-notes_snapd-2-78>`** (November 3, 2026)"
+msgstr ""
+
+#: ../../../release-notes/index.md:16
+msgid "Next planned release"
+msgstr ""
+
+#: ../../../release-notes/index.md:18
+msgid "**Snapd 2.79**"
+msgstr ""
+
+#: ../../../release-notes/index.md:20
+msgid "Content targeting this release must be ready by October 16, 2026."
+msgstr ""
+
+#: ../../../release-notes/index.md:22
+msgid ""
+"This release was delayed because Snapd was updated to the core26 base. That "
+"base inherited [Resolute's s390x jump to z15](https://bugs.launchpad.net/"
+"ubuntu-z-systems/+bug/2126577), which breaks Snapd support for s390x z13. As "
+"a temporary solution, we are dropping Snapd's move to the core26 base while "
+"we work on a solution. The beta and candidate dates have moved. The stable "
+"date is unchanged."
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "Milestone"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "Status"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "Date"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "Beta"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "Pending"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "November 17, 2026"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "Candidate"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "November 26, 2026"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "Stable"
+msgstr ""
+
+#: ../../../release-notes/index.md:0
+msgid "January 6, 2027"
+msgstr ""
+
+#: ../../../release-notes/index.md:30
+msgid "Release policy and schedule"
+msgstr ""
+
+#: ../../../release-notes/index.md:32
+msgid ""
+"Snapd updates automatically and, by default, checks for updates 4 times a "
+"day. To manually update or modify this process, see {ref}`Managing updates "
+"<how-to-guides-work-with-snaps-manage-updates>`."
+msgstr ""
+
+#: ../../../release-notes/index.md:34
+msgid ""
+"{ref}`Channels <explanation-how-snaps-work-channels-and-tracks>` are used to "
+"distinguish between stable releases, which are always available from the "
+"stable channel, and beta and testing releases, which can be installed from "
+"the candidate, beta and edge channels."
+msgstr ""
+
+#: ../../../release-notes/index.md:36
+msgid ""
+"To install the snapd snap from the beta channel, for example, use the "
+"following command:"
+msgstr ""
+
+#: ../../../release-notes/index.md:38
+msgid "sudo snap refresh snapd --beta\n"
+msgstr ""
+
+#: ../../../release-notes/index.md:42
+msgid ""
+"To ensure you receive latest security updates and bug fixes, ensure you "
+"upgrade to a new release of Snapd shortly after it is released."
+msgstr ""
+
+#: ../../../release-notes/index.md:44
+msgid ""
+"Feel free to provide your test feedback on the [forum](https://"
+"forum.snapcraft.io/c/snapd/5), or directly in [Launchpad](https://"
+"bugs.launchpad.net/snapd/+filebug)."
+msgstr ""
+
+#: ../../../release-notes/index.md:46
+msgid "We greatly appreciate your contributions and support!"
+msgstr ""
+
+#: ../../../release-notes/index.md:49
+msgid "Older releases"
+msgstr ""
+
+#: ../../../release-notes/index.md:51
+msgid "{ref}`Snapd 2.77 <release-notes_snapd-2-77>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:52
+msgid "{ref}`Snapd 2.76 <release-notes_snapd-2-76>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:53
+msgid "{ref}`Snapd 2.75 <release-notes_snapd-2-75>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:54
+msgid "{ref}`Snapd 2.74 <release-notes_snapd-2-74>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:55
+msgid "{ref}`Snapd 2.73 <release-notes_snapd-2-73>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:56
+msgid "{ref}`Snapd 2.72 <release-notes_snapd-2-72>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:57
+msgid "{ref}`Snapd 2.71 <release-notes_snapd-2-71>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:58
+msgid "{ref}`Snapd 2.70 <release-notes_snapd-2-70>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:59
+msgid ""
+"{ref}`Snapd 2.69 <release-notes_snapd-2-69>` (not released; superseded by "
+"Snapd 2.70)"
+msgstr ""
+
+#: ../../../release-notes/index.md:60
+msgid "{ref}`Snapd 2.68 <release-notes_snapd-2-68>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:61
+msgid "{ref}`Snapd 2.67 <release-notes_snapd-2-67>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:62
+msgid "{ref}`Snapd 2.66 <release-notes_snapd-2-66>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:63
+msgid "{ref}`Snapd 2.65 <release-notes_snapd-2-65>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:64
+msgid "{ref}`Snapd 2.64 <release-notes_snapd-2-64>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:65
+msgid "{ref}`Snapd 2.63 <release-notes_snapd-2-63>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:66
+msgid "{ref}`Snapd 2.62 <release-notes_snapd-2-62>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:67
+msgid "{ref}`Snapd 2.61 <release-notes_snapd-2-61>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:68
+msgid "{ref}`Snapd 2.60.3 <release-notes_snapd-2-60-3>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:69
+msgid "{ref}`Snapd 2.59 <release-notes_snapd-2-59>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:70
+msgid "{ref}`Snapd 2.58 <release-notes_snapd-2-58>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:71
+msgid "{ref}`Snapd 2.56 <release-notes_snapd-2-56>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:72
+msgid "{ref}`Snapd 2.55 <release-notes_snapd-2-55>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:73
+msgid "{ref}`Snapd 2.54.2 <release-notes_snapd-2-54-2>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:74
+msgid "{ref}`Snapd 2.51 <release-notes_snapd-2-51>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:75
+msgid "{ref}`Snapd 2.50 <release-notes_snapd-2-50>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:76
+msgid "{ref}`Snapd 2.49 <release-notes_snapd-2-49>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:77
+msgid "{ref}`Snapd 2.48 <release-notes_snapd-2-48>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:78
+msgid "{ref}`Snapd 2.47 <release-notes_snapd-2-47>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:79
+msgid "{ref}`Snapd 2.46 <release-notes_snapd-2-46>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:80
+msgid "{ref}`Snapd 2.45 <release-notes_snapd-2-45>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:81
+msgid "{ref}`Snapd 2.44 <release-notes_snapd-2-44>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:82
+msgid "{ref}`Snapd 2.43 <release-notes_snapd-2-43>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:83
+msgid "{ref}`Snapd 2.42 <release-notes_snapd-2-42>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:84
+msgid "{ref}`Snapd 2.34.3 <release-notes_snapd-2-34-3>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:85
+msgid "{ref}`Snapd 2.33 <release-notes_snapd-2-33>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:86
+msgid "{ref}`Snapd 2.32 <release-notes_snapd-2-32>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:87
+msgid "{ref}`Snapd 2.30 <release-notes_snapd-2-30>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:88
+msgid "{ref}`Snapd 2.28 <release-notes_snapd-2-28>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:89
+msgid "{ref}`Snapd 2.27 <release-notes_snapd-2-27>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:90
+msgid "{ref}`Snapd 2.24 <release-notes_snapd-2-24>`"
+msgstr ""
+
+#: ../../../release-notes/index.md:91
+msgid "{ref}`Snapd 2.23.6 <release-notes_snapd-2-23-6>`"
+msgstr ""

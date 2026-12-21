@@ -1,0 +1,59 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../release-notes/snapd-2-48.md:0
+msgid ""
+"Release notes for Snapd 2.48, released on November 30, 2020. Read about "
+"selected updates, improvements and fixes in this release."
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:8
+msgid "Snapd 2.48"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:10
+msgid "*Released on Nov 30 2020.*"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:12
+msgid "Support for the \"ubuntu-save\" partition"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:13
+msgid "More versatile UC20 recovery booting in \"degraded\" situations"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:14
+msgid "Bulk assertion refresh for snap-declarations"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:15
+msgid "New `snap recovery --show-keys` command"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:16
+msgid "Improve notification UI for app-refresh-awareness"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:17
+msgid "New PTP hardware clock interface"
+msgstr ""
+
+#: ../../../release-notes/snapd-2-48.md:18
+msgid "New `snap import-snapshot` command"
+msgstr ""
