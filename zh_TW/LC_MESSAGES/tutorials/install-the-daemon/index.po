@@ -1,0 +1,254 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 CC-BY-SA, Canonical Ltd.
+# This file is distributed under the same license as the Snap package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Snap main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 15:48+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "AlmaLinux OS"
+msgstr "AlmaLinux OS"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Arch Linux"
+msgstr "Arch Linux"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "CentOS"
+msgstr "CentOS"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Debian"
+msgstr "Debian"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Elementary OS"
+msgstr "Elementary OS"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Fedora"
+msgstr "Fedora"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "GalliumOS"
+msgstr "GalliumOS"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Kali Linux"
+msgstr "Kali Linux"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Linux Mint"
+msgstr "Linux Mint"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Manjaro Linux"
+msgstr "Manjaro Linux"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "KDE Neon"
+msgstr "KDE Neon"
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "openMandriva"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "openSUSE"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Parrot Security OS"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Pop!_OS"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Raspberry Pi OS"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Red Hat"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Rocky Linux"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:47
+msgid "Ubuntu"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid ""
+"Install and configure the snap daemon (snapd) on Linux. Find distribution-"
+"specific instructions to set up and maintain snap packages."
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:8
+msgid "Install the daemon"
+msgstr "安裝守護進程"
+
+#: ../../../tutorials/install-the-daemon/index.md:10
+msgid ""
+"Snaps are app packages for desktop, cloud and IoT that are easy to install, "
+"secure, cross-platform and dependency-free."
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:12
+msgid ""
+"The snap daemon, known as *snapd*, is the background service that manages "
+"and maintains your snaps. It needs to be  running before a snap can be "
+"installed."
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:14
+msgid ""
+"Fortunately, the snap daemon is pre-installed and running on many "
+"distributions by default, and it's easy to install on most other "
+"distributions."
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:16
+msgid ""
+"See {ref}`Troubleshooting <how-to-guides-fix-common-issues-index>` for help "
+"resolving installation issues."
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:18
+msgid "Snap pre-installed"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:20
+msgid ""
+"The snap daemon (snapd) is pre-installed and ready to go on the following:"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "[KDE Neon](https://neon.kde.org/)"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "[Manjaro](https://manjaro.org/)"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "[Solus](https://getsol.us/)"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "[Ubuntu](https://ubuntu.com/) 18.04 and above"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "Most [Ubuntu flavours](https://ubuntu.com/desktop/flavors)"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "[Zorin OS](https://zorinos.com/)"
+msgstr "[Zorin OS](https://zorinos.com/)"
+
+#: ../../../tutorials/install-the-daemon/index.md:29
+msgid "Without snap"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:31
+msgid ""
+"For distributions without the snap daemon pre-installed, use the links below "
+"for specific installation instructions:"
+msgstr ""
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`AlmaLinux OS <tutorials-install-the-daemon-almalinux-os>`"
+msgstr "{ref}`AlmaLinux OS <tutorials-install-the-daemon-almalinux-os>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Arch Linux <tutorials-install-the-daemon-arch-linux>`"
+msgstr "{ref}`Arch Linux <tutorials-install-the-daemon-arch-linux>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`CentOS <interfaces-installing-snap-on-centos>`"
+msgstr "{ref}`CentOS <interfaces-installing-snap-on-centos>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Debian <tutorials-install-the-daemon-debian>`"
+msgstr "{ref}`Debian <tutorials-install-the-daemon-debian>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`elementary OS <tutorials-install-the-daemon-elementary-os>`"
+msgstr "{ref}`elementary OS <tutorials-install-the-daemon-elementary-os>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Fedora <tutorials-install-the-daemon-fedora>`"
+msgstr "{ref}`Fedora <tutorials-install-the-daemon-fedora>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`GalliumOS <interfaces-installing-snap-on-galliumos>`"
+msgstr "{ref}`GalliumOS <interfaces-installing-snap-on-galliumos>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Kali Linux <interfaces-installing-snap-on-kali>`"
+msgstr "{ref}`Kali Linux <interfaces-installing-snap-on-kali>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`KDE Neon* <interfaces-installing-snap-on-kde-neon>`"
+msgstr "{ref}`KDE Neon* <interfaces-installing-snap-on-kde-neon>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Linux Mint <tutorials-install-the-daemon-linux-mint>`"
+msgstr "{ref}`Linux Mint <tutorials-install-the-daemon-linux-mint>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Manjaro* <tutorials-install-the-daemon-manjaro-linux>`"
+msgstr "{ref}`Manjaro* <tutorials-install-the-daemon-manjaro-linux>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`OpenMandriva <tutorials-install-the-daemon-openmandriva>`"
+msgstr "{ref}`OpenMandriva <tutorials-install-the-daemon-openmandriva>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`openSUSE <tutorials-install-the-daemon-opensuse>`"
+msgstr "{ref}`openSUSE <tutorials-install-the-daemon-opensuse>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid ""
+"{ref}`Parrot Security OS <interfaces-installing-snap-on-parrot-security-os>`"
+msgstr ""
+"{ref}`Parrot Security OS <interfaces-installing-snap-on-parrot-security-os>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Pop!_OS <tutorials-install-the-daemon-pop-os>`"
+msgstr "{ref}`Pop!_OS <tutorials-install-the-daemon-pop-os>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Raspberry Pi OS <interfaces-installing-snap-on-raspbian>`"
+msgstr "{ref}`Raspberry Pi OS <interfaces-installing-snap-on-raspbian>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Rocky Linux <tutorials-install-the-daemon-rocky-linux>`"
+msgstr "{ref}`Rocky Linux <tutorials-install-the-daemon-rocky-linux>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:0
+msgid "{ref}`Ubuntu* <tutorials-install-the-daemon-ubuntu>`"
+msgstr "{ref}`Ubuntu* <tutorials-install-the-daemon-ubuntu>`"
+
+#: ../../../tutorials/install-the-daemon/index.md:45
+msgid ""
+"**\\*** While snapd is pre-installed on these systems, installation "
+"instructions can help if you're using older versions, or want to re-install "
+"snap after removing it."
+msgstr ""
