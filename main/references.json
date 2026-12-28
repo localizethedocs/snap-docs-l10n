@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-02 09:40:52 +0100",
-      "hash" : "279e734ca2e0eb6c80db4075e825abe1aef7c239",
-      "title" : "Fix typo in snap performance documentation (#718)"
+      "date" : "2026-12-17 14:45:06 +0100",
+      "hash" : "e8898fca8a5572ec661c9fc7041b4aed968481b1",
+      "title" : "chore: standardize date format according to style guide (#732)"
     }
   },
   "type" : "branch",
